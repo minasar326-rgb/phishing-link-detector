@@ -16,7 +16,7 @@
     vodafone: ["vodafone.com", "vodafone.com.eg"], etisalat: ["etisalat.com", "etisalat.eg"], fawry: ["fawry.com"], instapay: ["instapay.eg"],
     banquemisr: ["banquemisr.com"], cibeg: ["cibeg.com"], nbe: ["nbe.com.eg"], paymob: ["paymob.com"], chase: ["chase.com"],
     wellsfargo: ["wellsfargo.com"], bankofamerica: ["bankofamerica.com"], citibank: ["citi.com", "citibank.com"], mastercard: ["mastercard.com"],
-    visa: ["visa.com"], zoom: ["zoom.us"], snapchat: ["snapchat.com"], uber: ["uber.com"], booking: ["booking.com"], temu: ["temu.com"],
+    visa: ["visa.com"], zoom: ["zoom.us"], snapchat: ["snapchat.com"], uber: ["uber.com"], booking: ["booking.com"], temu: ["temu.com"], openai: ["openai.com", "chatgpt.com"], orange: ["orange.com", "orange.eg"], we: ["we.eg", "tedata.net"],
     shein: ["shein.com"], jumia: ["jumia.com.eg"], noon: ["noon.com"], sony: ["playstation.com"], epicgames: ["epicgames.com"], freefire: ["ff.garena.com", "garena.com"]
   };
   const POPULAR = new Set([].concat(...Object.values(BRANDS)).concat([
@@ -270,6 +270,12 @@
     // port
     if (u.port && !["80", "443"].includes(u.port)) add("port", "warn", 12, ["منفذ غير معتاد (" + u.port + ")", "المواقع العادية بتشتغل على المنفذ الافتراضي. المنفذ ده شائع في الخوادم المؤقتة."], ["Unusual port (" + u.port + ")", "Normal sites use default ports. This is common on throwaway servers."]);
 
+    // underscore in hostname (invalid in DNS, appears in sloppy phishing kits)
+    if (!isIP && host.includes("_")) add("underscore", "warn", 8, ["شرطة سفلية (_) في اسم الموقع", "الأسماء الرسمية ماينفعش فيها _. وجودها غالباً إعداد ركيك أو دومين مشبوه."], ["Underscore in the site name", "Real domain names cannot contain _. It usually means a sloppy or suspicious setup."]);
+    // big encoded blob buried in the query
+    const blob = u.search.slice(1).split("&").map(p => p.split("=")[1] || "").find(v => v.length >= 120 && /^[A-Za-z0-9+/_=-]+$/.test(v));
+    if (blob) add("blob", "warn", 10, ["بيانات مموّهة مدفونة جوه الرابط", "فيه كتلة مشفّرة طويلة (" + blob.length + " حرف) في الرابط. الروابط العادية مش بتشيل بيانات بالشكل ده."], ["Hidden encoded data inside the link", "A long encoded block (" + blob.length + " chars) sits in the link. Normal links do not carry data like this."]);
+
     // keywords
     const kwHost = isIP ? [] : KEYWORDS.filter(k => host.includes(k.replace(/=.*$/, "")) && !k.includes("="));
     const kwPath = KEYWORDS.filter(k => lowerPathQ.includes(k));
@@ -431,6 +437,74 @@
     return res;
   }
 
-  const api = { analyze, online, recompute, toUnicodeHost, registrable, lev, skeleton, punyDecode, BRANDS };
+  // ---------- deep fetch (opt-in only; goes through a public CORS proxy) ----------
+  const PROXIES = [
+    { name: "allorigins", make: (u) => "https://api.allorigins.win/get?url=" + encodeURIComponent(u), parse: async (r) => { const j = await r.json(); return { finalUrl: j.status && j.status.url, html: j.contents || "", code: j.status && j.status.response_code }; } },
+    { name: "corsproxy", make: (u) => "https://corsproxy.io/?url=" + encodeURIComponent(u), parse: async (r) => ({ finalUrl: r.url, html: await r.text(), code: r.status }) }
+  ];
+  async function deepFetch(href) {
+    for (const px of PROXIES) {
+      try {
+        const r = await withTimeout(fetch(px.make(href)), 20000);
+        if (!r.ok) continue;
+        const d = await px.parse(r);
+        if (d && d.html && d.html.length > 50) { d.proxy = px.name; return d; }
+      } catch (e) { }
+    }
+    return null;
+  }
+  function analyzePage(res, d) {
+    const add = (id, sev, pts, ar, en) => res.findings.push({ id, sev, pts, ar, en });
+    const html = String(d.html || "");
+    const low = html.toLowerCase();
+    let pageHost = res.meta.host;
+    try { if (d.finalUrl) pageHost = new URL(d.finalUrl).hostname.toLowerCase(); } catch (e) { }
+    // redirect to a different site
+    if (d.finalUrl) {
+      try {
+        const fu = new URL(d.finalUrl);
+        if (fu.hostname.toLowerCase() !== res.meta.host) {
+          add("redirected", "warn", 18, ["الرابط بيحوّل لموقع تاني", "الرابط بيوصل في الآخر لـ \"" + fu.hostname + "\" مش \"" + res.meta.host + "\". التحويلات بتتستخدم لتشتيت الانتباه عن الوجهة الحقيقية."], ["Link redirects to a different site", "It finally lands on \"" + fu.hostname + "\", not \"" + res.meta.host + "\". Redirects hide the real destination."]);
+          const sub = analyze(d.finalUrl);
+          for (const f of sub.findings) if (f.pts >= 10 && !res.findings.some(g => g.id === f.id)) res.findings.push({ id: f.id + "2", sev: f.sev, pts: Math.round(f.pts * 0.7), ar: [f.ar[0] + " (في وجهة التحويل)", f.ar[1]], en: [f.en[0] + " (in redirect target)", f.en[1]] });
+        } else add("noredirect", "info", 0, ["مفيش تحويل لموقع تاني", "الرابط بيفتح نفس الدومين."], ["No redirect to another site", "The link stays on the same domain."]);
+      } catch (e) { }
+    }
+    if (d.code && d.code >= 400) add("httperr", "warn", 8, ["الصفحة ردت بخطأ (" + d.code + ")", "الصفحة مش شغالة دلوقتي. مواقع التصيد بتموت بسرعة بعد ما تتبلّغ."], ["Page returned an error (" + d.code + ")", "The page is not responding properly. Phishing pages die fast once reported."]);
+    // password field: the smoking gun on a suspicious domain
+    const hasPw = /<input[^>]*type\s*=\s*["']?password/i.test(html);
+    if (hasPw) add("pwfield", "danger", 30, ["الصفحة بتطلب كلمة سر", "الصفحة الفعلية فيها خانة باسورد. على دومين مشبوه ده أقوى دليل تصيد: باسوردك مايتكتبش إلا في الموقع الرسمي."], ["The page asks for a password", "The fetched page contains a password field. On a suspicious domain this is the strongest phishing sign: only enter your password on the official site."]);
+    // forms posting elsewhere
+    const actionRe = /<form[^>]*action\s*=\s*["'](https?:\/\/[^"']+)/gi;
+    let m, extAction = null;
+    while ((m = actionRe.exec(html))) { try { const h = new URL(m[1]).hostname.toLowerCase(); if (h !== pageHost) { extAction = h; break; } } catch (e) { } }
+    if (extAction) add("formext", "warn", 15, ["الفورم بيبعت بياناتك لموقع تاني", "النموذج في الصفحة بيرسل المدخلات لـ \"" + extAction + "\" مش للموقع نفسه."], ["The form sends your data to another site", "The page's form posts to \"" + extAction + "\", not the site itself."]);
+    // iframes (hidden ones are a cloaking trick)
+    const iframes = (low.match(/<iframe/g) || []).length;
+    if (iframes) {
+      const hidden = /display\s*:\s*none|visibility\s*:\s*hidden|width\s*=\s*["']?0|height\s*=\s*["']?0/.test(low);
+      if (hidden) add("iframe", "warn", 10, ["الصفحة فيها إطار مخفي (iframe)", "فيه إطار مخفي بيحمّل محتوى تاني. أسلوب مستخدم في التمويه والاختراق."], ["Page embeds a hidden iframe", "A hidden frame loads other content. Used for cloaking and drive-by tricks."]);
+      else add("iframe", "info", 0, ["الصفحة بتضمّن صفحة تانية جواها (iframe)", "وجود iframe مش مشكلة لوحده، بس بيتستخدم أحياناً في التمويه."], ["Page embeds another page (iframe)", "An iframe alone is not a problem, but it is sometimes used for cloaking."]);
+    }
+    // obfuscated scripts
+    if (/eval\s*\(|atob\s*\(|fromCharCode|(\\x[0-9a-f]{2}){4,}/i.test(html)) add("obfus", "warn", 12, ["كود مموّه في الصفحة", "الصفحة فيها جافاسكريبت مشفّر أو متخبي (eval/atob/ترميز hex). المواقع المحترمة مش بتخبي كودها."], ["Obfuscated code in the page", "The page hides JavaScript (eval/atob/hex encoding). Respectable sites do not hide their code."]);
+    // title brand mismatch
+    const tMatch = low.match(/<title[^>]*>([^<]{0,120})<\/title>/);
+    if (tMatch) {
+      const title = tMatch[1];
+      for (const b of Object.keys(BRANDS)) {
+        if (new RegExp("(^|[^a-z])" + b + "([^a-z]|$)").test(title) && !BRANDS[b].some(dom => pageHost === dom || pageHost.endsWith("." + dom))) {
+          add("titlebrand", "warn", 16, ["عنوان الصفحة بيذكر " + b + " والموقع مش بتاعهم", "عنوان الصفحة فيه اسم " + b + " بينما الدومين \"" + pageHost + "\" لا يخصهم. تقليد محتوى."], ["Page title mentions " + b + " but the site is not theirs", "The page title name-drops " + b + " while the domain \"" + pageHost + "\" does not belong to them. Content imitation."]);
+          break;
+        }
+      }
+    }
+    // login-like page
+    if (hasPw || /(log ?in|sign ?in|تسجيل الدخول)/i.test(low.slice(0, 20000))) add("loginpage", "info", 0, ["الصفحة صفحة دخول", "الصفحة فيها محتوى تسجيل دخول. اتأكد مليون مرة إنك على الدومين الرسمي."], ["This is a login page", "The page has sign-in content. Triple-check you are on the official domain."]);
+    recompute(res);
+    return res;
+  }
+
+  const api = { analyze, online, recompute, toUnicodeHost, registrable, lev, skeleton, punyDecode, BRANDS, deepFetch, analyzePage };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.PhishCheck = api;
 })(typeof window !== "undefined" ? window : globalThis);

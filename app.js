@@ -19,6 +19,22 @@
     en: { bad: "Danger signs", warn: "Warning signs", good: "Positive signs", info: "Info", risk: "Risk score", anat: "Link anatomy", real: "Real domain", copy: "Copy report", copied: "Copied ✓", share: "Share link", more: "Second opinion:", pending: "Running live checks (DNS, domain age, phishing lists)...", empty: "Type or paste a link first.", invalid: "That does not look like a valid link. Make sure you pasted all of it.", offlineNote: "Live checks did not complete; this result is from link analysis only. Try again online.", caveat: "Note: \"Safe\" means no warning signs, not a guarantee. If the link came in an unexpected message, do not enter data even if it looks safe.", checked: "Checked without opening the link." }
   };
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const ADVICE = {
+    ar: {
+      safe: ["حتى لو النتيجة آمن، متدخلش باسورد أو بيانات بنك لو الرابط وصلك في رسالة مش متوقعاها.", "لو عايز تتطمن زيادة، افتح الموقع من التطبيق الرسمي أو اكتب العنوان بنفسك."],
+      suspicious: ["متدخلش أي بيانات (باسورد، بطاقة، كود) في الرابط ده.", "لو الرابط من حد تعرفه، اسأله بطريقة تانية (مكالمة مش رسالة) هو بعته فعلاً ولا لأ.", "لو عايز الخدمة فعلاً، افتحها من موقعها الرسمي أو تطبيقها، مش من الرابط."],
+      dangerous: ["متفتحش الرابط ده خالص ومتدخلش أي بيانات فيه.", "امسح الرسالة اللي جالك فيها، وبلّغ عنها لو المنصة بتسمح.", "لو كنت دخلت باسورد فيه قبل كده: غيّره فوراً من الموقع الرسمي، وفعّل التحقق بخطوتين، وراقب حساباتك."]
+    },
+    en: {
+      safe: ["Even with a safe result, never enter passwords or bank data if the link arrived in an unexpected message.", "For extra certainty, open the service from its official app or type the address yourself."],
+      suspicious: ["Do not enter any data (password, card, codes) on this link.", "If it came from someone you know, confirm through another channel (a call, not a message) that they really sent it.", "If you need the service, open it from its official site or app, not this link."],
+      dangerous: ["Do not open this link at all and do not enter any data.", "Delete the message it came in, and report it if the platform allows.", "If you already entered a password there: change it now on the official site, enable two-factor, and watch your accounts."]
+    }
+  };
+  const DEEP = {
+    ar: { btn: "فحص أعمق للصفحة (اختياري)", note: "بيقرأ الصفحة نفسها عن طريق وسيط خارجي عام (allorigins / corsproxy) عشان يشوف التحويلات ومحتوى الصفحة. الرابط كامل بيتبعت للوسيط، فمتستخدمهوش لو الرابط فيه بيانات شخصية.", running: "جاري جلب الصفحة وفحصها...", fail: "الفحص العميق ما قدرش يجيب الصفحة (ممكن تكون مقفولة أو الوسيط مش متاح). النتيجة فوق من باقي الفحوصات.", done: "تم الفحص العميق — النتائج محدثة فوق." },
+    en: { btn: "Deep page check (optional)", note: "Fetches the actual page through a public third-party proxy (allorigins / corsproxy) to see redirects and page content. The full link is sent to the proxy, so skip this if the link contains personal data.", running: "Fetching and analysing the page...", fail: "The deep check could not fetch the page (it may be blocking or the proxy is down). The result above stands on the other checks.", done: "Deep check finished - results updated above." }
+  };
   
   let last = null, token = 0;
 
@@ -55,10 +71,12 @@
     const q = encodeURIComponent(r.input);
     const host = r.meta ? r.meta.host : "";
     let h = '<div class="verdict ' + r.verdict + '"><div class="vicon">' + icon + '</div><div class="vtext"><h2>' + v[0] + "</h2><p>" + v[1] + '</p></div></div>';
+    h += '<div class="card advice"><b>' + (lang === "ar" ? "إيه اللي تعمله دلوقتي؟" : "What to do now") + "</b><ul>" + ADVICE[lang][r.verdict].map((a) => "<li>" + esc(a) + "</li>").join("") + "</ul></div>";
     h += '<div class="meter" style="color:' + { safe: "#15803d", suspicious: "#d97706", dangerous: "#b91c1c" }[r.verdict] + '"><i style="width:' + Math.max(3, r.score) + '%"></i></div><div class="risk">' + L[lang].risk + ": " + r.score + "/100</div>";
     h += '<div class="card" style="margin-top:16px"><b>' + L[lang].anat + "</b>" + anatomy(r) + '<div class="note">' + L[lang].checked + "</div></div>";
     if (pending) h += '<div class="pending"><div class="spin"></div>' + L[lang].pending + "</div>";
     else if (r.onlineFailed) h += '<div class="note">' + L[lang].offlineNote + "</div>";
+    else if (r.meta && !r.meta.isIP && /^https?:/.test(r.meta.href) && !r.deepDone) h += '<div class="card deepbox"><button type="button" id="deep">' + DEEP[lang].btn + '</button><div class="note">' + DEEP[lang].note + '</div><div id="deepout"></div></div>';
     h += sect("danger", "⛔ " + L[lang].bad) + sect("warn", "⚠️ " + L[lang].warn) + sect("good", "✅ " + L[lang].good) + sect("info", "ℹ️ " + L[lang].info);
     h += '<div class="note">' + L[lang].caveat + "</div>";
     h += '<div class="actions"><button type="button" id="cp">' + L[lang].copy + '</button><button type="button" id="sh">' + L[lang].share + "</button>" +
@@ -69,6 +87,14 @@
     out.innerHTML = h;
     const cp = $("#cp"), sh = $("#sh");
     if (cp) cp.onclick = () => { const lines = [r.input, v[0] + " (" + r.score + "/100)"].concat(r.findings.filter((f) => f.sev !== "info").map((f) => "- " + f[lang][0])); copyText(lines.join("\n"), cp); };
+    const db = $("#deep");
+    if (db) db.onclick = async () => {
+      db.disabled = true; $("#deepout").innerHTML = '<div class="pending"><div class="spin"></div>' + DEEP[lang].running + "</div>";
+      const d = await PhishCheck.deepFetch(r.meta.href);
+      if (!d) { $("#deepout").innerHTML = '<div class="note">' + DEEP[lang].fail + "</div>"; return; }
+      PhishCheck.analyzePage(r, d); r.deepDone = true; last = r;
+      render(r, false);
+    };
     if (sh) sh.onclick = () => copyText(location.origin + location.pathname + "?u=" + encodeURIComponent(r.input), sh);
   }
   function copyText(t, btn) { const done = () => { const o = btn.textContent; btn.textContent = L[lang].copied; setTimeout(() => (btn.textContent = o), 1500); }; if (navigator.clipboard) navigator.clipboard.writeText(t).then(done, done); else done(); }
