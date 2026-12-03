@@ -11,7 +11,7 @@
     netflix: ["netflix.com"], binance: ["binance.com"], coinbase: ["coinbase.com"], linkedin: ["linkedin.com", "lnkd.in"],
     twitter: ["twitter.com", "x.com", "t.co"], github: ["github.com", "github.io", "githubusercontent.com"], dropbox: ["dropbox.com"],
     ebay: ["ebay.com"], telegram: ["telegram.org", "t.me"], tiktok: ["tiktok.com"], youtube: ["youtube.com", "youtu.be"],
-    steam: ["steampowered.com", "steamcommunity.com"], discord: ["discord.com", "discord.gg"], roblox: ["roblox.com"],
+    steam: ["steampowered.com", "steamcommunity.com"], discord: ["discord.com", "discord.gg", "discordapp.com", "discordapp.net"], roblox: ["roblox.com"],
     spotify: ["spotify.com"], adobe: ["adobe.com"], dhl: ["dhl.com"], fedex: ["fedex.com"], aliexpress: ["aliexpress.com"],
     vodafone: ["vodafone.com", "vodafone.com.eg"], etisalat: ["etisalat.com", "etisalat.eg"], fawry: ["fawry.com"], instapay: ["instapay.eg"],
     banquemisr: ["banquemisr.com"], cibeg: ["cibeg.com"], nbe: ["nbe.com.eg"], paymob: ["paymob.com"], chase: ["chase.com"],
@@ -197,7 +197,7 @@
       for (const b of Object.keys(BRANDS)) {
         if (isLegitFor(b, reg) || homographBrand === b) continue;
         const re = new RegExp("(^|[.-])" + b + "([.-]|$)");
-        const inSub = subLabels.some(l => l.includes(b));
+        const inSub = subLabels.some(l => b.length >= 4 ? l.includes(b) : (l === b || l.split("-").includes(b)));
         if (inSub && !flaggedBrands.has(b)) {
           flaggedBrands.add(b);
           add("brandsub", "danger", 55, ["اسم " + b + " في الدومين الفرعي بس", "الدومين الحقيقي هو \"" + reg + "\" وكلمة " + b + " مجرد اسم فرعي قبله. ده أشهر أسلوب تصيد."], ["\"" + b + "\" appears only as a subdomain", "The real domain is \"" + reg + "\"; \"" + b + "\" is just a prefix. The most common phishing trick."]);
@@ -361,7 +361,8 @@
     if (res.findings.some(f => f.id === "randlabel" && f.strong)) s = Math.max(s, 25);
     res.score = s;
     const dangers = res.findings.filter(f => f.sev === "danger").length;
-    res.verdict = s >= 55 || dangers >= 2 ? "dangerous" : s >= 22 || dangers >= 1 ? "suspicious" : "safe";
+    const bigDanger = res.findings.some(f => f.sev === "danger" && f.pts >= 50);
+    res.verdict = s >= 55 || dangers >= 2 || bigDanger ? "dangerous" : s >= 22 || dangers >= 1 ? "suspicious" : "safe";
     return res;
   }
 
