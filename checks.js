@@ -247,8 +247,22 @@
       else if (hy === 2) add("hyphens", "warn", 6, ["شرطتين في اسم الدومين", "مش دليل لوحده، بس بيتكرر في مواقع التصيد."], ["Two hyphens in the name", "Not proof alone, but common in phishing."]);
       const digits = (sld.match(/\d/g) || []).length;
       if (digits >= 4 && digits / sld.length > 0.3) add("digits", "warn", 8, ["أرقام كتير في اسم الدومين", "اسم الدومين فيه أرقام كتير، وده شائع في الدومينات المولّدة تلقائي."], ["Many digits in the name", "Common in auto-generated domains."]);
-      // random-looking
-      if (sld.length >= 12 && !sld.includes("-") && vowelRatio(sld) < 0.2) add("random", "warn", 10, ["الاسم شكله عشوائي", "حروف متتالية بلا معنى، وده بيحصل في الدومينات المولّدة آلياً."], ["Name looks random", "Meaningless letter strings appear in auto-generated domains."]);
+      // random / auto-generated (DGA-style) labels: subdomains AND the domain name itself
+      const cand = [];
+      for (const l of subLabels) cand.push(l);
+      if (!popular) cand.push(sld);
+      const flagged = [];
+      for (const l of cand) { const g = gibberishScore(l); if (g.level) flagged.push({ l, level: g.level }); }
+      const strongs = flagged.filter(f => f.level === 2);
+      if (strongs.length) {
+        const names = flagged.map(f => f.l).slice(0, 3).join("\", \"");
+        const pts = Math.min(22 + 3 * (flagged.length - 1), 30);
+        add("randlabel", "warn", pts, ["اسم عشوائي بلا معنى في الرابط (\"" + names + "\")", "الجزء ده حروف عشوائية مش كلمة مفهومة، زي الأسماء اللي بتتولّد آلياً (DGA). المواقع الحقيقية بتستخدم أسماء مقروءة زي mail أو docs. وحتى لو الدومين الأساسي قديم أو معروف، الدومين الفرعي ممكن يكون مخترق أو متسجّل للتصيد."], ["Random, meaningless name in the link (\"" + names + "\")", "This part is a jumble of letters like auto-generated (DGA) names. Real services use readable names like mail or docs. Even when the parent domain is old or well-known, a subdomain can be compromised or registered for phishing."]);
+        F[F.length - 1].strong = true;
+      } else if (flagged.length) {
+        const names = flagged.map(f => f.l).slice(0, 3).join("\", \"");
+        add("randlabel", "warn", 10, ["اسم شكله عشوائي (\"" + names + "\")", "حروف متتالية بلا معنى واضح، وده بيتكرر في الدومينات المولّدة آلياً. مش دليل لوحده."], ["Name looks random (\"" + names + "\")", "A letter string with no clear meaning, common in auto-generated names. Not proof alone."]);
+      }
       // long host
       if (host.length > 45) add("longhost", "warn", 8, ["اسم دومين طويل جداً", "طوله " + host.length + " حرف."], ["Very long domain name", host.length + " characters."]);
     }
@@ -296,6 +310,35 @@
     return finish(input, { u, host, uniHost, reg, isIP, popular, hadScheme }, F);
   }
   function vowelRatio(s) { const l = s.replace(/[^a-z]/g, ""); if (!l.length) return 1; return (l.match(/[aeiou]/g) || []).length / l.length; }
+  // ---------- gibberish / DGA-style label detection ----------
+  const COMMON_SUBS = new Set(("www www1 www2 www3 mail mail1 mail2 email webmail smtp pop pop3 imap exchange owa autodiscover autoconfig ftp sftp ssh ns ns1 ns2 ns3 ns4 dns dns1 dns2 mx mx1 mx2 cdn cdn1 cdn2 static assets media img image images pics photos video videos audio api api1 api2 app apps web web1 web2 dev test test1 testing staging stage beta alpha demo sandbox qa prod admin admin1 portal login signin logon secure account accounts myaccount user users member members profile dashboard panel cp cpanel whm plesk remote access client clients support help helpdesk docs doc documents wiki kb faq blog blogs news press forum forums community shop store market cart checkout pay payment payments billing order orders track tracking status health monitor stats analytics data db database server server1 server2 host node node1 cloud vpn proxy gateway backup archive storage files upload uploads download downloads dl drive share search find translate maps weather calendar events live stream watch play games game music radio tv chat message sms notifications notify alerts push auth oauth sso identity ldap ntp time print scan fax voice phone mobile m wap en ar fr de es it pt ru zh ja ko eg us uk eu home main start site pages content cms wp wordpress joomla drupal crm erp hr finance sales marketing ads jobs careers about contact info legal privacy terms security trust safety abuse postmaster webmaster hostmaster noc ops devops sre infra tech services solutions products projects portfolio gallery lab labs research design studio agency digital git github gitlab registry packages npm docker kubernetes ci build deploy release update console manage control subscribe newsletter rss feed feeds xml json graphql websocket ws realtime meet zoom teams tickets booking reservations travel hotels flights edge cache lb balancer relay inbound outbound").split(" "));
+  const COMMON_BIGRAMS = new Set(("th he in er an re on at en nd ti es or te of ed is it al ar st to nt ng se ha as ou io le ve co me de hi ri ro ic ne ea ra ce li ch ll be ma si om ur ca el ta la ns di fo ho pe ec pr no ct us ac ot il tr ly nc et ut ss so rs un lo wa ge ie wh ee wi em ad ol rt po we na ul ni ts mo ow pa im mi ai sh ir su id os iv ia am fi ci vi pl ig tu ev ld ry mp fe bl ab gh ty op wo sa ay ex ke fr oo av ag if ap gr od bo sp rd do bu ei ov by rm ep tt oc fa ef cu rn sc gi da yo cr cl du ga qu ue ff ba ey ls va um pp up lu go ht ru ug ds lt pi rc eg au ck rl dy ks gu hr lv zz mm nn bb dd gg cc rr ub ud ak iz oz ky ny aw ew ix oi oy oa ue ui eu ae oe ya yo ye yu za ze zi zo zu ka ko ku ki je jo ju ja bi bo bu ba").split(" "));
+  const BAD_ONSETS = new Set(("bq qb cq qc dq qd fq qf gq qg hq qh jq qj kq qk lq ql mq qm nq qn pq qp rq qr sq qs tq qt vq qv wq xq qx yq qy zq qz jx xj jg gj jv vj jb bj jc cj jd dj jf fj jh hj jk kj jl lj jm mj jn nj jp pj jr rj js sj jt tj jw wj jy yj jz zj zx xz vb bv vc cv vd dv vf fv vg gv vh hv vk kv vm mv vn nv vp pv vw wv vx xv vz zv kg gk zb bz zd dz zg gz zk kz zl lz zm mz zn nz zp pz zr rz zs sz zt tz zw wz zy yz xf fx xh hx xk kx xm mx xn nx xs sx xt tx xw wx xy yx").split(" "));
+  const LONGWALKS = ["qwert", "werty", "ertyu", "rtyui", "tyuio", "yuiop", "asdfg", "sdfgh", "dfghj", "fghjk", "ghjkl", "zxcvb", "xcvbn", "poiuy", "oiuyt", "lkjhg", "mnbvc", "12345", "23456", "34567", "45678", "56789"];
+  const SHORTWALKS = ["qaz", "wsx", "edc", "rfv", "tgb", "yhn", "ujm", "zaq", "xsw", "cde", "vfr", "bgt", "nhy", "mju"];
+  function gibberishScore(label) {
+    if (!/^[a-z0-9-]+$/.test(label) || label.length < 5 || /^\d+$/.test(label) || COMMON_SUBS.has(label) || label.startsWith("xn--")) return { level: 0 };
+    const letters = label.replace(/[^a-z]/g, "");
+    if (letters.length < 4) return { level: 0 };
+    let sig = 0;
+    const v = (letters.match(/[aeiouy]/g) || []).length / letters.length;
+    if (v < 0.15) sig += 3; else if (v < 0.28) sig += 1;
+    let maxCl = 0, cur = 0;
+    for (const ch of letters) { if ("aeiouy".includes(ch)) cur = 0; else { cur++; if (cur > maxCl) maxCl = cur; } }
+    if (maxCl >= 6) sig += 3; else if (maxCl === 5) sig += 2; else if (maxCl === 4) sig += 1;
+    let rare = 0, tot = 0;
+    for (let i = 0; i < letters.length - 1; i++) { tot++; if (!COMMON_BIGRAMS.has(letters.slice(i, i + 2))) rare++; }
+    const rf = tot ? rare / tot : 0;
+    if (rf >= 0.7) sig += 3; else if (rf >= 0.5) sig += 2; else if (rf >= 0.35) sig += 1;
+    if (BAD_ONSETS.has(letters.slice(0, 2))) sig += 3;
+    const digitMix = /\d/.test(label) && /[a-z]/.test(label);
+    if (digitMix) sig += 1;
+    if (/(.)\1\1/.test(label)) sig += 1;
+    if (LONGWALKS.some(w => label.includes(w))) sig += 5;
+    else if (SHORTWALKS.some(w => label.includes(w))) sig += 2;
+    const strongAt = digitMix ? 7 : 5, mildAt = digitMix ? 5 : 3;
+    return { level: sig >= strongAt ? 2 : sig >= mildAt ? 1 : 0 };
+  }
   function decodeSafe(s) { try { return decodeURIComponent(s); } catch (e) { return s; } }
 
   function finish(input, meta, F) {
@@ -308,6 +351,8 @@
     let s = res.findings.reduce((a, f) => a + f.pts, 0);
     s = Math.max(0, Math.min(100, s));
     if (hard) s = Math.max(s, 85);
+    // a strong gibberish (DGA-style) label can never score "safe"
+    if (res.findings.some(f => f.id === "randlabel" && f.strong)) s = Math.max(s, 25);
     res.score = s;
     const dangers = res.findings.filter(f => f.sev === "danger").length;
     res.verdict = s >= 55 || dangers >= 2 ? "dangerous" : s >= 22 || dangers >= 1 ? "suspicious" : "safe";
