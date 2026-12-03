@@ -32,8 +32,8 @@
     }
   };
   const DEEP = {
-    ar: { btn: "فحص أعمق للصفحة (اختياري)", note: "بيقرأ الصفحة نفسها عن طريق وسيط خارجي عام (allorigins / corsproxy) عشان يشوف التحويلات ومحتوى الصفحة. الرابط كامل بيتبعت للوسيط، فمتستخدمهوش لو الرابط فيه بيانات شخصية.", running: "جاري جلب الصفحة وفحصها...", fail: "الفحص العميق ما قدرش يجيب الصفحة (ممكن تكون مقفولة أو الوسيط مش متاح). النتيجة فوق من باقي الفحوصات.", done: "تم الفحص العميق — النتائج محدثة فوق." },
-    en: { btn: "Deep page check (optional)", note: "Fetches the actual page through a public third-party proxy (allorigins / corsproxy) to see redirects and page content. The full link is sent to the proxy, so skip this if the link contains personal data.", running: "Fetching and analysing the page...", fail: "The deep check could not fetch the page (it may be blocking or the proxy is down). The result above stands on the other checks.", done: "Deep check finished - results updated above." }
+    ar: { btn: "فحص أعمق للصفحة (اختياري)", note: "بيقرأ الصفحة نفسها عن طريق وسيط خارجي عام (allorigins) عشان يشوف التحويلات ومحتوى الصفحة. الرابط كامل بيتبعت للوسيط، فمتستخدمهوش لو الرابط فيه بيانات شخصية.", running: "جاري جلب الصفحة وفحصها...", fail: "الفحص العميق ما قدرش يجيب الصفحة (ممكن تكون مقفولة أو الوسيط مش متاح). النتيجة فوق من باقي الفحوصات.", done: "تم الفحص العميق — النتائج محدثة فوق." },
+    en: { btn: "Deep page check (optional)", note: "Fetches the actual page through a public third-party proxy (allorigins) to see redirects and page content. The full link is sent to the proxy, so skip this if the link contains personal data.", running: "Fetching and analysing the page...", fail: "The deep check could not fetch the page (it may be blocking or the proxy is down). The result above stands on the other checks.", done: "Deep check finished - results updated above." }
   };
   
   let last = null, token = 0;

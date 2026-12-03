@@ -439,13 +439,12 @@
 
   // ---------- deep fetch (opt-in only; goes through a public CORS proxy) ----------
   const PROXIES = [
-    { name: "allorigins", make: (u) => "https://api.allorigins.win/get?url=" + encodeURIComponent(u), parse: async (r) => { const j = await r.json(); return { finalUrl: j.status && j.status.url, html: j.contents || "", code: j.status && j.status.response_code }; } },
-    { name: "corsproxy", make: (u) => "https://corsproxy.io/?url=" + encodeURIComponent(u), parse: async (r) => ({ finalUrl: r.url, html: await r.text(), code: r.status }) }
+    { name: "allorigins", make: (u) => "https://api.allorigins.win/get?url=" + encodeURIComponent(u), parse: async (r) => { const j = await r.json(); return { finalUrl: j.status && j.status.url, html: j.contents || "", code: j.status && j.status.response_code }; } }
   ];
   async function deepFetch(href) {
     for (const px of PROXIES) {
       try {
-        const r = await withTimeout(fetch(px.make(href)), 20000);
+        const r = await withTimeout(fetch(px.make(href)), 25000);
         if (!r.ok) continue;
         const d = await px.parse(r);
         if (d && d.html && d.html.length > 50) { d.proxy = px.name; return d; }
