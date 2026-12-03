@@ -499,8 +499,9 @@
         }
       }
     }
-    // login-like page
-    if (hasPw || /(log ?in|sign ?in|تسجيل الدخول)/i.test(low.slice(0, 20000))) add("loginpage", "info", 0, ["الصفحة صفحة دخول", "الصفحة فيها محتوى تسجيل دخول. اتأكد مليون مرة إنك على الدومين الرسمي."], ["This is a login page", "The page has sign-in content. Triple-check you are on the official domain."]);
+    // login-like page (title or password field, not stray words in the body)
+    const titleText = tMatch ? tMatch[1] : "";
+    if (hasPw || /(log ?in|sign ?in|تسجيل الدخول)/i.test(titleText)) add("loginpage", "info", 0, ["الصفحة صفحة دخول", "الصفحة فيها محتوى تسجيل دخول. اتأكد مليون مرة إنك على الدومين الرسمي."], ["This is a login page", "The page has sign-in content. Triple-check you are on the official domain."]);
     recompute(res);
     return res;
   }
