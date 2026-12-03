@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كاشف روابط التصيد | Phishing Link Detector</title>
+<meta name="description" content="الصق أي رابط واعرف هو آمن ولا مشبوه ولا خطير، مع شرح كل فحص. Paste any link and see if it is phishing.">
+<meta name="theme-color" content="#f5f8fc">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 4 8 14v16c0 15 10 26 24 30 14-4 24-15 24-30V14z' fill='%232563eb'/%3E%3Cpath d='m21 32 8 8 15-16' stroke='%23fff' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 8 14v16c0 15 10 26 24 30 14-4 24-15 24-30V14z" fill="#2563eb"/><path d="m21 32 8 8 15-16" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span data-i="title">كاشف روابط التصيد</span></div>
+  <button id="lang" class="ghost" type="button">English</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 data-i="h1">هل الرابط ده آمن؟</h1>
+    <p class="sub" data-i="sub">الصق أي رابط وهنفحصه في ثواني ونشرحلك كل حاجة اتفحصت. الرابط ما بيتفتحش أبداً.</p>
+    <form id="form" autocomplete="off">
+      <div class="inputrow">
+        <input id="url" type="text" inputmode="url" autocapitalize="off" autocorrect="off" spellcheck="false" dir="ltr" placeholder="https://example.com/login" aria-label="URL" required>
+        <button id="go" type="submit" data-i="check">افحص</button>
+      </div>
+      <div class="samples"><span data-i="try">جرّب:</span>
+        <button type="button" class="chip" data-s="https://www.google.com/">google.com</button>
+        <button type="button" class="chip" data-s="http://paypa1-secure-login.xyz/verify?account=update">paypa1-secure…</button>
+        <button type="button" class="chip" data-s="https://login.microsoft.com.account-verify.top/signin">microsoft.com.…</button>
+        <button type="button" class="chip" data-s="https://аpple.com/">аpple.com (Cyrillic)</button>
+        <button type="button" class="chip" data-s="http://192.168.0.1.example-update.click:8080/login.php">IP + port</button>
+      </div>
+    </form>
+  </section>
+
+  <section id="out" hidden aria-live="polite"></section>
+
+  <section class="card how">
+    <h2 data-i="howT">إزاي بيشتغل؟</h2>
+    <p data-i="howP">فيه 3 طبقات فحص: (1) تحليل شكل الرابط على جهازك بدون أي اتصال: الدومين، الحروف المموّهة، تقليد الماركات، الكلمات المشبوهة، الامتدادات. (2) فحص مباشر: هل الدومين موجود (DNS)، وعمره كام (RDAP). (3) مقارنة مع قاعدة بيانات فيها حوالي <b id="dbn">390 ألف</b> موقع تصيد مُبلَّغ عنه، بتتحدث كل يوم. الرابط نفسه مش بيتفتح ومش بيتبعت لأي طرف؛ بس اسم الدومين بيتبعت لخدمات DNS وRDAP العامة.</p>
+    <ul class="legend">
+      <li><i class="dot ok"></i><span data-i="lg1">آمن: مفيش علامات خطر. (مش ضمان 100%.)</span></li>
+      <li><i class="dot warn"></i><span data-i="lg2">مشبوه: فيه علامات تستدعي الحذر. متدخلش بيانات.</span></li>
+      <li><i class="dot bad"></i><span data-i="lg3">خطير: غالباً تصيد أو برمجية ضارة. متفتحوش.</span></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p data-i="foot">بيانات التصيد: Phishing.Database (MIT) وOpenPhish. بُني بواسطة Mina Sareany. أداة تعليمية، مفيش فحص بيضمن الأمان بالكامل.</p>
+</footer>
+<script src="checks.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
