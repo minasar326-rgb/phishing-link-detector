@@ -226,7 +226,7 @@ borsc.hr
 br.fbook-67516500.safimmo.com
 brandonalltm.com
 brasilmulticonfig.top
-brendul-bizz-skarvnex-zlenddask.pages.dev	o
+brgbot.github.io	o
 brnetvea.square.site
 browser-coinbaseweb.webflow.io
 bt-108489.square.site
@@ -382,7 +382,6 @@ fixedfloat.biz
 fkl-32655.bubbleapps.io
 fkucc2024.lovestoblog.com
 floridafri.com
-flostav-biz-yurvind-krompex.pages.dev	o
 floutlobrom.webcindario.com
 folder6737783-90w90iu3jks.firebaseapp.com
 folder7687iu0w0w9898hj30-3k.firebaseapp.com
@@ -573,7 +572,6 @@ michelle00600.doostpak.com
 microsoft-identity-verification.e27a2722.workers.dev
 microsrcft.com
 midapps.net.global.prod.fastly.net
-midas-gamez.eventzones.de	o
 minhaj-ul-aslam.github.io
 mipolla.com.co
 mktechservices.com

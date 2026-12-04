@@ -41,7 +41,6 @@
 5fggfg4g4h4.blogspot.fr
 5qs3tj8i2fqz.munty.co
 612050612050612050612050612050612050-dot-onk89909.wn.r.appspot.com
-68-210-39-63.cprapid.com	o
 68a27313f9648659f207c7ae--tiny-cactus-7e21ea.netlify.app
 6yehce.wusps.xyz
 7434e8c1.hgwrhtr.com.cn
@@ -528,6 +527,7 @@ lebaran.duckdns.org
 ledger.shield-en.com
 ledgerco-mstart-welcome.pages.dev
 leeh6-ljfuiews-projects.vercel.app
+legre-logon-useng.pages.dev	o
 lep.udec.cl
 like-eposcard.servehttp.com
 linalp.telegramfack.cf
@@ -791,5 +791,4 @@ websitesalecoltm.vercel.app
 whatccsapp.com
 whats-is.vip
 whats-znb.vip
-www.ebay-app.com	o
 wxas.tabilicit.ru

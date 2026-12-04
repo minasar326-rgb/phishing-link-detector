@@ -744,7 +744,6 @@ sso-netcons-eng.square.site
 store.workshopvotebrowse.com
 t-mobile.lkbhga.icu
 techplotlib.github.io
-to-set-up-your-ledger-hardware-wallet-ledger.square.site	o
 trackingvtz.life
 trezorriostiartio.webflow.io
 trezorstartionimiuyes.webflow.io

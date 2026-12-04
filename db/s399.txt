@@ -57,7 +57,6 @@
 6cddee827c9c375eb8ca57e8dd155619-dot-gle9392420309493993.rj.r.appspot.com
 70050e5a.h21281.cn
 70lp5cqcb2.beefreedesign.com
-737fi-opt-qsbq-aay7r-01122026-hh.pages.dev	o
 7892384614.duckdns.org
 78nhbgvgyh.000webhostapp.com
 79cp2.com
@@ -563,7 +562,6 @@ mnzfyfqodt.duckdns.org
 mobilen-claimzzn.ml
 molvenoservice.com
 moontv-1yc.pages.dev
-morlena-nqx-belquro-c1x7dw94.pages.dev	o
 motograficos.com.br
 movemant.jungara.com.au
 mrkve.cfd
@@ -734,6 +732,7 @@ secure.devidotcu.us
 servicesmic.jdevcloud.com
 smartguardnational.autos
 soumya0409-ju.github.io
+sp1ct10-dumval-biz-vumzo-kemti.pages.dev	o
 spotify-clone-iota-ashen.vercel.app
 sso-coin-base-coms-x-authh.typedream.app
 statut-prime.com

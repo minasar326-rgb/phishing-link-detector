@@ -178,7 +178,6 @@ auth---en-bitbuy--sso---cdn.webflow.io
 auth-app---cryptocom-sso-cdn.webflow.io
 auth.sspl.com.au
 authenti26.temp.swtest.ru
-authorized-partner-number41.netlify.app	o
 auths-bybitlogin-sso.webflow.io
 autoaccessoires.nl
 auysjd8930omdviher9o.weebly.com

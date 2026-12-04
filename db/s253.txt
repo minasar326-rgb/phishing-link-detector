@@ -15,7 +15,6 @@
 155.235.250.141
 167.114.137.243
 1904776810.rangiroaplongee.pf
-1nn9c-ayt-4r48-dwuup-01122026-aa.pages.dev	o
 200000000005447896532998626.tk
 20200810022325-dot-s2pe7ed9y.rj.r.appspot.com
 20nbhy6.pages.dev
@@ -351,6 +350,7 @@ ekaisttbw.eeg.my.id
 elastic-bell-028523.netlify.app
 elated-dijkstra-0eff35.netlify.app
 elyra-cradle.pages.dev
+empowered-sheet-491205.framer.app	o
 emwastoreproduct.azurewebsites.net
 en-help-coinbase-login.typedream.app
 engagement-line-seven.vercel.app

@@ -672,7 +672,6 @@ secure---l-edger---auth.webflow.io
 secure--kucoinhelp-c-cdn.webflow.io
 secure-treazr-bridge.pages.dev
 service-reactivate.com
-sign-in-lap.vercel.app	o
 site-g7hjp1bwh.godaddysites.com
 smtp2.hpsafety.com.au
 solid-octo-lamp-one.vercel.app
@@ -708,7 +707,6 @@ warner-bodies5646785.us-ord-1.linodeobjects.com
 whats-zwc.vip
 workshopskinsubscribe.com
 www-thorchain.com
-www.softbanana.online	o
 x44p.xyz
 xk31wj8ie.sioquzosris.es
 yddho.cn

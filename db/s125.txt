@@ -743,5 +743,5 @@ view----my-exodusweb-cdn.webflow.io
 view-bridge-home.pages.dev
 whats-hq.vip
 whats-zxi.vip
-www.mongo-db-amazon-clone-w1eu.vercel.app	o
+www.new-netflix-eight.vercel.app	o
 yjr-wswhatsapp.cc

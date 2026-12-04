@@ -115,7 +115,6 @@ albonian.com.sa
 alert.paypallserviceclientmise.ni2513317-1.web17.nitrado.hosting
 alerta-iencontrar.info
 alerta208.000webhostapp.com
-all-music-spotify-vnzx.netlify.app	o
 alladmissionbd.com
 allegrolokalnie.id8741893.buzz
 allos.free.nf
@@ -761,3 +760,4 @@ vpass-jp.hkxzkj.com
 weinimohr.ch
 wide-dinner-shrilling.on-fleek.app
 workshopartcreator.com
+www.netfilx-clone-av.vercel.app	o

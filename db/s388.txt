@@ -114,7 +114,6 @@ amavihotel.com
 amazon-tau-ecru.vercel.app
 amazonlogin.webflow.io
 amazonnr.top
-amazonprime-support.fr	o
 americanas-express.000webhostapp.com
 americanasofertas-dodia.com
 amexonline.pro
@@ -583,7 +582,6 @@ mail.timeforsurveys.com
 malaysiatk.com
 marbled-future-bougon.glitch.me
 marcogallardo.cl
-marfuni-mpt-zelqavo-h4d7ka96.pages.dev	o
 marketplace-item354687.com
 martin-bio-873483.pages.dev
 math.lspu48.ru
@@ -595,6 +593,7 @@ meta-polarx.pages.dev
 meta-weave-kl0.pages.dev
 metamaskextinsioiion.webflow.io
 metamasskluginn.blogspot.ie
+metauxmask-login.gitbook.io	o
 methomasxlogin.webflow.io
 metmskextensi.webflow.io
 mfb-100041496.logisphere2846.click

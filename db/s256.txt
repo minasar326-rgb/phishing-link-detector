@@ -450,7 +450,6 @@ info365loginadmin.com
 informed.deliveryera.top
 informed.deliveryxdn.top
 inggrps.com
-ingresar-ahora-cancelar.lxi.be	o
 insta-page-manage.vercel.app
 instagram.helpcentre-copyright.com
 instagram.nofipay.net
@@ -488,6 +487,7 @@ kaizenmobilespa.com
 kayakcommunkka.cc
 keen-lamport-c3370e.netlify.app
 keen-mestorf-4cfef8.netlify.app
+kelzavi-vormuko-dazlori.pages.dev	o
 keytwocollege.com
 kingnees011.com
 kkpro.uk

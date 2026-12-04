@@ -307,7 +307,6 @@ cloudflare-workers-pages-vless.wanghongcheng0419.workers.dev
 cochacares.vercel.app
 codashopfd8.ml
 codashopmlbb-new84.ml
-cof-ddrp-t4u-q84uo-fzxxy.pages.dev	o
 coinlbase.org
 com-trackdek.top
 com-trackkoz.top
@@ -777,6 +776,7 @@ trawlcontrol.dk
 triezooiostart.webflow.io
 trozorhardwarwallet.webflow.io
 trrezzaorrwallett.webflow.io
+trumel-bizz-skorvand-pexlor.pages.dev	o
 tushhpal.github.io
 uasr208.github.io
 unity-new.info

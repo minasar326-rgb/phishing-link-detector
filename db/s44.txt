@@ -297,6 +297,7 @@ dhl-de.versandinformatlonen.info
 dicsord-auction.com
 discord.api.getaiai.com
 diseasexuorthodox.com
+dkb-uberprufung.me	o
 dlaskwefnfhgh.weebly.com
 dm-gratiscodashop6.duckdns.org
 docs63458.hometownbyhandlebar.icu
@@ -371,7 +372,6 @@ gbwhatsapppro-in.com
 gemini-login-ns.webflow.io
 getbeerfast.com
 ghhfgiu.com
-glomvane-biz-traskel-yundrix.pages.dev	o
 go2swl.com
 go643gleds.ttweb.xyz
 goodpayment.000webhostapp.com
@@ -699,7 +699,6 @@ seekingsugardaddies.com
 set-up-ledgar-io.webflow.io
 shaikthaslim.github.io
 shdjka.sbs
-sp5ct12-davmuko-biz.pages.dev	o
 space-start-io-trezor-com.webflow.io
 sso--ndax-cdn-com--auuth.webflow.io
 start-ledger-ens.square.site

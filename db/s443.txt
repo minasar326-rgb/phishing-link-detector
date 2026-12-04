@@ -139,7 +139,6 @@ appleld-apple.accountlocked-feedbackld.apparelga.com
 applemyiphone.com
 appleserv3.temp.swtest.ru
 applsauce.facilities-communications.com
-apps-talktalk-co-uk-appsuite.framer.ai	o
 appvideonlineyout4jkl.000webhostapp.com
 arhomesource.com
 arnaozn.mwattu.com
@@ -616,7 +615,6 @@ netflix-gmf9-git-main-mohammednadeemrs-projects.vercel.app
 netflix.com6.vip
 netflix07bhubx.serveirc.com
 newupdates20.org
-nexzunbravolenthis-qelplazmorium-xeldravex-zorquath.pages.dev	o
 nf6szpb2l1.2301.gencmert.com
 nflix.starairaviation.com.pk
 nggt6c22.firebaseapp.com
@@ -770,6 +768,7 @@ usps.com-trackademh.top
 usps.com-trackfez.top
 usps.com-trackgeo.top
 uspsdhl.com
+vemkelo-rulmero-zormavi.pages.dev	o
 verifypaypalpasswortlive.com
 view-exclusive-document.page.gd
 vital-bridge.netlify.app

@@ -445,7 +445,6 @@ icloud-findmys.info
 id00000000.hubside.fr
 idoff-38130419.tophizz.com
 igrejaabapai.com.br
-image-upscaling.net	o
 imap.m.secure.mail.pancakefiance.org
 imitken.im
 imperijalepote.co.rs
@@ -678,6 +677,7 @@ qvxnqzkxaefgiqhh-dot-millinium.ey.r.appspot.com
 rackspacliningsmaservico.vercel.app
 rainbowenergy.toni-donati.com
 rakuten.co.jp.rekutan.top
+ravmero-dorkavi-vemzari.pages.dev	o
 reactnow886.shop
 receive-dymension.com
 rectifiedbridge.pages.dev
@@ -746,6 +746,4 @@ website-47bd7fff.tfd.qhd.mybluehost.me
 whatsxapp-hk.com
 williamsmithinsurance.com
 wnaozle93.icu
-www.cg643154.tw1.ru	o
-xz8jo-zsi-j7x8-ck9o2-21-11-2026-aa.pages.dev	o
 zgj.bsg.mybluehost.me

@@ -220,7 +220,6 @@ blockblock.azurewebsites.net
 bq3929.webwave.dev
 breakdownsoak.com
 brendaladd.com
-brendol-biz-krostane-flimvaro.pages.dev	o
 bridger-trezor.webflow.io
 bt-101131.weeblysite.com
 bt-103201.weeblysite.com

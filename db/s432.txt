@@ -160,7 +160,6 @@ aolserverq.weebly.com
 aplicable.service-dyakommouad.com
 app-sgm-whatsappcc.com
 app-sug-whatsappcc.com
-app-trezor-starts.pages.dev	o
 app.trust-inst.com
 app9.rodalink-store.my.id
 appcoletafull.online
