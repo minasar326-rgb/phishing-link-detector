@@ -732,7 +732,6 @@ secure.devidotcu.us
 servicesmic.jdevcloud.com
 smartguardnational.autos
 soumya0409-ju.github.io
-sp1ct10-dumval-biz-vumzo-kemti.pages.dev	o
 spotify-clone-iota-ashen.vercel.app
 sso-coin-base-coms-x-authh.typedream.app
 statut-prime.com

@@ -636,6 +636,7 @@ piratic-flap.000webhostapp.com
 pkg.volga.ru
 planetsapart.com
 platone-morto.blogspot.rs
+plavexmorquandralis-zunbraventhis-qeldrax-nexvath.pages.dev	o
 plc-83294312.hgps.ie
 plustakip.com
 point-us.de
@@ -706,6 +707,7 @@ sbiglobal.net
 secure--blockfii-sso-cdn.webflow.io
 sese.vintiqshop.sa.com
 shahmeeraftab.github.io
+shubhanshvk.github.io	o
 ssl-login-moonpay.webflow.io
 sso-robinhood-cdn-com.typedream.app
 sspl.com.ausspl.com.aumail7.sspl.com.aucom.aumail7.sspl.com.ausspl.com.aumail7.sspl.com.aumail7.sspl.com.au

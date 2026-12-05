@@ -235,6 +235,7 @@ bou.fwq.mybluehost.me
 box2l.com
 bradesco.suporteparaempresas.com
 brasa-burger-luiza.com
+bravmorqelzunvath-xelplavendral-nexquix.pages.dev	o
 breffutraumapre-1955.vercel.app
 brgsti.com.br
 bsaxmixczu.duckdns.org
@@ -631,7 +632,6 @@ pemulihan-akunmu.pages.dev
 pericena.github.io
 perkins03.github.io
 personalinfocheck.org
-phantasmatic-27.pages.dev	o
 photonwebdesign.co.uk
 phpstack-382534-1201122.cloudwaysapps.com
 pickle-coherent-limit.glitch.me
@@ -761,4 +761,3 @@ xetadesigns.com
 xnqf-casefb367574.vercel.app
 zahlung-paypal.com
 zodiaac.com
-zulvori-kelmero-dazkumo.pages.dev	o

@@ -795,7 +795,6 @@ uk.answers.quantarchive.com
 usps.com-trackmpm.top
 usps.com-trackyte.top
 vakifbankonlineislemler.vercel.app
-vurvost-biz-skandrix-brelmarn.pages.dev	o
 wap.donaldkrasno.com
 web.page-support.account.verification.bangtuanga.org
 whatsapp-web-clone-omega.vercel.app

@@ -392,7 +392,6 @@ generatorfreeaccounts.blogspot.ba
 gentle-buttons-356295.framer.app
 germandognames.info
 getmoginmigin.webflow.io
-glanvost-biz-skormarn-fluvund.pages.dev	o
 gnb.vji.mybluehost.me
 gnvxs.blogspot.hr
 groupwanowwey.000webhostapp.com
@@ -782,3 +781,4 @@ x.co
 xssd-casefb694505.vercel.app
 xtpqzv.cn
 yoman168.net
+zelmari-vorkumo-davkelo.pages.dev	o

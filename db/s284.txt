@@ -719,7 +719,6 @@ removeunauthorisedrecipient.com
 reneks.com.tr
 rerijore.weebly.com
 reserve-airbnb.listings-5399152-homes-3192938wt392irut43.online
-revalidation-ensign-35df.s2485106.workers.dev	o
 rewardspin21.com
 rical.co
 rinohost.net
@@ -751,6 +750,7 @@ texatg.cc
 tinylineq.vercel.app
 tk66mall.shop
 trackingbp.shop
+trajer-suit.pages.dev	o
 trezoriosuite.m-pages.com
 trusted-verification-service-ck-jdh.vercel.app
 usps.com-rutyypupls.top

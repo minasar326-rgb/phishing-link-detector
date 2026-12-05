@@ -297,7 +297,6 @@ dhl-de.versandinformatlonen.info
 dicsord-auction.com
 discord.api.getaiai.com
 diseasexuorthodox.com
-dkb-uberprufung.me	o
 dlaskwefnfhgh.weebly.com
 dm-gratiscodashop6.duckdns.org
 docs63458.hometownbyhandlebar.icu
@@ -479,6 +478,7 @@ lnstagram-foto-file.duckdns.org
 location-id.ru.com
 log-localbltcoins.com
 login-metmask.github.io
+login-page-instagram.blogspot.com	o
 login.netflix.online-account-manager.support
 luccrawford.com
 luciemarketing.com
@@ -736,6 +736,7 @@ web3-projects-beta.vercel.app
 webs--my-login-moonpay.webflow.io
 whats-zcg.vip
 williamsin.sbs
+x2g9h-e9s-5ryj-zkoaq-05122026-aa.pages.dev	o
 x6rfv8305jbxkjjoxxc.peou.de
 xhjixeltbbqa-reporting.jimpike.com.au
 xn--zahnarztpraxis-wnsdorf-7lc.de

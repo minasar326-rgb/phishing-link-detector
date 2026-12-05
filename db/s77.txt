@@ -432,6 +432,7 @@ get-ethers.com.cp-32.webhostbox.net
 get-for-verified-badge-get-started.vercel.app
 getweb-securi.app.swtest.ru
 geunimilogino.webflow.io
+glavnex-bizz-bremdask-trumdul.pages.dev	o
 glimmery-spring.000webhostapp.com
 glittery-plume-confidence.glitch.me
 go.tgolk.com
@@ -776,7 +777,6 @@ trawlcontrol.dk
 triezooiostart.webflow.io
 trozorhardwarwallet.webflow.io
 trrezzaorrwallett.webflow.io
-trumel-bizz-skorvand-pexlor.pages.dev	o
 tushhpal.github.io
 uasr208.github.io
 unity-new.info

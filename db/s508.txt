@@ -526,7 +526,6 @@ llcanam.com
 lmgxobwjhbznzkbagcylojjhot-dot-gleowayel400503.uc.r.appspot.com
 lmorgane255.wixsite.com
 login-imaps.com
-login.auth-session-login.com	o
 loginhomeinbox.com
 loginn.bdyuk.com
 logn-page-loading.000webhostapp.com
@@ -752,6 +751,7 @@ telstra-107539.square.site
 thirdpointgroup.com
 tkseo.top
 tptoenck.top
+travel-view-5e5b281e26a4024d.minster-a24.workers.dev	o
 trexriostrat.webflow.io
 trezorfaq.m-pages.com
 trzor-app-suites.webflow.io

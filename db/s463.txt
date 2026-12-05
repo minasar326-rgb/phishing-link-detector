@@ -635,7 +635,6 @@ playvideo.hs-sites.com
 plc-39021669.hgps.ie
 plf.fbookcom-27067154.rubabasafaris.com
 ploymentsruti.com
-plurneth-biz-gravund-toskemi.pages.dev	o
 pmafhz.webwave.dev
 pmxovtxvjrtbaxqrksevuvslwa-dot-gloff849483.uk.r.appspot.com
 pomazemovam.000webhostapp.com
@@ -702,6 +701,7 @@ rowpztd.duckdns.org
 royal.mails-delivery.co
 rpost-dek89ff6.theorphic.ae
 rulesfb-w7c7p88m8gyp.webport.ca
+rulmero-vemzari-kazlumo.pages.dev	o
 rustgrate.net
 s.teams.gl
 s1qak7ijdlbh.munty.co

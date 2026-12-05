@@ -527,11 +527,11 @@ lebaran.duckdns.org
 ledger.shield-en.com
 ledgerco-mstart-welcome.pages.dev
 leeh6-ljfuiews-projects.vercel.app
-legre-logon-useng.pages.dev	o
 lep.udec.cl
 like-eposcard.servehttp.com
 linalp.telegramfack.cf
 linuxusersguide.com
+live-ledger-io.wasmer.app	o
 live-tokensmintnow6.vercel.app
 llmood.lv
 lluhaxdxpkpxchko-dot-millinium.ey.r.appspot.com

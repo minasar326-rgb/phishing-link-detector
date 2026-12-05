@@ -712,7 +712,6 @@ send-8u9.pages.dev
 shalini-ark.github.io
 slom-meta.pages.dev
 sonic-0101.github.io
-sp13ct-nurek-biz-koriv-sumel.pages.dev	o
 sso-cdn----coinbasepro--visit-auth.webflow.io
 sso-itrustcapital---sso---auth.webflow.io
 start-ledge-com.teachable.com
@@ -741,4 +740,5 @@ workshopcontenthub.com
 wujk.top
 yearn.fi-home.org
 ytstartsytdf.weebly.com
+zavlumo-dorkelo-ravzari.pages.dev	o
 zzgylc.com

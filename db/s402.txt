@@ -756,6 +756,7 @@ shanky0.github.io
 shengzhoujob.cn
 shipment324.vercel.app
 silent-team-047550.framer.app
+skorvund-biz-plendveth-drimqar.pages.dev	o
 soroborparkandresort.com
 sparkling-longma-443126.netlify.app
 sso-auth.com
@@ -781,7 +782,6 @@ vaishnavi-rathi-pro.github.io
 vhww.cxvzbc.com
 vortex-labs-6r0.pages.dev
 wallett-uphold-en.pages.dev
-waltester-official-programe.vercel.app	o
 web-ledgercom.teachable.com
 web-trezor-suite.pages.dev
 webdekundcenter.weebly.com

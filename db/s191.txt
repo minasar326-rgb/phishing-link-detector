@@ -619,7 +619,6 @@ natesigrater.tk
 nationaldoorcompany.com.au
 natterjackcreative.co.uk
 netflix-clone-1oyfle5bg-glendson.vercel.app
-netflix-clone-ahpn.vercel.app	o
 netflix-free-3months.blogspot.ug
 netflixclone-muriloguerreiro.vercel.app
 netman123.com
@@ -767,6 +766,7 @@ usps.com-trackypv.top
 v.tikobildirim.com
 vercanorv.vercel.app
 web-netcoiins-autth-nav.webflow.io
+welcome-ledgrlive.pages.dev	o
 whatsappchat.vercel.app
 wvvinterbank.lol
 xpwx8e.ezbuyfast.com

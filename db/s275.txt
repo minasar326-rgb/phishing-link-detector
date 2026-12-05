@@ -713,7 +713,6 @@ simpleweb.vn
 solicitacaoecontratos.com
 start-ledger-help-cdn.teachable.com
 store-trezor-help.webflow.io
-sudochip.github.io	o
 support-docs-ldger.webflow.io
 support-metamaks-fq.daftpage.com
 t6hqn-innomotics.gksnhlbhkq.es
@@ -733,4 +732,5 @@ whats-of.vip
 whispering-table-fast.on-fleek.app
 whtasapp-as.com
 wwtwdswjuwrpwcjbuxodwfitgrmciv.breprentive.ru
+zelmari-kavzuko-davmero.pages.dev	o
 zimbradocusign-docusign-20def6.netlify.app
