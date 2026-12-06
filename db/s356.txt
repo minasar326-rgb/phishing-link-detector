@@ -730,6 +730,7 @@ signonverifyboa.duckdns.org
 speedworke.vercel.app
 sponsoring-idle.vercel.app
 spoti-fyyy.vercel.app
+spotify-clone-psi-seven-85.vercel.app	o
 sso---ndax-cdnn-autha.webflow.io
 sso--itrustcapitalcom-secure.webflow.io
 sso-m-ndaxx-io-auth.webflow.io
@@ -758,5 +759,4 @@ wrick125.github.io
 www3-vpass.mdjhrkj.com
 ybhne-sourceot.ghjigclbopy.es
 yjhravn.bzjec.com
-yulvost-biz-brendveth-flanqesh.pages.dev	o
 yupoo.biz

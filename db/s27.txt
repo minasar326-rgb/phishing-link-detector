@@ -730,6 +730,7 @@ royalmail.deliveryfee.co.uk
 rpfoundation.com.np
 rqdrfvibbf.duckdns.org
 rr-b21b51.ingress-daribow.ewp.live
+rt.peoplehello.ru	o
 rueneenilmsrorcuovftermypi-dot-project2-297402.rj.r.appspot.com
 s415361.smrtp.ru
 saferussecurity.com
@@ -757,7 +758,6 @@ tk-store-10.top
 tkmall98.shop
 tokenmint-projs86.vercel.app
 ton-keeper.info
-totbp-ay7-lr5s-ypuj1-10-11-2026-aa.pages.dev	o
 trackmjq.top
 tre-docs-bridge-treiz.webflow.io
 trezor-wallet-r-ss.webflow.io

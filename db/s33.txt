@@ -521,7 +521,6 @@ ktjwxtkctsiwyqgomiyfinqndp-dot-poised-bot-306515.uk.r.appspot.com
 kuciernewlogin.webflow.io
 kumasiwood.com
 lateralpartnerpodcast.com
-lazvori-mavkelo-ravzani.pages.dev	o
 lda-tripoli.com
 learin-suite-triezor.webflow.io
 learn-trezorsuite-auth.webflow.io
@@ -772,3 +771,4 @@ wbavzdqrpaq.tauzetaomega.org
 web-sign-coinbase-pro.pages.dev
 whatswebjzh.com
 windowsactivator.org
+wtransfertfichier.netlify.app	o

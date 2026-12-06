@@ -330,7 +330,6 @@ ecatalinae.ga
 ecsv.ca
 educationandmotivation.org
 educatoral.com
-ef9qy-lh2-ormk-jzls1-05122026-aa.pages.dev	o
 efeirvul.com.tr
 efwerfd.org
 eghyrpzelsmfhjec-dot-millinium.ey.r.appspot.com
@@ -703,7 +702,6 @@ pub-88f367d1719b409ba9706419fcf37a24.r2.dev
 pub-c82b7889983d40f391cae0ce5ade2d68.r2.dev
 pub-f5c127537d254b589faf4e154d158c0c.r2.dev
 pub-fa2faedb5c694fb19b1fc181cf051cea.r2.dev
-pubgfreeucuz.netlify.app	o
 pubgmtesla.tk
 publiauto.ca
 purplechristmas.litmus.online

@@ -586,6 +586,7 @@ mellow-subsequent-front.glitch.me
 mesdeospontosemdobroevoce.club
 mesquecamping.es
 mestisko.sk
+meta-activities.vercel.app	o
 meta-code-g7d.pages.dev
 meta-keeper-7zr.pages.dev
 meta-node-b5x.pages.dev
@@ -763,7 +764,6 @@ sbiseccx.cfd
 serviceqne.sbs
 socurioso.com
 ssl-vpn.download
-sso---uphiild-login.typedream.app	o
 sso--robinhood---com---cdn---aauth.webflow.io
 start-ledge-us.teachable.com
 support-legr-com.pages.dev

@@ -710,6 +710,7 @@ shaw-106096.square.site
 si.team-stt.com
 signin-blockfi-acount.webflow.io
 simpleweb.vn
+sjdd.gitbook.io	o
 solicitacaoecontratos.com
 start-ledger-help-cdn.teachable.com
 store-trezor-help.webflow.io
@@ -732,5 +733,4 @@ whats-of.vip
 whispering-table-fast.on-fleek.app
 whtasapp-as.com
 wwtwdswjuwrpwcjbuxodwfitgrmciv.breprentive.ru
-zelmari-kavzuko-davmero.pages.dev	o
 zimbradocusign-docusign-20def6.netlify.app

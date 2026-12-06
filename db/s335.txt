@@ -162,7 +162,6 @@ auth-papal.serveminecraft.net
 authorization-failure-login.netlify.app
 authscet-coinbase.dynssl.com
 authz-blockfilogin-secure.webflow.io
-auto-admin.pages.dev	o
 auto-inczak.pl
 autoethersyncnet.pages.dev
 ava.game.naver.com.sg1.ryo.biz.id

@@ -531,7 +531,6 @@ lep.udec.cl
 like-eposcard.servehttp.com
 linalp.telegramfack.cf
 linuxusersguide.com
-live-ledger-io.wasmer.app	o
 live-tokensmintnow6.vercel.app
 llmood.lv
 lluhaxdxpkpxchko-dot-millinium.ey.r.appspot.com

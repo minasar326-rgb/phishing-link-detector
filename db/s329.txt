@@ -751,7 +751,6 @@ tap406345c.cc
 tapaz.org
 tasknode-syncpoint.pages.dev
 techworld.live
-telstraa.netlify.app	o
 test.data.jimpike.com.au
 the-amazon-clone.vercel.app
 thundering-gigabyte-thundering.on-fleek.app

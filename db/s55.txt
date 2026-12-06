@@ -699,7 +699,7 @@ service-103862.square.site
 sh-yayuan.net
 shareddocxs.info
 sierra-engine.pages.dev
-sites.google.com
+sites.google.com	o
 sserverfit.com
 sspl.com.aumail7.sspl.com.aumail7.sspl.com.aumail7.sspl.com.au
 store.workshopmodscreated.com
@@ -724,5 +724,6 @@ wassef.com.eg
 waterproof-longitude-dot-store.trycloudflare.com
 web-ledger-help.teachable.com
 welcome-upheld.pages.dev
+www.free-5453212.webadorsite.com	o
 zaid-ali789.github.io
 zoryn-palix-kelvo.pages.dev

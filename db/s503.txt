@@ -1,7 +1,6 @@
 00001062.com
 029786737484042.ybyjmjjjjgy.xyxn.net
 0c42e738-1397-4a8e-89f8-5789db3efc2b-bucket.storage.fleek.co
-0c8mc-179-ts72-8gx52-20-11-2026-aa.pages.dev	o
 103.212.231.131
 132.148.10.226
 159.65.136.185
@@ -364,7 +363,6 @@ f0511021.xsph.ru
 f0546890.xsph.ru
 f0641483.xsph.ru
 f0801302.xsph.ru
-f5538-net-zcol-n8t23-04122026-hh.pages.dev	o
 fabric-flow-auth.com
 facebook-psm.blogspot.bg
 facebook-security-pemblokiran.duckdns.org

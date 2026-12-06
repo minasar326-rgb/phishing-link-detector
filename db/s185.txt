@@ -345,7 +345,6 @@ dizziribbons.com
 django.thebug.life
 dm-gratis-codashop33.duckdns.org
 docsogenprotocolserv.duckdns.org
-dorkavi-kavzumo-murlavi.pages.dev	o
 drop-manta.pages.dev
 dvla.co.uk.pending-refund-apr25.info
 east.linkcau.info
@@ -459,6 +458,7 @@ hemoaw.com
 hhsna00098766.webflow.io
 himavarnika.github.io
 hjuhenleitvmujix-dot-millinium.ey.r.appspot.com
+hklogin.uat.mizuhoscfglobal.com	o
 hogallmarine.com
 home-start-trezir.github.io
 home-trezoor.github.io

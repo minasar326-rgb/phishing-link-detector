@@ -279,7 +279,6 @@ card-service.ml
 cardif.magnetico.dev
 carolemacinnis.com
 case100968332400.top
-catcherhard-beep.github.io	o
 cb08742.tw1.ru
 cbaseahvesignin.gitbook.io
 cbbk89.leisa.org
@@ -746,6 +745,7 @@ pub-f2310596357d4949a26ee11259b90032.r2.dev
 pub-fd74f8c4a2854523b60d46bce1c7421d.r2.dev
 pubgmobilevent.works
 q5df8a.shimura-china.com
+qkshare.whatsappbusinesscloud.com	o
 qnhievqpwnrfcuon-dot-millinium.ey.r.appspot.com
 qpsd226ola.com
 qrielm.com
@@ -819,3 +819,4 @@ warcracker.shop
 webroute-umber.vercel.app
 whats-zbp.vip
 workshop-arts.pro
+www.undianresmi899.blogspot.com	o

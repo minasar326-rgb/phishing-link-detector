@@ -400,7 +400,6 @@ get-treezr-suit-en.framer.media
 getmanta.pages.dev
 gettukouffeinni-9966.vercel.app
 geuweiminilueuogin.godaddysites.com
-gi089-11h-wshh-zgzn4-17-11-2026-aa.pages.dev	o
 giftrobux1000new.blogspot.com
 gifttesla.com
 glplptyidi.ddns.net
@@ -731,6 +730,7 @@ sbcglobal-107985.square.site
 sbisecca.cfd
 schwab-user.it.com
 seanga.com
+sescalante-debug.github.io	o
 shubhamaskcess.github.io
 snwqr.cn
 spellrutine.com

@@ -687,7 +687,7 @@ s1ivewv-1.ru
 sad-easley-42c2d4.netlify.app
 safepagerules.162-240-158-29.cprapid.com
 salam228.wixsite.com
-sangam941.github.io
+sangam941.github.io	o
 sap1306bgk.cc
 sap25138yp.cc
 sap2996sdo.cc
@@ -700,7 +700,6 @@ sso-trezor-hardware-io.webflow.io
 stellar-vault-3e8.pages.dev
 storm-valley-beacon-signal-forge.pages.dev
 suastaxasecontratos.com
-t64wn-401-6tb5-v3if9-05122026-aa.pages.dev	o
 tavrel.click
 teams-vexarena.com
 texas-go.cc

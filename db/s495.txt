@@ -231,7 +231,6 @@ bndecostarica.atwebpages.com
 bocpvegdwxmamymsbzhwkblgxi-dot-gl9393jan.uk.r.appspot.com
 bogakaera.com
 boi365mobileapp.com
-bookermann.netlify.app	o
 booking-order.pl-id97118124.xyz
 booking.id-98912.eu
 boring-diffie.31-210-39-124.plesk.page
@@ -733,6 +732,7 @@ txb9l.com
 ukrposhta.auiq.top
 upholdglogiin.gitbook.io
 us-en-coinnbase-strt.pages.dev
+us-trezr-start.pages.dev	o
 us-uphold-login.pages.dev
 usps.com-tracking-helpsaj.cc
 vctxwo.cn

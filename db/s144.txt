@@ -183,6 +183,7 @@ att-mail-server-107254.weeblysite.com
 att.ei.stage.att.com.anes.p.ttf.p3c.xyz
 attcom-100496.weeblysite.com
 attdomain4services-106165.weeblysite.com
+attmailerupdate-108544.square.site	o
 attmailsupport-109584.square.site
 attnet-101138.weeblysite.com
 attupgradeteam365.weebly.com
@@ -441,7 +442,6 @@ gerarcadd.000webhostapp.com
 germotors.com
 getuniques.buzz
 gmngt.blogspot.am
-go6739.craftum.io	o
 goofy-elion-85f79a.netlify.app
 google-com-106.10001mb.com
 gospaconsulting.com
