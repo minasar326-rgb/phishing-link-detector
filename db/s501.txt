@@ -9,6 +9,7 @@
 140f2eea.wtrf.pages.dev
 157.245.144.119
 162.241.124.157
+165-154-235-16.cprapid.com
 167.71.97.224
 1688-kf.vip
 18.117.220.123
@@ -56,6 +57,7 @@
 7u8i94e3.000webhostapp.com
 8.219.202.181
 87438738278399348977459-secondary.z13.web.core.windows.net
+8fejt-g3z-upvt-3ngf2-05122026-aa.pages.dev	o
 99yh4.com
 9bxetl5g1.top
 9d662b531e.nxcli.net
@@ -518,6 +520,7 @@ lean-just-parsnip.glitch.me
 learningimpactmodel.com
 ledgeirlive--walletios.webflow.io
 ledgerliv-app.webflow.io
+ledgerlive-en.com
 lerabs.web.app
 levinhoogaming.com
 library-fifth-lt-juice.trycloudflare.com
@@ -747,6 +750,7 @@ trezor-logeen-grow.pages.dev
 trezorio-start-usa.pages.dev
 trezzrsuite-review.vercel.app
 trzro-bridge-user.pages.dev
+tw-support.com.es
 uaid.tap43250vn.cc
 update-info.vercel.app
 updateaccountattmail-107698.weeblysite.com

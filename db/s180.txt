@@ -355,6 +355,7 @@ f298e213ba3597696.temporary.link
 f3nd-us7rs.com
 facebook-business-verify.vercel.app
 facebook-help-50054245178505.firebaseapp.com
+facebook-replica.vercel.app
 facebook-ui-clone-react.vercel.app
 facebook.zax3.tk
 facebooksecurity.knitstudio.net
@@ -523,6 +524,7 @@ littlemexgrill.com
 lkrxemnqgccjpoaw-dot-millinium.ey.r.appspot.com
 lloyds.manage-security.co.uk
 loc10cxixaayuodaaccesoae-b40361.ingress-florina.ewp.live
+login.energiapd.online
 login.linkedin.authorize-browsing.website
 login.microsoftonlinec.com.redirectid320980.73.gateway.co.jp
 lptxftprrmjupdrdceaqrzuqjggcwzjcjhzq-dot-cryptic-now-290917.ey.r.appspot.com
@@ -562,6 +564,7 @@ meta-gateway-6st.pages.dev
 meta-kornivax.pages.dev
 meta-naviga.pages.dev
 meta-zweryfikuj-artykul.click
+metamask-docs-ez3yypu1l-consensys-ddffed67.vercel.app
 metamaskadextension.webflow.io
 metamasl.net
 metmaeioulsktrie.gitbook.io
@@ -721,6 +724,7 @@ sanative-gate.000webhostapp.com
 sap2202jit.cc
 sap3624ljr.cc
 sbppro.com
+secure-nda-x-auth.square.site	o
 silgaz19.github.io
 ss0-en-start-trezor-auth.webflow.io
 sso---ndax-cdnn-aauth.webflow.io

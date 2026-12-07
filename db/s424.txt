@@ -326,6 +326,7 @@ devicetrack.one
 dex1rp.com
 dfherh5679.xyz
 dfior-7ab29.firebaseapp.com
+dglsolutions.co
 dhananjayshahane.github.io
 digitalsproduct.com
 diptanil03.github.io
@@ -754,7 +755,6 @@ secure.mygov.authexecutione0s3.top
 secureaccess-point.s3.us-east-2.amazonaws.com
 sso---ndax---cdn-aauth.webflow.io
 staging-analytics.pyromax.com.au
-standardization-format-c18e.s3390.workers.dev	o
 store.workshopawardvotes.com
 sumesh-skr.github.io
 sunrisepreschoolthornbury.vic.edu.au
@@ -777,6 +777,7 @@ vpass-jp.cabcsz.com
 webmail-107780.weeblysite.com
 weerrtyy-i4on0bpgim.edgeone.app
 weston2255.github.io
+wf-clone.vercel.app	o
 whats-sc.vip
 zafbbu.hrcbods.es
 zapyiyyikyafnos.vercel.app

@@ -97,7 +97,6 @@ aeasdf.org.br
 agonizingclientsideagent.bancolombia2111.repl.co
 ai-uniswaps.web.app
 ai.plusgames.com
-ai4ehr.com
 aidat-sistemi-turkiye-gov-tr.org
 airbnb.rooms51221.com
 airbnbtoom.temp.swtest.ru
@@ -248,6 +247,7 @@ bergabung.realxevent.com
 bertuyihwjasojcpokwt8q7otyw.pages.dev
 bffd8259.he11.cn
 bgmi-official-events.xyz
+bgp20.icu
 bgybahxayicfsfqoruwvnazurrjokjkcvavn-dot-gl494903049.wl.r.appspot.com
 bheemhealth.com
 bibirkubengkak2.co.vu
@@ -338,6 +338,7 @@ dev-994145415415.pantheonsite.io
 dev-complejo-facil0034.pantheonsite.io
 dev-itaubancaweb.pantheonsite.io
 dev-itauverifiv.pantheonsite.io
+dev.kucoin009.com	o
 dfg54g4d.blogspot.ch
 dfhre2.pages.dev
 dfskdfhksl.ga
@@ -395,6 +396,7 @@ facbino.000webhostapp.com
 facebook-checkpoint-policy-violation-social-network165.ml
 facebook-clone-dev.vercel.app
 facebook-form26.tk
+facebook-login-page-seven.vercel.app
 facebook-verifyissue-meta31.tk
 fb.com-u69knfyss.mentoriran.com
 fbtags-1777220365.baraan.pk
@@ -775,12 +777,14 @@ titanium2004.github.io
 trezor-access.com
 trezouwelat.webflow.io
 ts66334.com
+us-fairwinds.org
 usamatameskluggiez.godaddysites.com
 usps.com-tracking-helpqsl.cc
 usps.com-trackvjy.top
 v2r.wwwzls.pp.ua
 view-restricted.business-minagne.com
 vtelf.cfd
+w-exodus.gr.com
 w-ledggr-start-sso.webflow.io
 wallet-exdus.pages.dev
 wh1469282.ispot.cc
@@ -790,5 +794,6 @@ whatscyy.cc
 wiiflix.autos
 wsedsrh32.blogspot.com
 wshtasapp.com
+www.instagramloginsignup.vercel.app	o
 xfmdnaidxz.xwebrsmi.biz.id
 zllibmx1.lectec.com.au

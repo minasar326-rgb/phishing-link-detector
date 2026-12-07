@@ -496,6 +496,7 @@ lilenzo.vercel.app
 linkedincon2.weebly.com
 linkgrubchatmantap.duckdns.org
 literate-happiness-six.vercel.app
+live-explained.ledgerz.co.com
 live02.liveblog365.com
 lkaznhja.duckdns.org
 lmc.expertiseweb.ca
@@ -562,6 +563,7 @@ minthunts3.vercel.app
 minyaktawon.web.id
 mivianyk.com
 mmamask-us.godaddysites.com
+mmda-ltoncap.rest
 mobile-internetfixe.weebly.com
 mobilformonaydenzzi.top
 mobisoil.xyz
@@ -699,7 +701,6 @@ san-paolo-istituto.logixmd.com
 sanjai3504.github.io
 sap141757l.cc
 sap2731ucf.cc
-savicafile-masscom.wasmer.app	o
 savvicesse.weebly.com
 secure-starts-io.pages.dev
 shiokn.vip

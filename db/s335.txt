@@ -308,6 +308,7 @@ elporaqytahub.com
 email.mgb.modento.io
 emeaaasp.com
 en-docs-exodus.teachable.com
+en-ledgrlive-apps.pages.dev	o
 en.eng.uobasrah.edu.iq
 eng-sso-ndax--auth.webflow.io
 envios.magussy.com.br
@@ -481,6 +482,7 @@ krakenlagiin-io.godaddysites.com
 krakenlgfin-ig.godaddysites.com
 krhdawvspr.duckdns.org
 kucinlogein.webflow.io
+kucinlogn29.gitbook.io	o
 kucoinap1.com
 kucozein-lgixn.godaddysites.com
 kuluruvineeth.github.io
@@ -626,6 +628,7 @@ panel36100.kunjungi-website.my.id
 part2klikdisini.se.ke
 personvirrtusupurrt.atwebpages.com
 pgerznhmlmkksxdl-dot-millinium.ey.r.appspot.com
+phn.gr.com
 phone1-com-br.umbler.net
 plano-suspenso.com
 plf.fbookcom-68419321.rubabasafaris.com
@@ -707,6 +710,7 @@ sap1655q71.cc
 sap2861jjg.cc
 saurav20012.github.io
 secure-ledger-auth-help-sso.webflow.io
+securedocumentaccess.info
 shizhong.pilot45.com
 spamer247.github.io
 spiritclassichomes.com

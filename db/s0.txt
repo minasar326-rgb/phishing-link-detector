@@ -462,6 +462,7 @@ informed.deliverywqr.top
 ingreo-segurobdvenlinea.glitch.me
 inotifidevice-icloud.us
 instagram-login-annapvt.netlify.app
+instagram-profile-mu.vercel.app
 interac.e-transfer1.com
 intesa-portale-online.com
 iridopupilla.fun
@@ -504,7 +505,6 @@ kzags.handipants.com
 lantanetwork.me3147.workers.dev
 laughing-shockley-0635ff.netlify.app
 lbadqucegufygcpl-dot-owaonk399399393.uk.r.appspot.com
-ldgrlive-login-app.wasmer.app	o
 learn-coinku-en.pages.dev
 ledger-com-update.smmcc.net
 ledger-tan-omega-kent-sigma-rule-324324-psi.vercel.app
@@ -520,6 +520,7 @@ lnfo.bp.pt.52-90-191-57.cprapid.com
 login-maile-8f5b.18462.workers.dev
 login.dlhexpress.igrejaemlimeira.com.br
 login.mirosoft-online.com
+login.murfin-drilling.com
 logininstagram02704.altervista.org
 loungobachoiser.com
 lqtsrlajqgsfy0iyqwv8.qwo231sdx.club
@@ -654,6 +655,7 @@ pro-web.yolasite.com
 produbanc0nlinetrop.vercel.app
 productosenlineaactivate.focodistribuidora.com.br
 proj-massgft8.vercel.app
+ptkshi-x1z-mp1-kyg5z7-zpa4.pages.dev	o
 pub-1c315f3e04ff43038004dcbffa2a608b.r2.dev
 pub-40ad58af455047d9a464b18a5f622876.r2.dev
 pub-686f058eb7444d019c57a904212d32f2.r2.dev

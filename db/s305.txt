@@ -309,6 +309,7 @@ denoconst.ir
 dev-avia-dental.pantheonsite.io
 dev-ca-operations-courantes-gerer-beneficiaires.pantheonsite.io
 dev-taptap.pantheonsite.io
+dev.regent-lighting.co.in	o
 dfgcvrertreyreyyr.blogspot.com.by
 dhl-expreess.hopto.org
 dhl-uk.akkik.shop

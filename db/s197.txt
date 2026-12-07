@@ -229,6 +229,7 @@ bastard.dnsup.net
 bb-informe100.000webhostapp.com
 bbvbsvrkatilimcekilis.duckdns.org
 bell-101767.weeblysite.com
+bgp16.sbs
 bicicentroslezama.com
 bit.um.ac.id
 bitmardtlogin.webflow.io
@@ -353,6 +354,7 @@ facebook-clone1-nine.vercel.app
 facebook-id7-com-ua.1gb.ua
 facebook-login-security-customer-support-ticket-266744.taytadomains.com
 facebook-psm.blogspot.hk
+facebook-support-secure.vercel.app	o
 facebookpost-8294611530.afristream.tv
 fallacious-honorable-tarantula.glitch.me
 farm.sharingeconomy.vn
@@ -472,6 +474,7 @@ join-grup-xxxxx02.duckdns.org
 join-whatsapp18.duckdns.org
 joinmmbks.memkbash.ga
 joins-wagrupsk.duckdns.org
+jpg94.sbs
 jppost-azo.top
 junhocommg.xyz
 junicarts2.com

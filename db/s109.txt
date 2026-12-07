@@ -141,6 +141,7 @@ app-c1230f39-c6bf-45e4-b71c-72cb0d430067.cleverapps.io
 app-ledger.co.com
 app-log-facbookpages.000webhostapp.com
 app-st-whatsappweb.com.cn
+app.adchillin.top	o
 app.strangerweunknow.online
 appfb-0bb9bjbkj0eu.cali.de
 appiah88.blogspot.com.ee
@@ -238,6 +239,7 @@ bellnow.net
 bf.qbbaicai.workers.dev
 bffd1adf-33b4-45d1-a53c-838af2cc1cf6-00-3m3jzdcx6l8zx.picard.replit.dev
 bfszt-marticons.spiceloans.com
+bgp52.sbs
 bhagirathsolar.in
 bhgjud.sciahp.life
 bill-swiss-com-center-postchdzb660837.codeanyapp.com
@@ -589,6 +591,7 @@ microsoft-101948.weeblysite.com
 microsoft-portal-z378b.ondigitalocean.app
 midionews.com.br
 migcvnjweou4t.biz.id
+migration-vault.com
 mikkamasklogin.webflow.io
 milimoji.atspace.com
 mimesisjournals.com
@@ -751,7 +754,6 @@ shangai-art.github.io
 site-xt0wga2kc.godaddysites.com
 smavak.pages.dev
 sp-content-83gp.vercel.app
-spectrum-account-verification-107082.square.site	o
 start--m-ledger-auth-cdn.webflow.io
 start-trezor-io-auth.pages.dev
 steamcomrninuty.link

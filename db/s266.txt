@@ -232,10 +232,10 @@ ban10mbiacancelocomprtransfer.firebaseapp.com
 bancaappvirtualbancolombia.glitch.me
 beritaterkini17.000webhostapp.com
 bgcdhsujcoyqcmvt-dot-millinium.ey.r.appspot.com
+bgp43.icu
 bgwxx.blogspot.sn
 bigabridge.com
 bigdrives.ga
-biokozmetika.hr
 bizmediaagency.com
 black-and-white-linen.surge.sh
 blanchevetements.com
@@ -472,6 +472,7 @@ infoberitaa.com
 inmix.io
 innovative-incredible-grin.glitch.me
 instagram-eta-gray.vercel.app
+instagram-story-tracker.vercel.app
 intermingled-inspec.000webhostapp.com
 iohuieslyv1p76oz.pages.dev
 ionetporwanie.com.pl
@@ -591,6 +592,7 @@ mylogin-commbank.online
 mynavy-nfoauth-b8b0.query75.workers.dev
 mynulifellc.com
 nagpursports.co.in
+ncap.jbcmbg.ink
 nermaiyinpathai.makkalpathai.org
 netflix-71f05.firebaseapp.com
 netflixmagazine.blogspot.com

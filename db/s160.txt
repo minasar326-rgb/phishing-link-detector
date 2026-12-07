@@ -82,6 +82,7 @@ accounts.snap-chat.gq
 accountx.serveirc.com
 acesfroud-acoy.000webhostapp.com
 acikdenzkatilim.xyz
+acilfov.ro
 acolmenadeisra.com
 acontsuspend-alertspaqes0.gq
 acsfpynet-jp.com
@@ -323,7 +324,6 @@ earn2ever.com
 economiaevarejo-com.preview-domain.com
 eefcbe3d.hotdzk.shop
 eenq.danfysik.de
-egh9n-ztp-bcdp-7rank-05122026-hh.pages.dev	o
 email-btinter.weeblysite.com
 empty-shape-9498.damnsb88.workers.dev
 en-begiin-ledger.pages.dev
@@ -552,6 +552,7 @@ messagerie-orange354.yolasite.com
 messenger00768.blogspot.hu
 meta-jyson-raliv.pages.dev
 metaeaglefc.com
+metamask.backup.bau-sv.org	o
 metamaskio-wallet.webflow.io
 metamaskk-logon.yolasite.com
 metamschrouuknsion.webflow.io
@@ -570,6 +571,7 @@ mlbbc0ysykq.terbaru-2023.com
 mlclaimgg.duckdns.org
 mlcvip-store.cc
 mm39sg6.top
+mmda-ncaplto.surf
 mmda.eu.cc
 mobilesbankings.onlinesupp-bdocomphs.workers.dev
 mon-paiement.web.app

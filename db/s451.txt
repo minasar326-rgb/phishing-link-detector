@@ -158,6 +158,7 @@ app-list-92152.casa
 app-nu-conta-resgate.com
 app-suporte.onlinewebshop.net
 app-tht-whatsappcc.com
+app-trustwallet.st
 appeal-submit-review-issue-remove-page-terms.vercel.app
 appen-vipps.com
 apple-accout.live
@@ -551,7 +552,6 @@ lfveexeohpnonbojrgyycsqjxb-dot-gleowayel400503.uc.r.appspot.com
 lgunxlajidubjxzx-dot-millinium.ey.r.appspot.com
 libreriaescolar.com
 lifesaverlady.com
-lighthouse.traxx.top	o
 link.anyrecharged.com
 lioyds.bank-cancel.online
 live-azuki.com
@@ -742,7 +742,7 @@ ril-sec.com
 rjtmz.blogspot.li
 rm-reschedules.com
 rm-shipment-fee.com
-roblox.com.kz	o
+roblox.com.kz
 roksoindia.com
 rowaisakram.github.io
 rrmlinhcxvrvyxaz-dot-millinium.ey.r.appspot.com
@@ -785,6 +785,7 @@ upholdnxlogin.gitbook.io
 usmeta-maskloogn.godaddysites.com
 usps.com-trackknb.top
 usps.com-tracknlq.top
+vipbio.net	o
 vvips-hot.sbs
 webmailreconnectdirectscript.framer.website
 winteau-uk.qpon

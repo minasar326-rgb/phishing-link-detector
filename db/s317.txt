@@ -143,6 +143,7 @@ app-ccm-whatshktw.com
 app-l-start---ledger-auth.webflow.io
 app-ripristino-homebanc.com
 app-trzr-suite-sso.pages.dev
+app.ledger-live-wind.io
 appfbk-yeou4tys.polkuverkosto.fi
 apple.appleidrj.xyz
 appleid.apple.com.order-detail.info
@@ -215,6 +216,8 @@ berbaringyapp-kuykali.forumz.info
 bestonlinemarketing.top
 bet365-sz.com
 betalen-online.com
+bgp02.icu
+bgp96.sbs
 biskotatasik.blogspot.com
 bitbmarrtloogiin.webflow.io
 bkpjapan-indo9.mefound.com
@@ -534,6 +537,7 @@ makaynzatlamakaynhchich.blogspot.com
 market.fracquith.com
 masuk-grub-whatsapp-virall2022.duckdns.org
 mayacompu345terwir.ru
+mayhulikammda-govph.com
 mcsof-file-offce.glitch.me
 meli-details-challenge.vercel.app
 member-account-colis15d2ff5.com.swtest.ru
@@ -586,6 +590,7 @@ navigatedapps.pages.dev
 naxcom.es
 ndax--loging-run.pages.dev
 netcoinesloginplatform.webflow.io
+netffllx.20-115-123-195.cpanel.site
 netflix-calc.vercel.app
 netflix-clone-olive-omega.vercel.app
 netflix-secur.rondoniatual.com

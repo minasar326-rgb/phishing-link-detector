@@ -476,6 +476,8 @@ ingotlilycushion.com
 insentient-workload.000webhostapp.com
 instagram-clone-tau-seven.vercel.app
 instagram-facebookasistance.ml
+instagram-frontend-azure.vercel.app
+instagram-rosy-alpha.vercel.app
 instagram.bejooor.ir
 instaqram.cam
 inter-emforthetcaion.duckdns.org
@@ -756,7 +758,6 @@ sbc-101792.weeblysite.com
 secure-upheld-page.pages.dev
 shop.futocoin.cc
 signiin-coieenbase-pro.framer.media
-skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev	o
 sso--itrustcapital--aauthh.webflow.io
 sso-cnd--ndex---auth.webflow.io
 suite-trezor.click

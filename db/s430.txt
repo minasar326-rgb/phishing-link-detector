@@ -521,6 +521,7 @@ lcdigital.screening.live
 lcloudinfo.us
 learn-base-extension.pages.dev
 learned-seen-pluto.glitch.me
+ledger-eng.com
 ledgerlivewalle.com.go-wledgerlive.com
 ledgerlivewalletdownlad.webflow.io
 leebiopharm.com
@@ -652,6 +653,7 @@ ofertasdenatal.club
 offce4765voice-messagecenter-listentmessage-officemessage0ffce3.s3.eu-de.cloud-object-storage.appdomain.cloud
 office365suporf.dynv6.net
 officemicrosoft4cc17ac0369d77b37b0126363c5a814f4cc17ac0369d77b3.sharepointsoft.workers.dev
+on-ledger.org
 onedrivenotify-index.weebly.com
 onlinebasvurunoktam-finans.vercel.app
 onlinebdo.acc-loss.workers.dev

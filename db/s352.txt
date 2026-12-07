@@ -383,6 +383,7 @@ event-garena-ff1231.duckdns.org
 evgsw.blogspot.fi
 evosnotnot-joingrupxome.duckdns.org
 ewwo2ppxzoafs.appspot.com
+ex.odus.to
 excel-cloud-document-2021.square.site
 exchange.kraftonevent.com
 exfy.xyz
@@ -489,6 +490,7 @@ hsbc.stop-online-payments.com
 hsbcinfo.com
 hub-ledgr--support.webflow.io
 hysuspkohgabybje-dot-millinium.ey.r.appspot.com
+i-exodus.co.com
 icloud-connexion.com
 icloudwebus-ext04.help
 ighelpforms.tk
@@ -503,7 +505,6 @@ infologinvalidate.ddns.net
 ing.mijn-2dehands.icu
 instaclone726.herokuapp.com
 involved-focus-324058.framer.app
-irarities.com	o
 isaingenieriaca.com
 isshyahyisrael.com
 itg2host.com
@@ -755,6 +756,7 @@ rules.fbcom-4v7cbcfdj.darryl-siemreap.info
 s1.hkcjsg007.workers.dev
 saadgadgetsbd.com
 sad-lehmann.107-172-140-146.plesk.page
+safepal-v.io
 safety-profiles-fb-ads-156388886.vercel.app
 safetystandardsmarketstorm.vercel.app
 safrem.com
@@ -794,3 +796,4 @@ whats-zuq.vip
 whatsappgu.com
 wholesale.gs.bg.dev.nexusbrands.eu
 wsec06-banko.e-galicia-ar.com
+zermari-kuzvori-lavmero.pages.dev	o

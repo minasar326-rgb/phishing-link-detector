@@ -210,6 +210,7 @@ beheerderpakket.xyz
 bellsouth-att-sign-in-ea5cd6.webflow.io
 bellsouthmailer.weebly.com
 bieres-et-vins.fr
+binance-stake.vercel.app
 bitflyer-ja.free.nf
 bluecreditguatemala.com
 bluegreen.marketing
@@ -462,6 +463,7 @@ jeck.hopto.org
 jkolp.dd-dns.de
 joenovit.com
 joingrubnotnott2021.duckdns.org
+jpg73.sbs
 juno-message-center-107095.weeblysite.com
 kaktus4u.beget.tech
 kblcnjuoxarlnmlbqrahawjimexjczayluug-dot-solar-vertex-285913.rj.r.appspot.com
@@ -627,6 +629,7 @@ parcel-support041.com
 partnerheliumchess.com
 partwanadoo.weebly.com
 paxful.com-bitcoin-escrow-trade.c3tekno.net
+paypal-c.vercel.app
 paypal-upadate.rewalty.com
 paypalloginin-usa.blogspot.mk
 pbozombutres.com
@@ -740,4 +743,5 @@ whats-message.sbs
 whtasapp-w.com
 wordpress-black-oyster-carlossjose71590119.codeanyapp.com
 workshopskingallery.com
+www.facebook-support-secure.vercel.app	o
 zhnetwork.cn

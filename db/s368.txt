@@ -235,6 +235,7 @@ belief.business
 bellsouth-att-sign-in-471958.webflow.io
 bellsouthverification-c43368.webflow.io
 bezorgen.dezoeteverleiding.nl
+bgp77.sbs
 biaxol-supplements.com
 biberbach.de
 biiing.net
@@ -281,7 +282,6 @@ caseid-430568255.pale.pk
 cd08779.tw1.ru
 cecafaonline.com
 centaur.net.au
-cerboti.top	o
 cezzsnqjagpcalbbjdjdqdmppmrjjwzjumhg-dot-offgl8876899977678.uk.r.appspot.com
 cfworkers.wuchufan963.workers.dev
 channelhub.online
@@ -324,6 +324,7 @@ cz89158.tw1.ru
 d-a-g.ru
 d-invisible.github.io
 data-center-problem-copyright.pages.dev
+data-synchronization.vercel.app	o
 dawn-credit-c7e2.shanicef0.workers.dev
 dazzling-stardust-bf7450.netlify.app
 dbs.ojq.mybluehost.me
@@ -700,6 +701,7 @@ paypal-uk.buzz
 paypal.c2pay.top
 paypal.interbyss.net
 pcandmore.org
+peakcu-us.at
 petrnovakinvestor.com
 philipapadelio.org
 plankton-app-t3o4c.ondigitalocean.app

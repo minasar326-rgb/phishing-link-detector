@@ -140,6 +140,7 @@ annzon-bkauxb-co-jp.odnzgfa.buzz
 ant.fabbs.xyz
 aoldomaincenter00.weebly.com
 apligmo.center
+app-ledger.st
 app.adobe-transaction.com
 app.fbmgnd-pages-wd.v0m3ljmqvg-jqp3vvon7350.p.runcloud.link
 app.freemcjava.ml
@@ -620,6 +621,7 @@ mettamasakloinn.webflow.io
 mewitend-weboutcheck.vercel.app
 microbilling.company
 mjapi.beianjiaoyu.com
+mmda-ltoncap.in
 mobilebdo.account-termination-8a1.workers.dev
 mobille-app-hiper.xyz
 modest-brown-84c7ff.netlify.app

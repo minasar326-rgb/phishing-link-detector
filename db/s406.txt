@@ -293,6 +293,7 @@ claimdsini.duckdns.org
 classy-centaur-7b971d.netlify.app
 coda-shop17-free.duckdns.org
 codecraft7.github.io
+coinbase-btc-15m-demo.pages.dev	o
 coinmacexpress.com
 com-kraken-cdn.pages.dev
 com-trackebv.top
@@ -355,6 +356,7 @@ eyqxdew4bc.3521.monitorminor.com.tr
 ezdrivema.com-siuiub.top
 f0540433.xsph.ru
 f1de1lit1.cc
+facebook-authn2.vercel.app
 facebook-bukasesi21196.hwgd.biz.id
 facebook-verifikasi35.webnode.page
 facebookblocked-id.tk
@@ -380,6 +382,7 @@ fmbjc.blogspot.li
 fmtjyh.blogspot.md
 fnatmjevjoeoucws-dot-millinium.ey.r.appspot.com
 fortunatex.net
+fpjtth.cloud
 france.busiiiness.click
 free-fb-login.vercel.app
 free.arshyamhmdy1386.workers.dev

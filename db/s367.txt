@@ -330,6 +330,7 @@ f.adr.com.ua
 f0567312.xsph.ru
 f0641397.xsph.ru
 facebook-blog-com.blogspot.hu
+facebook-front-iota.vercel.app
 facebook-policyform156.tk
 facebook-security-login.github.io
 facebook.fb.za.com
@@ -762,4 +763,5 @@ wd2752.top
 welcom-sso--ledgercom--cdn.webflow.io
 whats-or.vip
 whats-zbm.vip
+xelnexzunbravath-morplavquorium-qeldral.pages.dev	o
 xyn-meta-cork-biz.pages.dev

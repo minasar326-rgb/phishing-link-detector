@@ -26,7 +26,6 @@
 1nttncj.xdk8ax.cn
 2022freeskin.duckdns.org
 204.138.104.239
-2060thenewton.hostel.town	o
 208.109.12.211
 22059-4621.s1.webspace.re
 23.95.218.162
@@ -142,6 +141,7 @@ antiphonon.com
 antoniodiwait.com
 aoigydlslfmhtdgl-dot-millinium.ey.r.appspot.com
 aol-103710.weeblysite.com
+ap-exodus.com
 aphf8275.square.site
 api.vnetech.ai
 app-io-trezo.square.site
@@ -229,6 +229,7 @@ betaspace.dev
 bethaniaamsaluabeselome.com
 bhhzlnpsydfnyeqw-dot-millinium.ey.r.appspot.com
 billing-account-suspende-5316c.firebaseapp.com
+binance-red-packet.vercel.app
 bippersonasprovincias--patriciaboido.repl.co
 birexbank.pages.dev
 bitstrokeart.com

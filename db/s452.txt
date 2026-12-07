@@ -155,7 +155,6 @@ att-103203.weeblysite.com
 att-103931.square.site
 att-105670.weeblysite.com
 att-106671.weeblysite.com
-att-106724-106104.square.site	o
 att-107517.weeblysite.com
 att-108592.weeblysite.com
 att-109704-103793.weeblysite.com
@@ -471,6 +470,8 @@ infra.serv00.net
 ingdiba.burrow.link
 inherens.com
 inourtown24.cyou
+instagram-chi.vercel.app
+instagram-clone-kappa-one.vercel.app
 instagramcombanidosshopauth2authorizewergresponsetypecode.vercel.app
 instascram.000webhostapp.com
 instgaramfollow.netlify.app

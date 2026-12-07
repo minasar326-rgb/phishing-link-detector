@@ -228,6 +228,7 @@ bellacct.weebly.com
 bellsouth-att-sign-in-386d1b.webflow.io
 bf143bd2.simptrue.com.cn
 bgeneral-cuenta.webcindario.com
+bgp28.sbs
 bgrhtw.blogspot.md
 bhh.mred365.cn
 bigpondupdatenote.weebly.com
@@ -401,7 +402,6 @@ gadgetdigger.co.kr
 galesayers.com
 gangayu.com
 gbeirewa.weebly.com
-gebyar-shopee41.blogspot.com	o
 geekxz-link-ld-form-go.offixz.bond
 gelecegenefesolun.com
 gemini-logins-us.webflow.io
@@ -517,6 +517,8 @@ lcloud.inc-k.us
 lcloudd.co
 leagueofiegends-com-3950rp.000webhostapp.com
 ledgarlive.dydx-logi.com
+ledgelive.ledg.gr.com
+ledger-live-wind.io
 ledger-wallet.netlify.app
 ledggrliv--wallet.webflow.io
 letrantelu.com

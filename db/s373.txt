@@ -271,6 +271,7 @@ claimitemnew.dnset.com
 claimreward.net
 cmazar.atozgroup.ir
 cnnnewsusa.hs-sites-eu1.com
+coinbase-grant-api.vercel.app
 coindsedextension.webflow.io
 cold-meadow-ed58.edgarsutto-n-6286-2-0-4.workers.dev
 com-okin.top

@@ -153,7 +153,6 @@ apple.youis123321.workers.dev
 appleid-678328.apple1.report
 appvel.cn
 apuestasfutbolclub.com
-ar3it-19.alanachampagne614336gw2bt4xa.workers.dev	o
 ardentig.top
 areoszc.000webhostapp.com
 armandoluis.wpenginepowered.com
@@ -356,6 +355,7 @@ ezdrive.com-5cwh.xin
 f0537387.xsph.ru
 f0658947.xsph.ru
 f3174354.7iz2pl.shop
+facebook-clone-zeta.vercel.app
 facebook-help-3003428746303.web.app
 facebook.market-place-c.tk
 facebookcom-92734592.drwax.as
@@ -697,6 +697,7 @@ shaw-101616.weeblysite.com
 sho-shop.vercel.app
 shopeeping.top
 snor-meta-flin-biz.pages.dev
+sportdabdtdasioilnosna-cz.shop
 sqmoo.abscond3.com
 srilw.vercel.app
 sso-ent-netcoins-com---cdn-n-auth.webflow.io
@@ -723,3 +724,4 @@ web-trez-woltz-auth.pages.dev
 whatsappb.ru
 workshopmodsreview.com
 xzdnaidsz.lyananxpusatx.biz.id
+zuqpbp.icu

@@ -145,6 +145,7 @@ aolmaiillogin.blogspot.pt
 apedkhngqp.duckdns.org
 app-757525442.petlove.nu
 app-8e71b967-7729-413f-a888-db4327b9d071.cleverapps.io
+app-exodus.com.co
 appcardapio.com.br
 appeal-1589132012.cloud
 appeal-my-feedbacknow.web.app
@@ -290,6 +291,7 @@ co.pattykennelly.com
 codaeventt.duckdns.org
 codoshope.my.id
 coinbase-signin.vercel.app
+coinbase-smartwallet-app.vercel.app
 colekspint.mrslove.com
 collect-hoki.com
 com-tracking-helpsxy.cc
@@ -633,6 +635,7 @@ mwhvgcdttkjc.wcnv20.cn
 mxktggmt.wiki
 mxpulhceunltuyzw-dot-millinium.ey.r.appspot.com
 mxshnmuzwwbthfeq-dot-millinium.ey.r.appspot.com
+my-ledger.net
 my-site-104905-109718.weeblysite.com
 mybecu07account.serveirc.com
 myjtz.blogspot.bg
@@ -706,6 +709,7 @@ portal-ndax---io-cdn-aauth.webflow.io
 portal-tresor-wallet.pages.dev
 portal-web-ndax-io--cdn--auth.webflow.io
 portalcliente.jelastic.saveincloud.net
+portfishtackles-de.com
 postoffice-trackuk.com
 postrem-9817261366.design-planb.de
 powereduser.shop
