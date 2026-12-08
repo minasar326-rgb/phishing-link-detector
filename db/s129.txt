@@ -338,7 +338,6 @@ dev-994145415415.pantheonsite.io
 dev-complejo-facil0034.pantheonsite.io
 dev-itaubancaweb.pantheonsite.io
 dev-itauverifiv.pantheonsite.io
-dev.kucoin009.com	o
 dfg54g4d.blogspot.ch
 dfhre2.pages.dev
 dfskdfhksl.ga
@@ -794,6 +793,5 @@ whatscyy.cc
 wiiflix.autos
 wsedsrh32.blogspot.com
 wshtasapp.com
-www.instagramloginsignup.vercel.app	o
 xfmdnaidxz.xwebrsmi.biz.id
 zllibmx1.lectec.com.au

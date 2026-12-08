@@ -586,7 +586,6 @@ molvikhan.com
 momentous-generatio.000webhostapp.com
 montenedean.wixsite.com
 monway.mn
-moringafamily.com	o
 msofficesystems.mfs.gg
 munisanborja.gob.pe
 my--blockfi-auths-hs.webflow.io
@@ -752,7 +751,6 @@ usps.com-tracking-helpzxd8.cc
 v2-velodrorne.com
 vatstrading.com
 vatz.connecticuttfc.com
-vemlori-dazmero-kavzumo.pages.dev	o
 voiceconnectsrvice.sacredlotusyoga.net
 vp32s.name.ng
 w-raydium.com
@@ -760,6 +758,7 @@ wfhhirenow.com
 whats-zbg.vip
 whats-zli.vip
 workshopvotemodels.com
+www.promo-fritadeira.vercel.app	o
 x8v2e.xyz
 xbank.plus
 yahoo-otp-verify.vercel.app

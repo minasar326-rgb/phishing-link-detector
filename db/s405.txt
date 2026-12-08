@@ -162,7 +162,6 @@ artesymanualidadesxliuabcfest.filesusr.com
 artzoneq.vercel.app
 arubausposbell.wpenginepowered.com
 ashen-a00.pages.dev
-asterion-legacy-ed8f.s2506085.workers.dev	o
 atcibank.com
 att-100870.weeblysite.com
 att-101880-107487.weeblysite.com
@@ -436,7 +435,6 @@ hello-world-floral-snowflake-ba03.bukkozerze.workers.dev
 help--en--coinbse--wallet.webflow.io
 help-ads-page.vercel.app
 help-center490.crabdance.com
-help-io-trezo-en.pages.dev	o
 help-traiharware.webflow.io
 help.instagram.web-tr.org
 helpcenter8.ubpages.com

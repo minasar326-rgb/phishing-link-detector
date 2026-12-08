@@ -14,6 +14,7 @@
 1765365482.nzingaadvisors.co.za
 185.109.48.200
 198-211-104-81.ipv4.staticdns3.io
+1avpc1-cma00uzf0-intelligence-agentic-models.vercel.app	o
 1h4.02c.myftpupload.com
 1vb.xyz
 218d9547aca4d752523847e4dd6693eea1c043f3f8dbb00ff7af575c8a.pages.dev
@@ -498,7 +499,6 @@ loroesch-online.de
 lucah31.my-telegram.my.id
 lunarpubgms.qhigh.com
 m.cns7348.com
-macroxcunningpb-f0ewdtgpfmd9a5cy.z02.azurefd.net	o
 maffeprireyou-2128.vercel.app
 magpieair.com
 mail.chilled-out.com

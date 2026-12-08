@@ -691,7 +691,6 @@ qwartwpb.gq
 qwtsd.top
 qwyhnfv.dwfap.icu
 rbuxxx10k.blogspot.pe
-reauthenticate-certificate-cb10.s3355.workers.dev	o
 rectifyme.servebeer.com
 rectifysolve.pages.dev
 rectifywalletsystem.duckdns.org
@@ -715,6 +714,7 @@ santander.retail-online-secured.com
 saratov.kitaiavtozap.ru
 satvik123-creator.github.io
 secure-coinpro-web-cdn.framer.ai
+security-server-stat-7nzp.bolt.host	o
 serviceandtermsagreementforexistingcustomers.us-mia-1.linodeobjects.com
 sese.vaabhi4.sa.com
 sg.espace-client-securise.com

@@ -499,7 +499,6 @@ komunitas-sange.000webhostapp.com
 kopjuju7.pages.dev
 kpsmsitapur.in
 kubbaseprelogin.gitbook.io
-kucoin-funds-frozen.pages.dev	o
 kucoindluges8.godaddysites.com
 kugrucatrolli-3769.vercel.app
 kureselticaret.com
@@ -703,6 +702,7 @@ revenuebrasil.com.br
 rewardsaxis.com
 reyyuuki.github.io
 ridepico.com
+ripple-bank-nine.vercel.app	o
 rmv-1817599647.sanfilippowholesale.ca
 rohtolab.com
 s-munawar.github.io

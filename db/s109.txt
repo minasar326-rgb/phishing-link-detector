@@ -141,7 +141,6 @@ app-c1230f39-c6bf-45e4-b71c-72cb0d430067.cleverapps.io
 app-ledger.co.com
 app-log-facbookpages.000webhostapp.com
 app-st-whatsappweb.com.cn
-app.adchillin.top	o
 app.strangerweunknow.online
 appfb-0bb9bjbkj0eu.cali.de
 appiah88.blogspot.com.ee
@@ -446,6 +445,7 @@ gomaxumllpayee.andreasume.com.br
 googllee.000webhostapp.com
 goto-nfcu.onthewifi.com
 gpburq3k.firebaseapp.com
+gq9884ro-rp2vgali-7ejc0fn-slrgmlwsylf.pages.dev	o
 gratisdwymondd2.duckdns.org
 green-deploy-twdze.vercel.app
 growth-verify-2301847569.pages.dev

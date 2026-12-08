@@ -284,6 +284,7 @@ com-7mcf.xin
 commb-protocol-update.com
 comptroller.texas-gx.cc
 confirma-colis.gotdns.ch
+cont17ct-meruno-biz-vakel-purti.pages.dev	o
 contact-fb-1209054.com
 cooinbsextsione.webflow.io
 cool-queen-7743.on.fleek.co
@@ -354,7 +355,6 @@ facebook-clone1-nine.vercel.app
 facebook-id7-com-ua.1gb.ua
 facebook-login-security-customer-support-ticket-266744.taytadomains.com
 facebook-psm.blogspot.hk
-facebook-support-secure.vercel.app	o
 facebookpost-8294611530.afristream.tv
 fallacious-honorable-tarantula.glitch.me
 farm.sharingeconomy.vn
@@ -595,7 +595,6 @@ ncthufaskruclsbbhhdyyzdhtw-dot-gloff849483.uk.r.appspot.com
 net-dep-sinh-vien-qnu-confession.000webhostapp.com
 net-fllxsecure.serveuser.com
 netfiixpro.000webhostapp.com
-netfix-clone.vercel.app	o
 networkdebug.net
 new-ledger-com-live.pages.dev
 newevent-claimzk3.ml

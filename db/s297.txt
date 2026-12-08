@@ -208,6 +208,7 @@ bell-108584.weeblysite.com
 bendigobank-access.com
 bestfriendofman.com
 bgewrfg.duckdns.org
+bijageeclaphe.beget.app	o
 billion-six.vercel.app
 biwcellliyizzz.com
 blockchainsupport-app.firebaseapp.com
@@ -291,6 +292,7 @@ detectnoticedpayee.com
 dev-02145554484.pantheonsite.io
 dev-58967451203630201.pantheonsite.io
 dev-activacion-pendiente2.pantheonsite.io
+dev-usps-learning.azurewebsites.net	o
 dhx.sevitech.cz
 diamondgratiscodashop22ubbh.duckdns.org
 digitalweblink.live
@@ -698,7 +700,6 @@ trwzerhardwallet.webflow.io
 und3rgr0undl0rd889.github.io
 usps.com-trackmuo.top
 usps.com-tracksee.top
-verde-country-webster-strike.trycloudflare.com	o
 vm671977-droid.github.io
 whats-zhm.vip
 www-checkpoints-pages-platform.ubpages.com

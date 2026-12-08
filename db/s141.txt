@@ -743,7 +743,6 @@ solidity.dafracho.sa.com
 start-io-trezor-login.typedream.app
 startistrraeezor.webflow.io
 t-bybit.com
-t9xcw-n6w-ibiv-rvj59-05122026-hh.pages.dev	o
 tap2536viz.cc
 tax.ohio-gov-nqr.bar
 thetollroads.com-faw7.sbs
@@ -771,5 +770,6 @@ whats-zwd.vip
 workstation-support.com
 ws.ndfsvtas.top
 www-sign-into-netzero.framer.website
+www.getexodus.net	o
 xsnsmsnsnscmc.weebly.com
 yovanbamniya719.github.io

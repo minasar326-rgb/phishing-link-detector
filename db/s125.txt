@@ -5,7 +5,6 @@
 10-250.paypal-merchant.ru
 10000000000000085685252201.tk
 1000200030005647588787575787765785924.tk
-105655999.com	o
 107.175.220.173
 1307804-dot-n-e-w-me-ss-age-po-rt-al.wl.r.appspot.com
 16689a.com
@@ -418,7 +417,6 @@ guwvs.sbs
 gvnhvtidfnycjpro-dot-millinium.ey.r.appspot.com
 gwcxnqhlgzmxjxfwmsgultoqua-dot-triple-upgrade-293822.rj.r.appspot.com
 gz-plsl.web.app
-gzuwh-18o-8bwl-yf3vh-12-10-2026-hh.pages.dev	o
 halifax.personal-secure-logon.com
 havkeye14.wixsite.com
 hellosurrey.ca
@@ -592,6 +590,7 @@ nilousplaypen.com
 nishitostwal1010.github.io
 njb.028ub.com
 nobatyar724.com
+norveta-kxt-qelmavi-c2x6dw94.pages.dev	o
 notifyfb-ul24fgqsi1.tv1space.az
 nrdgx.blogspot.fi
 nuoveimpostazioni.com
@@ -748,5 +747,5 @@ view----my-exodusweb-cdn.webflow.io
 view-bridge-home.pages.dev
 whats-hq.vip
 whats-zxi.vip
-wqqrp-3ay-mrd7-9tqj8-05122026-hh.pages.dev	o
 yjr-wswhatsapp.cc
+zulvani-kavmoro-dazkelo-cu.pages.dev	o

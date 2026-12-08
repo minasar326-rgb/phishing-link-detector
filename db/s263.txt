@@ -495,6 +495,7 @@ jppost-mu.top
 jusadc.dns.army
 jvanproyen.notashco.ir
 kangendealer.com
+kavmuko-zulvori-dazmelo.pages.dev	o
 kedidoktoru.com
 kilua12.github.io
 kinolartta.com
@@ -675,7 +676,6 @@ promosinterbank.virtuals1cliente-pe.com
 pronerical.fun
 proses-kendala-slot.digitall-news-web.web.id
 psychicsonline.net
-ptu2h-gno-qh8a-7y7e9-05122026-hh.pages.dev	o
 pub-044e2dd051014724893eb555c0b803f6.r2.dev
 pub-3148d571a29e40b38190d55b48ae1f6a.r2.dev
 pub-4586b478b2f54bb09416d9476dee0ad7.r2.dev

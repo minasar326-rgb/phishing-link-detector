@@ -4,6 +4,7 @@
 106.52.120.186
 1138c9c.netsolhost.com
 11664060568463011.duckdns.org
+12df3-dm8-mqma-swqza-06122026-aa.pages.dev	o
 12vvillains.com
 13.43.150.32
 1453739412166210.xyz
@@ -752,6 +753,7 @@ shaw-103282.weeblysite.com
 shubysf.live
 slash-ap.co.com
 snowbranche.vercel.app
+spectadminpage.weebly.com	o
 sso-eng-ndax--io-cdn--auth.webflow.io
 studyorbita.vercel.app
 submit-verification-documents-5-maz4.vercel.app

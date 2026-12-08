@@ -224,7 +224,6 @@ befgs.blogspot.sn
 begin-trezor-io--cdn.webflow.io
 beinternacional.eu
 bendhomestore.com
-bervani-zxt-felmora-a8x3dp45.pages.dev	o
 bet36520.com
 bfghx.blogspot.lu
 bfsedu.com
@@ -471,6 +470,7 @@ icloud.com.fb14.info
 icloud.com.help-support.us
 iforgot-appleid.me
 ighelpcenterforms.tk
+ihgcomcontentusengroupsandeventscmm.vercel.app	o
 impendent-victims.000webhostapp.com
 infinit-perfume.sk
 informed.deliverykz.top

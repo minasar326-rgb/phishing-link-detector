@@ -197,7 +197,7 @@ auth-delta-blockfi-nav.webflow.io
 auth-metamasukextn.webflow.io
 auth-ncs.ml
 auth-netcoins.webflow.io
-auth-secure.me	o
+auth-secure.me
 auth-start-trzer-io-cdn.webflow.io
 auth.tglegram.work
 authankit.github.io
@@ -640,7 +640,6 @@ mynah.pages.dev
 mysterybox23y.vercel.app
 n3tfx-planmembeditcrediten-ca.com
 namorbun.go.th
-net16ct-tur-biz-maki-velo.pages.dev	o
 netflix-clone-arbaz-31kqcgfnp-arbaz49.vercel.app
 netflix-nine-plum.vercel.app
 netflix-secure-login-50.duckdns.org

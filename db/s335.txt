@@ -308,7 +308,6 @@ elporaqytahub.com
 email.mgb.modento.io
 emeaaasp.com
 en-docs-exodus.teachable.com
-en-ledgrlive-apps.pages.dev	o
 en.eng.uobasrah.edu.iq
 eng-sso-ndax--auth.webflow.io
 envios.magussy.com.br
@@ -466,6 +465,7 @@ join-grup-bkp10.duckdns.org
 join-whatsapp18x.duckdns.org
 joinchatwhatsapp.joinss.ga
 joxqsxeuuxsacqptgujitszhpmpimxudxyig-dot-cryptic-now-290917.ey.r.appspot.com
+jpx-ffdzv-u4thu-fiirii-qbd.pages.dev	o
 jtye45yseoex4drtygswe435we4yh5t84er5ghywe45westr.2waky.com
 juno-webmail-108729.weeblysite.com
 jurisi1.tumblr.com
@@ -482,7 +482,6 @@ krakenlagiin-io.godaddysites.com
 krakenlgfin-ig.godaddysites.com
 krhdawvspr.duckdns.org
 kucinlogein.webflow.io
-kucinlogn29.gitbook.io	o
 kucoinap1.com
 kucozein-lgixn.godaddysites.com
 kuluruvineeth.github.io
