@@ -495,7 +495,6 @@ jppost-mu.top
 jusadc.dns.army
 jvanproyen.notashco.ir
 kangendealer.com
-kavmuko-zulvori-dazmelo.pages.dev	o
 kedidoktoru.com
 kilua12.github.io
 kinolartta.com

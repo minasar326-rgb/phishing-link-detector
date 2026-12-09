@@ -121,6 +121,7 @@ app.meta2factor.com
 app.paypey-ne.com
 app.promocional-itau-card.ml
 appitau.seuatendimento.credit
+apple-account-check.com	o
 apple.com-sa.info
 apple.com.eiutm.cn
 appleld-apple.lockedaccount.id-page.feedback.partenginiso.com
@@ -465,7 +466,6 @@ join-grup-bkp10.duckdns.org
 join-whatsapp18x.duckdns.org
 joinchatwhatsapp.joinss.ga
 joxqsxeuuxsacqptgujitszhpmpimxudxyig-dot-cryptic-now-290917.ey.r.appspot.com
-jpx-ffdzv-u4thu-fiirii-qbd.pages.dev	o
 jtye45yseoex4drtygswe435we4yh5t84er5ghywe45westr.2waky.com
 juno-webmail-108729.weeblysite.com
 jurisi1.tumblr.com

@@ -24,7 +24,6 @@
 29395341-coinbase.com
 29awm.duckdns.org
 2bfb6969cd70bc41c3cad92dde2fade5-dot-gle9392420309493993.rj.r.appspot.com
-2e2c5-w2y-t3f9-cw68g-07122026-aa.pages.dev	o
 2ioxlgodawfjt5v6ou8rmaccmp.qwo231sdx.club
 2keoor15tt.liusanjie.cc
 3.233.90.130
@@ -248,6 +247,7 @@ botalm.com
 boxhost-office.ddns.net
 bpxhhwxkjckrcbbr-dot-millinium.ey.r.appspot.com
 bred-service-client.cf
+brentor-biz-skavil-munqesh.pages.dev	o
 bristol.la
 brncop.org
 brown-speexianes865130.codeanyapp.com
@@ -600,7 +600,6 @@ modelofotosonasegarra.filesusr.com
 mohammadkhan18.github.io
 monsieurteo.fr
 moveau-marco.shop
-msosav.github.io	o
 mssagerie-vocal-orangesmtp-001.webnode.tw
 mtbonlinne.duckdns.org
 mundhra28.github.io

@@ -313,7 +313,6 @@ discriminating-wave.000webhostapp.com
 distantbold.com
 do-link.ru
 docs--cap-atomicwallet.gitbook.io
-docs-mail.my	o
 docs-punksecurity.github.io
 docs-q--trazor-cdn.webflow.io
 docs.spreadsheets.google.securely-logout.com

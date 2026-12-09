@@ -767,7 +767,6 @@ usataxirs.us
 usps.com-trackvop.top
 usps.com-trackypv.top
 v.tikobildirim.com
-vemzuko-rulmero-dazkavi.pages.dev	o
 vercanorv.vercel.app
 web-netcoiins-autth-nav.webflow.io
 whatsappchat.vercel.app
