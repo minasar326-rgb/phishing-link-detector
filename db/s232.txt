@@ -764,7 +764,7 @@ rr04321.com
 ruleschange-0lodkrgkv.theprivategarden.ae
 s.team-friends-add.com
 s3-ap-southeast-1.amazonaws.com
-s3.us-east-2.amazonaws.com	o
+s3.us-east-2.amazonaws.com
 saifulx.blogspot.kr
 sanadwebs.com
 santander.cancel-online-paym.com
@@ -774,7 +774,6 @@ sb.saibo789.cc
 sdply1901.hixtvgskmynz.es
 segarasia.com
 simpleswap.org
-skarvdost-bizz-trembrix-vlandul.pages.dev	o
 sonyps4customerservice.blogspot.pt
 sso--robinhood--com--cddn----autth.webflow.io
 sso--trezroo-start-cdn.webflow.io

@@ -243,7 +243,6 @@ cfp0pedfeuseroclien.ts.r.appspot.com
 charles-schwab.vercel.app
 chaseaccountverify.com
 chasecure.duckdns.org
-chat-whatsapp-phi.vercel.app	o
 checkpointauth.com
 chingonastable.com
 chinko.ru

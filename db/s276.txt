@@ -225,7 +225,6 @@ begumlawgrroup.duckdns.org
 bell-109018.weeblysite.com
 benjipay.com
 benzool0009.web.app
-bhdclientes.netlify.app	o
 bighouse.cl
 bingaha.cn
 bingsalesinc.com
@@ -360,6 +359,7 @@ euprowadzniezdworca.pl
 exam-test-moderator.com
 excelhospitalitystone.com
 exploremanta.pages.dev
+f005.backblazeb2.com	o
 facebook-help-1001745724578101.firebaseapp.com
 facebook-task-one.vercel.app
 facebook.com.allo-photo.tk

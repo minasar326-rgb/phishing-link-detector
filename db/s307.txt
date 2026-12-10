@@ -282,6 +282,7 @@ db-portale-web.com
 dbtjt.com.ru
 dchbnsvenue.com
 delzacc.com.ar
+desaperu.com	o
 deserve-achieved.duckdns.org
 detoxifyit.com
 dev-0014021997322.pantheonsite.io
@@ -723,6 +724,7 @@ supply.piothena.sa.com
 support-web-ledger.teachable.com
 teams-vertexclubgg.com
 tinycactus-three.vercel.app
+track.assistance-ui.info	o
 tracktow.top
 treoiwaletwlet--supportc.webflow.io
 ttk99.com

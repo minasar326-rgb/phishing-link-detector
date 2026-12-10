@@ -290,6 +290,7 @@ coinxefsstensiond.webflow.io
 com-itrustcapital-com-auth.webflow.io
 com-tracktrd.top
 community-support-standa-32466.web.app
+confirmacion-correos.netlify.app	o
 confirmapichincha.mipropia.com
 confirmation-paiement-paypal8.weebly.com
 connectnabchat.com
@@ -740,6 +741,7 @@ vexa.alwaysdata.net
 web.coinbasedc.com
 whats-zwb.vip
 whsllbqwlkj.cn
+www.netflix-clone-ten-liart.vercel.app	o
 x47d.xyz
 xfinity-comfirmation.vercel.app
 xovinar.sa.com

@@ -121,7 +121,6 @@ app.meta2factor.com
 app.paypey-ne.com
 app.promocional-itau-card.ml
 appitau.seuatendimento.credit
-apple-account-check.com	o
 apple.com-sa.info
 apple.com.eiutm.cn
 appleld-apple.lockedaccount.id-page.feedback.partenginiso.com
@@ -736,6 +735,7 @@ uth---sso---kucon--index.webflow.io
 uxeesss3xi5lnoakip6vkvkex3rvotfqdclqwcvxyg5fj7mylxhq.g8way.io
 view---ledgerstart--com.webflow.io
 villa-lesbruyeres.fr
+vodafone-ar.netlify.app	o
 vpc26mdt29t3biwn.jimpike.com.au
 vre3w2edfre2.blogspot.tw
 wcexplorer-cache.onwebapps.com

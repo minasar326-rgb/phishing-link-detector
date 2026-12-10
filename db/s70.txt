@@ -434,6 +434,7 @@ grubwa-bkp78.duckdns.org
 grup-chathub18.duckdns.org
 grup-wadhao.terbaru-2023.com
 grup.grup18-freee.duckdns.org
+gurusharnam.netlify.app	o
 hardcore-wescoff.104-168-102-175.plesk.page
 hbheeys.cn
 hello-world-raspy-darkness-61f9.radrilepsu.workers.dev
@@ -624,6 +625,7 @@ natwest.co.uk-authnw.com
 natwestuk-new-device.com
 ndax-io-en-com-auth.webflow.io
 netfilxindia.netlify.app
+netflix-clone-three-blond.vercel.app	o
 netflix-gpt-woad-two.vercel.app
 networkingmaintainancemessage.hakim56.repl.co
 neverash.company

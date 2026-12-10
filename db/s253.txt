@@ -354,7 +354,6 @@ emwastoreproduct.azurewebsites.net
 en-help-coinbase-login.typedream.app
 engagement-line-seven.vercel.app
 engkits.com
-envio.whf.bz	o
 ercasa.mx
 esftugnghm.duckdns.org
 etehadieeynak.com
@@ -502,7 +501,6 @@ kamyukiol.anakembok.de
 kaspy.ga
 katrinalayne.com
 kaufupi.com
-kavzari-lormuko-rumvori.pages.dev	o
 kayjoy202.wixstudio.com
 kaynin9330.s3.eu-de.cloud-object-storage.appdomain.cloud
 kcpzgvttsgldfkuyxxsfgggcxu-dot-gleowayel400503.uc.r.appspot.com

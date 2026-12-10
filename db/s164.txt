@@ -300,7 +300,6 @@ electlrum.org
 email.mintvine.com
 emerald-reflective-icecream.glitch.me
 emrbv.blogspot.bg
-en-ledger-us-eng.square.site	o
 enchanted-comfortable-banana-kjukyjchgx.glitch.me
 encontrar-soporte-info.support
 encserv.com
@@ -741,6 +740,7 @@ trusted-verification-service-h-xtg3.vercel.app
 updatetarifsk.biz.id
 uphodxlogh.godaddysites.com
 usps.com-amend.xin
+vanessacastillo121.github.io	o
 vezippogen.vercel.app
 view-metamasks-auth-cdn.square.site
 wap.cfsmn.org

@@ -356,7 +356,6 @@ facebook-profile.ubpages.com
 facebook-security.reccoverfb.gq
 facebook-xyz.duckdns.org
 facebook.e10g.com
-facebooklivepage.blogspot.com	o
 farmgents.xyz
 fastflarehub.sa.com
 fatura-hiipeer-onlliine.com
@@ -701,7 +700,6 @@ splju-touchdownpr.ghjigclbopy.es
 sso--netcoins-com-en-cdn.webflow.io
 start-ledgr--m--autth.webflow.io
 steamcommunf1ty.com
-sxxnm-xak-tyeb-tj20k-08122026-aa.pages.dev	o
 system.credits-center.com
 t-mobile.lkbhgf.icu
 transfert-we-facture-messagerie.funsite.cz
