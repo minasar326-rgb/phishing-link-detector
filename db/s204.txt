@@ -357,7 +357,6 @@ facebook.com1526841058582091.top
 facebookconter209.tempisite.com
 facebxyz.myftp.biz
 faihagroup.com
-fake-facebook.blogspot.com	o
 famatel.com
 fb-details-8563363438.opej.co.uk
 fblocalhost.000webhostapp.com
@@ -787,6 +786,7 @@ webfliow-netcoins-sso.webflow.io
 whats-zxf.vip
 worldliberty-wlfi.pages.dev
 wrasdne.firebaseapp.com
+www.projeto-facebook.vercel.app	o
 x3gf.icu
 yqisb1v0.yyhuimall.cc
 zkbloyla.aero.tt

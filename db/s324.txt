@@ -139,7 +139,6 @@ api.allegromicro.cloud
 aplicativoninja.com.br
 aplsces.000webhostapp.com
 app-44b006a4-7f98-40e8-8e3b-a8a2a6ca9831.cleverapps.io
-app-9af61fdb-7635-4220-a53b-3736d050d30d.cleverapps.io	o
 app-correos-es-b5e295.ingress-daribow.ewp.live
 app-dickinson.nvpxutqzab-gjy3mz0mq68q.p.temp-site.link
 app-reject-transaction-support.com

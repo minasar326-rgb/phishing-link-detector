@@ -99,7 +99,6 @@ advdmo.com.br
 advizion.consulting
 af3dc20a.vsdjyumne.org.cn
 afcu-reset.web.app
-afiqz.com	o
 ag-portal.com
 aicai.it
 aide-adomicile.com
@@ -657,7 +656,6 @@ parking.fines71.top
 paxfui.com
 paylahsgo.info
 paypal-security-payment.7867888.com
-paypal-signin.netlify.app	o
 paypal284.blogspot.com
 pckimtpi.com
 pepsicola.co.ug

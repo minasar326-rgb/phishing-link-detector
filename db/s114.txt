@@ -17,7 +17,6 @@
 192819287.104.ardestankimiacable.com
 1c8cefbb.ngrok.io
 1e09c8a63b2d.ngrok.io
-1m4mr-6al-b8pr-g04iq-10122026-aa.pages.dev	o
 20200725075034.t6w5q4p9o7i3.uc.r.appspot.com
 20200810180457-dot-s2pe7ed9y.rj.r.appspot.com
 204.152.210.169
@@ -742,6 +741,7 @@ sp-contacts-cas-kkvs.vercel.app
 squad.cl
 sslovab.emms.com
 sso--eng----netcoins-com----cdn-nav.webflow.io
+ssql8-7sr-kyll-1ml95-09122026-aa.pages.dev	o
 start-docs-ttrezor.webflow.io
 tap3563yn0.cc
 terfanfranck.wixsite.com

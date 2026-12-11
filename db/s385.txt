@@ -274,7 +274,6 @@ dannc.co.uk
 data-center-enforcement-verification.pages.dev
 data-center-quality-transparency.pages.dev
 datasavedfile.sytes.net
-dazzled-independence-887906.framer.app	o
 dazzling-swartz-d9cebe.netlify.app
 decentralizedprotocol-5ih.pages.dev
 dejst.duckdns.org
@@ -729,4 +728,3 @@ wordpress.demo-eur.qlick.app
 workshopvotebrowse.com
 yz9951.com
 zapnet.ru.com
-zzsyfzs.com	o

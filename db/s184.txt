@@ -76,7 +76,6 @@ access.tescogroupint.com
 accoun-risk-here.github.io
 account.amanznn.com
 accountmotivegroup.z13.web.core.windows.net
-accounts.teknorit.com	o
 accountunamonzmacerco-jp.icu
 acctnowactivemeta.diskstation.org
 acesso.nete-empresa.com
@@ -773,5 +772,4 @@ whcstapp.com
 whywontitacceptmyname.github.io
 wordpress.musiclol.me
 wrol-meta.pages.dev
-www.info-hadiah-pemenang85.blogspot.com	o
 yft.wpq.mybluehost.me

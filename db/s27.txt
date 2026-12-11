@@ -371,7 +371,6 @@ erv.bfhdgry67tu8jm.dns-dynamic.net
 estudiomlucero.com.ar
 evandroc-wixsite-com.filesusr.com
 event-garena-ff44.duckdns.org
-ewnfr-pjl-4dno-62peb-10122026-aa.pages.dev	o
 examplefreeride.name.ng
 excelorbit.com
 exepex.tk
@@ -465,7 +464,6 @@ iblnetimperatriz.tk
 icloud-email.online.kingoffserver.com
 id87632872347352.biz.id
 idbrokerwebex.com
-idenisos.netlify.app	o
 igrupobancolombia.center
 ihfes.net
 ilmenitebooting.com

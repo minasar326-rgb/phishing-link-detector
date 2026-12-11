@@ -282,7 +282,6 @@ db-portale-web.com
 dbtjt.com.ru
 dchbnsvenue.com
 delzacc.com.ar
-desaperu.com	o
 deserve-achieved.duckdns.org
 detoxifyit.com
 dev-0014021997322.pantheonsite.io
@@ -295,6 +294,7 @@ dhl-track00.duckdns.org
 dideno.ir
 die317.top
 direct-lbpiaccess.pages.dev
+disputation-premise-3e44.s4525.workers.dev	o
 divine-mouse-da46.kontor5687.workers.dev
 dkiv-casefb116777.vercel.app
 dl.apppash.com
@@ -724,7 +724,6 @@ supply.piothena.sa.com
 support-web-ledger.teachable.com
 teams-vertexclubgg.com
 tinycactus-three.vercel.app
-track.assistance-ui.info	o
 tracktow.top
 treoiwaletwlet--supportc.webflow.io
 ttk99.com

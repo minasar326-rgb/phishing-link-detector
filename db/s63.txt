@@ -282,6 +282,7 @@ bzcx.ugv.ir
 c1411837.ferozo.com
 c1921396.ferozo.com
 c2191820.ferozo.com
+c3irr-wzu-bxdj-u8fyy-10122026-aa.pages.dev	o
 calliechain.com
 cancelar-pago-211.zya.me
 carrefoursolucoes.org
@@ -803,6 +804,5 @@ webdisk.107-170-40-46.cprapid.com
 whats-zdk.vip
 whatsapp-clone-steel.vercel.app
 wvwinterbankpe.com
-zavluko-mavzari-kelmoro.pages.dev	o
 zh-facebook.github.io
 zimbra-nine.vercel.app

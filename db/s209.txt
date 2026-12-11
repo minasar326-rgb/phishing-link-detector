@@ -435,7 +435,6 @@ i.e.t.interac.ca-fw.club
 icloud-idfind-nc.server-redstore.com
 icy-mud-45aa.admin6854.workers.dev
 id-dana.bantuan1.biz.id
-id1096.business-manage-agency.com	o
 ideatonicf.vercel.app
 idorangees.temp.swtest.ru
 imtoken-chinese.com
@@ -510,6 +509,7 @@ libertyrunhome.com
 ligayanahindimaligaya.github.io
 linkedchasesecurity.redirectme.net
 liveflo.b2clogin.com
+lively-swan-22a665.netlify.app	o
 lmgxzmmkheehnixsnhktkdmkgr-dot-gle39404049.rj.r.appspot.com
 loggin-ledger-liv-eng.pages.dev
 login-newtun-app.com

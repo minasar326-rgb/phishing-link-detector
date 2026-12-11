@@ -312,6 +312,7 @@ continuar-verify365.kesug.com
 cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j5754675763446229.kylelierman.com
 cox.com-6159368de39251d7a-login.id-107sbtd9cbhsbtd5d80a13c0db1f546757jnq9j575467577943890.kylelierman.com
 cpjgjucykqpjrmzv-dot-millinium.ey.r.appspot.com
+cr863-3tu-vcov-h7uty-10122026-aa.pages.dev	o
 cropa.org.br
 cryptopunkservice.pages.dev
 crystal-destiny-raver.glitch.me
@@ -724,7 +725,6 @@ postoffice-deliverytracking.com
 postsfb-odry5m7k.novitium.ca
 project-sgp-c66b.finanzbuchhaltung.workers.dev
 project6b-3b69b.web.app
-promos.co.in	o
 psor.tk
 pti3ow6ugvoroka8ii9t.qznyqyloqmru.es
 pub-4e4cee9fa5b742c3b9b9009ec58d3c17.r2.dev
@@ -816,6 +816,7 @@ web-wallet-manage.pages.dev
 web.whatsappaps.com
 wholesale.superbtees.com
 wiflix.tech
+www.faceebook.blogspot.com	o
 x59f.xyz
 y68gh.top
 yupooclothing.com
