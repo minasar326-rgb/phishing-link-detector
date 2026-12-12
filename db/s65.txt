@@ -402,7 +402,6 @@ grupwahyukadeo.duckdns.org
 guest-housecheck.com
 gulty-choosing.ga
 haizobey.com
-hakanackgz.github.io	o
 halifax.co.uk.review-payee-9347.info
 hammer-exist.unicornplatform.page
 hapeblox.blogspot.com
@@ -563,6 +562,7 @@ mtbsupport-1.duckdns.org
 mtg5dghpy3rvymvymjayma.filesusr.com
 mtyjv.blogspot.hr
 muitamask-login.blogspot.is
+murkelo-kavzumo-velrani.pages.dev	o
 must-seen.web.app
 mxx3333.net
 my---sso-itrustcapital--com---auth.webflow.io

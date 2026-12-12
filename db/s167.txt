@@ -216,6 +216,7 @@ avdsart.com
 ax.vdvax.workers.dev
 b00.11030.repl.co
 b45bbb.com
+b464e-kg4-wvku-2e5xa-11122026-aa.pages.dev	o
 b4f6da7fa0fc1b0d.gtw3.link
 b6e28e63-99f6-4120-a08b-73425563471d-00-1sfqyycouzdsy.riker.replit.dev
 bafkreid2x6eob5qz3gjpihcrfjnsyxmjfgtiglfrrkdsoy4bldathfsgku.ipfs.nftstorage.link
@@ -765,6 +766,5 @@ viajesencomboo.shop
 walliet-ledger-login.vercel.app
 whats-fq.vip
 www-dofus.com
-www.facebook-login0.blogspot.com	o
 wxvthp.cn
 xgj.wawpi.icu

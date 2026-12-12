@@ -283,6 +283,7 @@ condodisney.net
 confirmthelogin.toouramazonprivacypolicy.top
 coronavirus-2019.firebaseio.com
 courriel-validation.com
+credential-vault-2369.s2444.workers.dev	o
 cripptocmlogi.webflow.io
 cryptoo-comm-lugie.webflow.io
 currentlyatt46.weebly.com
@@ -473,6 +474,7 @@ infouspsus.temp.swtest.ru
 inpost.powitanie.reklamarzym.pl
 instagram-active.1gb.ru
 instagram-baiiouiuts-login.blogspot.it
+instagram-clone-ivory-eight.vercel.app	o
 instagram-phishing.aakifnazer.repl.co
 instagram328.blogspot.com
 instagramcom-instagramcom.blogspot.com
@@ -799,3 +801,4 @@ vpass-jp.rswhy.cn
 web-access-upholded-lgn.pages.dev
 web3fixnodesync.surge.sh
 whats-zeh.vip
+www.facebook-carol.blogspot.com	o

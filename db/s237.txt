@@ -389,7 +389,7 @@ eth-bitriver.net
 etransfer.interac.ca-pay.top
 exler-karosserie.at
 expressclinics.in
-f.digitalmaillane.com
+f.digitalmaillane.com	o
 f0377960.xsph.ru
 f0631569.xsph.ru
 facebook-doc.ml
@@ -789,7 +789,6 @@ walllett----upholdd.pages.dev
 wasabiwallet.uk
 west-sir.weeblysite.com
 whats-zyv.vip
-www.ly-facebook.blogspot.com	o
 www3-vpass.changshitou.com
 yetis.sbs
 zihkjk0.cn

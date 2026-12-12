@@ -787,3 +787,4 @@ webbrightac.vercel.app
 welcome-trezor-login-cdn.pages.dev
 wonderful-local-manage-id98147236.vercel.app
 zerin-node.pages.dev
+zermani-rulvuko-mavkelo.pages.dev	o

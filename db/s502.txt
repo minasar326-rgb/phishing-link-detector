@@ -714,6 +714,7 @@ usps.com-tracklas.top
 usps.com-trackmta.top
 usps.com-trackobi.top
 utah-gov-kb.life
+veldari-mavzori-kavlumo.pages.dev	o
 verifymsg.goukoomi.ru
 vpass-jp.czlzrs.com
 whitelist-altlayerom.pages.dev
@@ -723,4 +724,3 @@ www-autocontratar.azurewebsites.net
 www3-vpass.lpkqj.cn
 xfinityverif.vercel.app
 xn--dcsord-3va.com
-zorkumo-mervani-zavlori.pages.dev	o

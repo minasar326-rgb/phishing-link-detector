@@ -710,7 +710,6 @@ sarokenyah.online
 sbc-108262.weeblysite.com
 scit4848.github.io
 secure-robinhood-login.typedream.app
-site-live-ldger.pages.dev	o
 sportseye.com.pk
 sspl.com.aulive.sspl.com.au
 stale-clarity-648926.framer.app
@@ -738,3 +737,4 @@ wondrous-haupia-fb4876.netlify.app
 wwrcxaa-dk6zfqizju.edgeone.app
 x47h.xyz
 zephyr-haven-12b.pages.dev
+zulzari-kavlori-velmero.pages.dev	o

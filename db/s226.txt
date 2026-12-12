@@ -319,7 +319,6 @@ dos.telegrcmc.com
 dpd-group-service-de-paiement.weebly.com
 drim-meta.pages.dev
 dudasajaje.weebly.com
-dvdwq-7m9-dhvn-xl3r9-09122026-aa.pages.dev	o
 e-receipts.co
 e0cf7533-d8af-4cc4-9ffe-94f66b2cb6bb-00-lqcsicjekx5j.janeway.replit.dev
 ejdgdghskds.weebly.com
@@ -726,6 +725,7 @@ uspsowrq.top
 utilecommerceri.netsons.org
 v303yb.duckdns.org
 vantellaofficial.com
+velkavi-rulmero-zermari.pages.dev	o
 waagwaastsapp.top
 wallet-ledger-com.vercel.app
 web-git-develop.pancake.run
@@ -736,3 +736,4 @@ wingsofredemption.github.io
 www-bybit-es-login.webflow.io
 www-id-ib.vercel.app
 ycalzy.com
+zulvako-kavmari-ruldori.pages.dev	o

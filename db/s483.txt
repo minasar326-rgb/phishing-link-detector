@@ -233,6 +233,7 @@ belcreamarbank.info
 belea.app
 belfit.com.mx
 bell.ca.invoice017306.com
+benchmarking-industry-620c.s2333.workers.dev	o
 best-validate-6airg.surge.sh
 bestinvestblog.com.usrfiles.com
 bestradimc2.click
@@ -613,7 +614,6 @@ ms-sharepoint43545643534564563453.pages.dev
 msfolders-dyw4vj.codesandbox.io
 mtb3-fbf8f.web.app
 mtbcklns.us
-murzavi-zermuko-kavlori.pages.dev	o
 my--ndax-login-consol.webflow.io
 my-boutique.biz
 my-docs-space-vaxgu-danielwabphghcwakva-8741s-projects.vercel.app
@@ -777,3 +777,5 @@ whacotsapp.cc
 whats-xs.vip
 whatsappswa.com
 wordpress2541901.home.pl
+www.facebook-pi.blogspot.com	o
+www.instagram-demo.blogspot.com	o

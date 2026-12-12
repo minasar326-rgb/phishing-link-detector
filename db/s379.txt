@@ -585,6 +585,8 @@ mallhospot.in
 manage-instapage-support.vercel.app
 mansib1992.github.io
 marupiaraipl.com.br
+mavluko-dorkari-zermvori.pages.dev	o
+mavzari-dorkumo-zavlori-uni.pages.dev	o
 maxmaxamin.com
 mcrwspinpubgs18.otzo.com
 medifire98.duckdns.org

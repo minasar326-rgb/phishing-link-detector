@@ -606,7 +606,6 @@ networkconf.click
 netzerowebsevicecooperationdomain.weebly.com
 newjoinfree-infoxx3.duckdns.org
 news.104-168-137-18.cprapid.com
-nexqelzunvath-bravmorplaxium-xeldorith.pages.dev	o
 nfehx.blogspot.ru
 nft-poolmint.web.app
 ngdtech.com
@@ -771,5 +770,6 @@ whats-zwd.vip
 workstation-support.com
 ws.ndfsvtas.top
 www-sign-into-netzero.framer.website
+www.bankofhartowmiboksd.vercel.app	o
 xsnsmsnsnscmc.weebly.com
 yovanbamniya719.github.io

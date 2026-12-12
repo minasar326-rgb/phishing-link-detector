@@ -777,6 +777,7 @@ shanmukhasrinu.github.io
 shuoqiudisporting.com
 slight-parts-768408.framer.app
 solal0.github.io
+sp21ct-kavok-biz-nemi-zaru.pages.dev	o
 spotify-theta-navy.vercel.app
 start-trezorio-learn.webflow.io
 steamcommunirlty.com
@@ -813,4 +814,5 @@ xdluike.shop
 xhrgrla.cc
 xlsx-file-viewer.firebaseapp.com
 youdaooddxk.top
+zulvori-kavdelo-mavzari.pages.dev	o
 zuric4sh.club

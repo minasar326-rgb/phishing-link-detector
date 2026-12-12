@@ -670,6 +670,7 @@ pub-5d86980bcc18440abe67c16852eed5f5.r2.dev
 pub-7871d198de5b484298872d3b83a0b2eb.r2.dev
 pub-a530aa3ca6fe4b5eb80cc42ae54dfa15.r2.dev
 q2d.6up.botmania.cl
+qemvora-kxt-farquni-a8x4dk37.pages.dev	o
 qopgza.yosrikassed.com
 r2h.pubgcry.asia
 raiffeisen-ch.gotdns.ch
@@ -736,3 +737,4 @@ whitlockfinancials.com
 www-convergapoy.top
 xcdas.1mb.site
 yydsb100.sbs
+zorkelo-rulmari-veldari.pages.dev	o

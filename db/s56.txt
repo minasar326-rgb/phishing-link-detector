@@ -318,6 +318,7 @@ dappswall-web3-en.pages.dev
 dappwalletsynchronizer.com
 dashenw.com
 data-center-claim-customer.pages.dev
+dazmero-zorkavi-velmari.pages.dev	o
 dcapi.misuqiyuan.com
 dcstrumento.itcubez.com
 decovidayestilo.com
@@ -759,7 +760,6 @@ sbiseccn.cfd
 sbiwxlfoppmjnwenpzolkwomic.polished-shore-301017.uk.r.appspot.com
 schwabfiinance.vercel.app
 secure-bridge--docs.pages.dev
-sena-facebook.blogspot.com	o
 shein.earz.shop
 shopeemall.xyz
 speak.careers
@@ -782,7 +782,6 @@ usps.com-tracklxr.top
 usps.com-trackmdo.top
 utah-gov-nl.guru
 verfedg.duckdns.org
-vh1qh-fcy-smt-w4dw-w7opi.pages.dev	o
 waaawaastsapp.top
 wearehivemind.com
 webmal-0xcs-nets0l.replit.app

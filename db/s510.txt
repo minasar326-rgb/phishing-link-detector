@@ -728,7 +728,6 @@ secure-blockfi-cdnn.github.io
 secure-web-ndxxa-cdns.typedream.app
 secure-web-trezorio.typedream.app
 sovichey.github.io
-sp20ct-lernix-biz-varsok-pelnim.pages.dev	o
 sso--ndaax---cdn-e---auths.webflow.io
 sso-itrustcepital-aauth.webflow.io
 stajom.hstn.me
@@ -746,6 +745,7 @@ uphold-secured-login-account.pages.dev
 usps.com-tracksmh.top
 usps.com-trackwhw.top
 v1-ledgerlive.netlify.app
+validar-acceso.freepage.cc	o
 vastlightav.vercel.app
 wefrgbtre.blogspot.com
 whats-zqk.vip

@@ -693,6 +693,7 @@ sso-bybitt-authh.webflow.io
 sso-itrust-capital-com-auth-sso.webflow.io
 sso-ndxx-login.pages.dev
 store.poweredonlinechart.com
+support-wallet-ledger-live-login-cd-lyart.vercel.app	o
 t-mobile.vwhlp.icu
 tap2611hoc.cc
 tar-tree-visage.glitch.me
@@ -712,5 +713,4 @@ webde-103557.weeblysite.com
 whats-zgm.vip
 whatusapp.net.cn
 www-robinhood-com-login-link.typedream.app
-www.facebook-seven-xi.vercel.app	o
 ylidizagro.com
