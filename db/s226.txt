@@ -725,7 +725,6 @@ uspsowrq.top
 utilecommerceri.netsons.org
 v303yb.duckdns.org
 vantellaofficial.com
-velkavi-rulmero-zermari.pages.dev	o
 waagwaastsapp.top
 wallet-ledger-com.vercel.app
 web-git-develop.pancake.run
@@ -736,4 +735,3 @@ wingsofredemption.github.io
 www-bybit-es-login.webflow.io
 www-id-ib.vercel.app
 ycalzy.com
-zulvako-kavmari-ruldori.pages.dev	o

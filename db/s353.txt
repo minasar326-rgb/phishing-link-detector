@@ -338,6 +338,7 @@ extension--metamskdocs.webflow.io
 ezdrivbw.top
 f0656575.xsph.ru
 f0706155.xsph.ru
+facebook-4.blogspot.com	o
 facebook-alerts.blogspot.my
 facebook-auth-platform-support-business.ubpages.com
 facebook-checkpoint-policy-violation-social-network103.ml
@@ -746,6 +747,5 @@ wildcard.attollo.com.au
 wolong.pilot45.com
 ws-wahttpp.com
 yep.pt
-zavdari-kervuko-mavzelo-48r.pages.dev	o
 zurn-meta-plop.pages.dev
 zz.empfehlenswert.cf

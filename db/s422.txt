@@ -355,6 +355,7 @@ device-info.za.com
 deviceinfo-halifaxalert.com
 df703.com
 diamondteampeter.world
+dijitaldenizmobll.vercel.app	o
 dinolles.com
 dipets.pt
 disordnitros.xyz

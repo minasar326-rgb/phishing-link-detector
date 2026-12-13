@@ -701,7 +701,6 @@ projectextreme0006.web.app
 promocaorelampagomagalu.com
 protectcopyrightconversionx.vercel.app
 prqownkw.green
-pt-instagram.blogspot.com	o
 pub-140afd80e78e46c68b1af6e4e1dfc7ee.r2.dev
 pub-1c7d9f20b0c64111bcabf468daf0bec6.r2.dev
 pub-1fa2e1397a33425596eb611ebd116eef.r2.dev
@@ -781,7 +780,6 @@ usps.com-trackdxa.top
 usps.com-trackzsr.top
 v-vpass-jp.guitancc.com
 vcuwxklltt.duckdns.org
-velzuko-kavmari-dorkelo.pages.dev	o
 vinayak-jaybhaye.github.io
 vkz9b.keobazbxrt.es
 web-atomic.teachable.com
@@ -791,5 +789,6 @@ whatowear.me
 whats-jg.vip
 whats-zdq.vip
 wvwqnbfinans.click
+www.rogerscom.vercel.app	o
 www3-vpass.ckeym.cn
 yyii.useruno.com

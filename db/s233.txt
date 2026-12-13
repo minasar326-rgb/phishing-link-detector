@@ -197,7 +197,7 @@ auth-delta-blockfi-nav.webflow.io
 auth-metamasukextn.webflow.io
 auth-ncs.ml
 auth-netcoins.webflow.io
-auth-secure.me	o
+auth-secure.me
 auth-start-trzer-io-cdn.webflow.io
 auth.tglegram.work
 authankit.github.io
@@ -782,7 +782,6 @@ sujalanerao.github.io
 termserviceupdate.wixsite.com
 titanstarrbx.netlify.app
 tnnj-wahtsapp.com
-traction-thermal-desorption-bioreme.vercel.app	o
 ultra-awesome-site-update.webflow.io
 usps.com-rutyypunb.top
 usps.com-tracking-helpszy.cc

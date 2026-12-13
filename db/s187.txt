@@ -728,7 +728,6 @@ royal.mailhelp-gb.com
 rpufd.texastowing247.com
 rsmnbepojlconmws-dot-millinium.ey.r.appspot.com
 ruleschange-fcx7nnook.theprivategarden.ae
-rulzuko-kelmari-veldari-amz.pages.dev	o
 rvgaaw.hentaiwonderland.com
 ryfgpndusczyynpt-dot-millinium.ey.r.appspot.com
 rzvcne.webwave.dev
@@ -762,6 +761,7 @@ uaid.tap42795tu.cc
 umd-hacs408t-atheeshs-projects-f94e6f8d.vercel.app
 uphold--com--cdn-sso.webflow.io
 velodrome.velo-main.net
+verdeb.torresengel545.workers.dev	o
 viacredi-coop.com
 web-zh-whatsappweb.com.cn
 wlets--ledger--live.webflow.io

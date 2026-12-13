@@ -227,6 +227,7 @@ bafybeigehtwxmjsrzxhblpnc77uaququwuwauvrb7ewq75nwbm6pk2dsbq.ipfs.dweb.link
 bafybeigfgpq4o7m3cjxlomlmywbo7s2airwmaqe4zqfz7wvflgzlyr7dl4.ipfs.cf-ipfs.com
 bafybeihhmu3tbal4s25nql5zoh7665f34lz6lbju626mkzucm3qlv33dri.ipfs.nftstorage.link
 bafybeihtgjcstmbfnt3ckp5vqcynzots4whs2lpk6qxuddagpg6hcwxpoq.ipfs.w3s.link
+balance.popstep.com	o
 balonsea.com
 bancaporlnternet-interbank.pe-gg.com
 bancavirtual--com4662.repl.co
@@ -809,4 +810,3 @@ xpressdl.top
 yahoomail2.godaddysites.com
 z530jlfj5i3iu26j.argo.jimpike.com.au
 zjg521.com
-zorkavi-mavzelo-dulrani.pages.dev	o

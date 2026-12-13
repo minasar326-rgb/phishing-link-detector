@@ -516,7 +516,6 @@ jwkwnejsbveeee.efiles.my.id
 kalendar.zn.ua
 kamaliakhaddarfabrics.com
 kampanja-fi-mobiili.com
-kavlori-zulmero-ruldani.pages.dev	o
 kayit.guzelalan.com
 kcoinzlogln.webflow.io
 keen-pare-000b9f.netlify.app
@@ -806,4 +805,3 @@ vakif-giris-mobil.vercel.app
 visa.s2641.icu
 www-defliama.com
 xrratd.cn
-zavdelo-rulzari-mavkelo.pages.dev	o

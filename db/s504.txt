@@ -315,7 +315,6 @@ cyberthreatalert.vercel.app
 daapnifbzv.duckdns.org
 dad.dge308562.workers.dev
 dadash.alirezashahpiri.workers.dev
-davzari-rulvani-kelmuko.pages.dev	o
 daystar.co.in
 de.6lejm1mfbthvqst.e8273.pro
 deamon-mail.b-cdn.net
@@ -787,4 +786,6 @@ welbvenify.netlify.app
 whats-zie.vip
 whats-zx.vip
 workshopcommunitystudio.com
+www.app-facebook.vercel.app	o
+www.roblox.ss	o
 zaffar9702.github.io

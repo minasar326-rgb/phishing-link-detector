@@ -340,7 +340,6 @@ ec2-3-8-177-5.eu-west-2.compute.amazonaws.com
 edqu.areu.ir
 educationn-howeverr.duckdns.org
 eeadlcpcalendars.caq.com.au
-ef-shipping.github.io	o
 ef-usps.shop
 efbcp.blogspot.tw
 efed.pw
@@ -729,6 +728,7 @@ santuccipropiedades.com.uy
 sap16467mx.cc
 satoriinstitute.info.usrfiles.com
 secure-blokifi-login--sso.webflow.io
+si.team-cs.com	o
 sk46ch37qobgisaw.gt-industries.com
 skip-return-babes-balloon.trycloudflare.com
 srilakshmi9312.github.io

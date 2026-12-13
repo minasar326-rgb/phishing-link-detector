@@ -305,8 +305,6 @@ dappsrecovery.web.app
 dareaz.vip
 david-manage621.pages.dev
 davidtrefilov.de
-dazmero-mavkavi-zulkelo.pages.dev	o
-dazvani-mavzelo-rulkavi.pages.dev	o
 dazzling-ramanujan.79-137-110-140.plesk.page
 dbcnissjksk.com
 dcard-xpote.com
@@ -705,6 +703,7 @@ ringed-liberating-adasaurus.glitch.me
 rishi851130.github.io
 rituraj1924.github.io
 robiinhoodlogyin0t.godaddysites.com
+roblox.ss	o
 roggersmemberrcentrecom.weebly.com
 rogue.pizza
 roulet.be

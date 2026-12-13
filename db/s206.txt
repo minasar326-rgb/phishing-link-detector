@@ -469,7 +469,6 @@ kancutbughuak.000webhostapp.com
 karakanupdates18.com
 karanikolas.biz
 katadokter.id
-kavzuko-velrani-zormelo.pages.dev	o
 kennylogz221.github.io
 kentmetalspinners.co.uk
 kirtimaan.repl.co
@@ -728,7 +727,7 @@ w-exodasweb3wallet.pages.dev
 w-web-trezor-help.webflow.io
 whats-xd.vip
 worker-tight-base-b718-hamedan.hemeb94916.workers.dev
+www.clone-apple-com.vercel.app	o
 xo5ua.iuxymydqi.es
 ybrsupil.com
 zalatamsalam.github.io
-zulvani-kervelo-dazmuko.pages.dev	o
