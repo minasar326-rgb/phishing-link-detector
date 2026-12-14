@@ -477,7 +477,6 @@ kombiservisidarica.com
 kr2-at.com
 krasnodar-arena-kassa.ru
 krkenlogens.gitbook.io
-kuatarcreativityblocksnodes.pages.dev	o
 kzvq.azurewebsites.net
 laarinpaja.fi
 laureledmanxfisher.com
@@ -744,6 +743,7 @@ trix-meta.pages.dev
 trzaeser.42web.io
 usps.com-trackffgd.top
 uspsfgtswu.top
+velmuko-ruldari-cu12.pages.dev	o
 verificabancasella.it
 vmail.pyromax.com.au
 wd67i0xygy.captainhomes.ca

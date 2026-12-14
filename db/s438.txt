@@ -90,7 +90,6 @@ achco.org.af
 addons-mozilla-ledger.firebaseapp.com
 admin24.moonfruit.com
 adminuser.telegram-am.com
-adobe-express.apkpure.co.in	o
 adslive.top
 adsmanager.antdiy.vip
 advertising-page-issue.d2fuxlp7l82k6r.amplifyapp.com
@@ -520,6 +519,7 @@ jxjygfkfltcezylv-dot-millinium.ey.r.appspot.com
 kainesapp.com
 kbauto.net
 keloten.offixom.com
+kervuko-mavdari-zermelo-cu.pages.dev	o
 keystone-v212dao.pages.dev
 kf.pancake-swap.icu
 kgfewgdposcqrcqmiaqwicrudxuchveaastt-dot-solar-vertex-285913.rj.r.appspot.com

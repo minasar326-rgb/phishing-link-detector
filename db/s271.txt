@@ -319,6 +319,7 @@ docs-trezar-wallet.webflow.io
 docs.associateratings.com
 docusignsnet.azurewebsites.net
 dojoentertainmentllc.com
+dorkumo-rulvani-cu12.pages.dev	o
 dweb.wqohu.club
 dwp-youcu.top
 ebay.de.signinwsebayisapi.dllsiusingsslsitei7partneridpagetype2505460.majdar.com
@@ -743,7 +744,6 @@ transparency-meta-policies-no1021-h.vercel.app
 trezor--app-bridge.pages.dev
 trezor-io-start-docs.webflow.io
 trezor-wallet-login.netlify.app
-trgirisacikdenizkayit.vercel.app	o
 trko0lazxi.azurewebsites.net
 tron-qr-code-generator.com
 ughvvhyg555ftyrdtgsrtgcfetxdfgvsetxgdfv.fun
@@ -758,7 +758,6 @@ verify-email-token.vercel.app
 webdedienstde.weebly.com
 whcatslapp.cn
 workshopmodreview.com
-www.babygirl-kohl.vercel.app	o
 wxrrjulxlz.duckdns.org
 xetadesigns.com
 xnqf-casefb367574.vercel.app

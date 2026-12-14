@@ -293,7 +293,6 @@ dl.310939468.workers.dev
 dnast.pay-lterr.website
 doclab-console-auth.firebaseapp.com
 dolomite-mammoth-ninja.glitch.me
-dorkelo-velzani-mavkori.pages.dev	o
 dreampade.vercel.app
 dreigs-mccreauw-hyuierry.yolasite.com
 dremplux.vercel.app

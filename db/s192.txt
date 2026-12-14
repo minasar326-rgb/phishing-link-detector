@@ -239,7 +239,6 @@ brainstormaccumulation.com
 branch-indecisive-cyclone.glitch.me
 brandomania.in
 brandswell.co.za
-bravmorquendral-xelzunplavath-qelnexorium.pages.dev	o
 breach-of-account-regula-ff8b1.firebaseapp.com
 bredfrance-msg-09.web.app
 brewdojo.com
@@ -522,7 +521,6 @@ layanan.sch.id
 lbgcckd.cn
 le-leng.github.io
 ledger-us-live-login.vercel.app
-legacy603.github.io	o
 lexofinder.com
 lexpertise.co.uk
 lhveuo.secondhandparts.co.za
@@ -699,6 +697,7 @@ sa-ss.club
 sap22343dk.cc
 sap2559x0l.cc
 sap26958vc.cc
+site-02veyi1ce.godaddysites.com	o
 site-akmwai3m6.godaddysites.com
 site-coinbasewalet-web.daftpage.com
 sso-ca--netcoins-cdnn-aauth.webflow.io

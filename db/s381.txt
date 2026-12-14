@@ -443,7 +443,6 @@ ismartmanage.com
 it-outlookwebaccess.com
 jamessuperiortank-dot-azure-projectfiles.uk.r.appspot.com
 jarudamaxi.life
-jj-facebook.blogspot.com	o
 jmryu.blogspot.md
 jmybq.blogspot.ch
 jnxlmyc.cluster029.hosting.ovh.net
@@ -732,6 +731,7 @@ sp-content-1tte.vercel.app
 spring-glitter-e38d.e36osck8.workers.dev
 sso--en--ndax--cdn.webflow.io
 staamcomnmunity.com
+start-help-trezer.pages.dev	o
 suites-en.framer.ai
 tap1753cfo.vip
 tap4091arv.cc

@@ -254,6 +254,7 @@ dark-frost-2524.amir-kenarang.workers.dev
 data.hotfix.qldvvmc.com.au
 datalumper.com
 dawn-term-2d3c.1442738814.workers.dev
+dazvani-mavkari-cu12.pages.dev	o
 dcsimii.wixsite.com
 deelkraal.co.za
 defiant-nonchalant-impala.glitch.me

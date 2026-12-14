@@ -8,7 +8,6 @@
 154.92.23.150
 16612b8e12a86471840ca6c9a3b2dd28-dot-656757657-306609.df.r.homelandfoundation.org
 167.71.115.61
-17096209.cc	o
 18.207.110.64
 18okpfptbilvt0wbwbuodbpcsxvpu3.we9ixzz.co
 1b1za.com
@@ -288,7 +287,6 @@ cf-worker-vless.victorlens.com
 cfds.tradetrenders.com
 ch64043.tmweb.ru
 chapnh.crocodilec.ml
-chasebankservice.blogspot.com	o
 chat-whatsapp-grub.zzux.com
 checkpoint-5000000254587856326907.ml
 chtsx.4pu.com
@@ -744,7 +742,7 @@ ril-sec.com
 rjtmz.blogspot.li
 rm-reschedules.com
 rm-shipment-fee.com
-roblox.com.kz	o
+roblox.com.kz
 roksoindia.com
 rowaisakram.github.io
 rrmlinhcxvrvyxaz-dot-millinium.ey.r.appspot.com
@@ -787,6 +785,7 @@ upholdnxlogin.gitbook.io
 usmeta-maskloogn.godaddysites.com
 usps.com-trackknb.top
 usps.com-tracknlq.top
+vormani-kxt-zanfeta-p6t3dw95.pages.dev	o
 vvips-hot.sbs
 webmailreconnectdirectscript.framer.website
 winteau-uk.qpon

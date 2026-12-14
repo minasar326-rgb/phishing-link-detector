@@ -733,7 +733,6 @@ site-coin-base-cdn-io.square.site
 sivdiogroup.com
 sjahskaa.weeblysite.com
 sk-karimunnisa.github.io
-soldappmainnet.pages.dev	o
 srishtisoni97.github.io
 start-help-ledger.teachable.com
 start-learn-trezoriq.webflow.io
@@ -758,6 +757,7 @@ us-robenhoodlogaxe-1.gitbook.io
 us-syb.com
 usps.com-trackmbf.top
 usps.com-trackpdq.top
+velmari-zavkelo-cu12.pages.dev	o
 vpass-jp.efqkx.cn
 vzguh4jcqiweetrz.helenclare.id.au
 walletrazur.gitbook.io

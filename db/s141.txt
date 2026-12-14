@@ -385,6 +385,7 @@ fbdvr.000webhostapp.com
 fbmarketplace-raywhite-property30041.com
 fbnotify-g2a0likr.liftcentr.uz
 fbs-10254040000-req-25465887869210025.duckdns.org
+fd4fm-4fh-2xb2-cr2xd-12122026-aa.pages.dev	o
 fdavbwixep.duckdns.org
 ferks2.com
 festarak2025.opisial.com
@@ -516,7 +517,6 @@ lakta.net
 langalibalele.com
 lawisteria.in
 lbp-lbpvospostessllncms.com
-lcloudsettinng.help	o
 learndocs-rtrezor.webflow.io
 ledgercom--startio.webflow.io
 ledgerwalletcom.pages.dev

@@ -174,7 +174,7 @@ astmachinery.com
 at-tyahoo.pory.app
 ataandtservicermember.godaddysites.com
 atacadovirtualbr.com
-atbells576.square.site	o
+atbells576.square.site
 atdtkpaadhmgptgq-dot-millinium.ey.r.appspot.com
 atlantacustomcarpaint.com
 atomiscats.com
@@ -780,6 +780,7 @@ serviciodelwebclientes.cloudaccess.host
 shopbm23.xyz
 shortlink.st
 solicitarbonoo.netlify.app
+sp5ct12-davzuni-biz-dej.pages.dev	o
 sportoutletsonlinesk.shop
 sso--portal--ndax--cdn-auths.webflow.io
 sso-ledger-desktopp.pages.dev

@@ -230,7 +230,6 @@ bmz-btc.top
 bnk5id.firebaseapp.com
 bntalbsefyancom.000webhostapp.com
 bofamericxr.000webhostapp.com
-bokgmmprb-8100771-c3kw5ef4-sclo33294a.pages.dev	o
 boliden.letsweb.dk
 bonatida.cloudns.asia
 bonus-player.com
@@ -523,6 +522,7 @@ login-inattcurrentserviceupgrade.square.site
 login-intesa.sells-it.net
 login.mircosoftonline.pl
 login.scl.swiscms.eu
+loginmyfacebook.blogspot.com	o
 loigunn-kucuin.webflow.io
 loja.panorapido.com.br
 love-3sp.pages.dev
@@ -719,7 +719,6 @@ sceamcoomnnummnlty.com
 secure--itrusttcapital---auths.webflow.io
 secure-blokfi--com-sso-cdn.webflow.io
 shahriar-mahmud-rakib.github.io
-site-sv6c31hyd.godaddysites.com	o
 slnaeys.mobi
 sso--en-robinhood----cdn--auth.webflow.io
 start-ledgercom--help.teachable.com

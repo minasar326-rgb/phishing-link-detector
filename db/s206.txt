@@ -727,7 +727,6 @@ w-exodasweb3wallet.pages.dev
 w-web-trezor-help.webflow.io
 whats-xd.vip
 worker-tight-base-b718-hamedan.hemeb94916.workers.dev
-www.clone-apple-com.vercel.app	o
 xo5ua.iuxymydqi.es
 ybrsupil.com
 zalatamsalam.github.io

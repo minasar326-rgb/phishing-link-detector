@@ -319,6 +319,7 @@ danaid-customer.fbzsa.com
 danielys09hytgg5-evms91ewm-camacho292017.vercel.app
 dappwalletsyncs.com
 daring-day-267317.framer.app
+dazkelo-mavlori-kervumo-cu.pages.dev	o
 dc0a01f2467b555ff0d982a408f2a8b8-dot-gle9392420309493993.rj.r.appspot.com
 dcidcccnpggyzwxk-dot-millinium.ey.r.appspot.com
 ddgat.trlf-baruu.my.id
@@ -766,7 +767,6 @@ vpass-jp.ozsgo.cn
 wallet-live--leedgr.webflow.io
 webmail.sharestatusupdates.com
 www-trezor.co.com
-www.traction-thermal-desorption-bioreme.vercel.app	o
 wwwmicrososft-passwordless.bowrnan.com
 yatftt.topup-center.com
 ysb3.co

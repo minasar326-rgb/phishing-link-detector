@@ -765,6 +765,7 @@ rsvmgmbh.at
 ruangniaga.my
 runescape.com-tp.ru
 rzstic.com.cn
+s.teambqi.com	o
 sacroiliac-sonars.000webhostapp.com
 san7892.github.io
 sankyo-m.jp
@@ -780,7 +781,6 @@ sso-secure-ndax-io-auth.webflow.io
 start-io-start-public.pages.dev
 steamconnect.site
 store-steampowereb.com
-suitepages-app.pages.dev	o
 suporteicloud.pro
 support-encontrar-sub.info
 tap4459hzb.cc

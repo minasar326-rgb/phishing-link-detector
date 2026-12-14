@@ -761,7 +761,6 @@ uaid.tap42795tu.cc
 umd-hacs408t-atheeshs-projects-f94e6f8d.vercel.app
 uphold--com--cdn-sso.webflow.io
 velodrome.velo-main.net
-verdeb.torresengel545.workers.dev	o
 viacredi-coop.com
 web-zh-whatsappweb.com.cn
 wlets--ledger--live.webflow.io
