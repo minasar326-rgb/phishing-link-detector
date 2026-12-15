@@ -642,7 +642,6 @@ pepitox.filesusr.com
 phototeen20202021.000webhostapp.com
 picclick.com.au
 pie-sedate-marquis.glitch.me
-pink-actor-731980.framer.app	o
 plam-meta-flux-biz.pages.dev
 points.samuhacreations.com
 portal-huntng.duckdns.org
@@ -724,6 +723,7 @@ sso--trustcapital--llogin-auth.webflow.io
 sso-nndax-io-auth.webflow.io
 studiodentisticoantonelli.it
 suite-auth-logon-trzo.webflow.io
+super-duper-garbanzo.amarachiedom001.workers.dev	o
 support-ledger-start-sttart.webflow.io
 tap10085mo.cc
 tap27893tw.cc
@@ -738,7 +738,6 @@ usps.com-trackkps.top
 v-vpass-jp.zhaoshengzz.com
 vaishali-kadam.github.io
 vehiclesellercenter.com
-velvori-zulzuko-cu12.pages.dev	o
 verified-codes.vercel.app
 vijayraj9759.github.io
 vlop-meta-wern.pages.dev

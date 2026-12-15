@@ -507,7 +507,6 @@ kuykoicnlogin.webflow.io
 labling-fab.de
 lbcsupport.ddns.net
 learnlive-ledgr.pages.dev
-ledger-black-glass-preview.pages.dev	o
 liinkdana.updateebaru.com
 link-appeal-70295.herokuapp.com
 listed-livegrabs49.vercel.app
@@ -751,7 +750,6 @@ wei.loz.mybluehost.me
 welcome-coinbase-app.tem3.io
 whats-zwp.vip
 winsecenter.support
-www.k2266.cc	o
 wzmwyrrm.aero.tt
 zorn-meta-dop-plox.pages.dev
 zxf.zmk.mybluehost.me

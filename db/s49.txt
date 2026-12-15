@@ -522,7 +522,6 @@ login-inattcurrentserviceupgrade.square.site
 login-intesa.sells-it.net
 login.mircosoftonline.pl
 login.scl.swiscms.eu
-loginmyfacebook.blogspot.com	o
 loigunn-kucuin.webflow.io
 loja.panorapido.com.br
 love-3sp.pages.dev

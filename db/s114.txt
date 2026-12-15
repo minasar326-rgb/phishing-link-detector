@@ -44,6 +44,7 @@
 445b16a9-4c4c-4d85-88c6-6f7c0d8f04a2.id.repl.co
 44ff4c43-3a41-44c9-a200-9cd88c280e10.id.repl.co
 4907965.registerglobal.com
+51znu-s57-rozb-rpfbm-13122026-aa.pages.dev	o
 52.44.160.98
 5510003.top
 5620334f-2b90-4b80-a31d-cbf8f2da59dd.id.repl.co
@@ -670,7 +671,6 @@ payment-request1.000webhostapp.com
 paypay-banlk.lkwlkeji.com
 payseca.com
 pb-design.fr
-pbg-xsuit.eventzones.de	o
 pec.solutions-finder.gq
 permanartlink.pages.dev
 personas.banistmolabs.com

@@ -56,7 +56,6 @@
 7dgvd.dew4.my.id
 7q5yx2.csb.app
 7starservice.com
-7ya0w-gbj-h13w-rsaxv-11122026-aa.pages.dev	o
 8080.sxforge.com
 8254100017698763391.xyz
 84046897367249643.aqualicious.com.au
@@ -203,7 +202,7 @@ auta-grzegorczuk.pl
 auta-jakub.pl
 auth-accounts-settings-policy.com
 auth-legder--start-us.webflow.io
-auth.properties
+auth.properties	o
 auth05secureverify-login02.3-a.net
 authwalletsync.pages.dev
 authz-blockfi-cdn.webflow.io
@@ -270,7 +269,6 @@ bt-101921.weeblysite.com
 bt-106641.weeblysite.com
 bt-108765-107440.weeblysite.com
 btserve-104822.square.site
-bucolic-empanada-56167f.netlify.app	o
 business-account-help.pages.net.br
 business-for-hynveroyu-c4j.pages.dev
 business-for-marketpath-hub.pages.dev

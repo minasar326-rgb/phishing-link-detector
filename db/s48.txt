@@ -333,7 +333,6 @@ dev-tradasys.pantheonsite.io
 devql.web.id
 dexfinance.live
 dhl-express-group.blogspot.is
-dhl-zmsgtkhuxedljuibfzrfdgrj.pages.dev	o
 diamond-gratis-9736.real4.biz.id
 dicini.de
 diplomatie.gov.mr
@@ -406,6 +405,7 @@ fy5rzkws.jimdofree.com
 gabunggrub-6.duckdns.org
 gabunggrub-terbaru122.duckdns.org
 gameseventnet.com
+garena-free-fire-k7f-roblox.en.programy.net.pl	o
 gayperu.travel
 gb-tamor.zeabur.app
 gbomeptrwlroyfvo-dot-millinium.ey.r.appspot.com
@@ -770,6 +770,7 @@ sap2646wkg.cc
 serasa-experian.webnode.page
 shoppuo.com
 smtpauth.lectec.com.au
+sp23ct-melok-biz-qenav-turik.pages.dev	o
 sparrow7559.github.io
 sso-cdn-itrustcapital--auth.webflow.io
 staemcommunitv.cfd

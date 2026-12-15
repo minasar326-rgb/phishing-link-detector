@@ -141,6 +141,7 @@ apples-service-care6p1.vercel.app
 apply-blue-badge-opportunity-form.vercel.app
 apply-hypeacademy.ml
 apps-ndax-log-in.pages.dev
+aramex.track-qf.com	o
 arf3q2.blogspot.com
 armorprovpn.me
 arshadkmr.github.io
@@ -779,5 +780,4 @@ workshopusercontent.com
 wsxli.app.link
 www-apple.eku8ykbj.com
 www-papycha.fr
-www.facebookuserlogin.blogspot.com	o
 zsdpgs.com

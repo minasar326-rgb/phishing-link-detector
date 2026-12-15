@@ -664,6 +664,7 @@ paypal.refund-ordre.com
 pceaxcfabggwxdzdqlqnuvbmddohnlonukwu-dot-cryptic-now-290917.ey.r.appspot.com
 pefrusseinniproi.vercel.app
 pelitas.net
+pemenangshopee397.blogspot.com	o
 pemersatuvral.duckdns.org
 pers0nal-v3rification-sc0tiaban.tekcities.com
 perthernoor.com
@@ -759,7 +760,6 @@ secure-sso-bitmart-com-login-en.webflow.io
 seifsakvavit.com
 servicejvy.boats
 sign-update.uee.upx.mybluehost.me
-sp13ct-zormel-biz-fravvik-lardik.pages.dev	o
 sso--i-trustcapital---com-authhs.webflow.io
 startdtrezori.webflow.io
 stateemployees-en.com
