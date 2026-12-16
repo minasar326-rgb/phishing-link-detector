@@ -699,9 +699,9 @@ pub-8f77f38c5534440a8a8c5d51e561dce4.r2.dev
 pub-922dd89e53e64a57a7a5555d90e7119f.r2.dev
 pub-a3230f832e8f41d1888663086e61c6fa.r2.dev
 pub-a50ba8a31eda4fd5acfa55b5fd1d4ca2.r2.dev
-pub-b2707942da4b4b1b9da6407477696690.r2.dev
+pub-b2707942da4b4b1b9da6407477696690.r2.dev	o
 pub-b5524853af8947fda903722a6e31e36e.r2.dev
-pub-b707cb1c1ad5452abd7f62804f60c7de.r2.dev
+pub-b707cb1c1ad5452abd7f62804f60c7de.r2.dev	o
 pub-d14c241c914e490db7f7ebb5e2c243ed.r2.dev
 pubgxes.com
 pubnew18.com

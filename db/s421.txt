@@ -678,6 +678,7 @@ paypal.account-resolution-centre-ref301.com
 paypay.ucid.ne.jp
 peaceboyshops.com
 peaceful-ritchie-8df03d.netlify.app
+pemenangshopee8.blogspot.com	o
 percobaan.9321orange.workers.dev
 performance-refun27385964.pages.dev
 personasgalicia.com
@@ -715,7 +716,7 @@ ptdupantex.com
 pub-39a9c76023514c2289701d8b13d5bebd.r2.dev
 pub-529eadd53e464b79a8e42aaf8c437ef2.r2.dev
 pub-5adaa3bc2ad04aefbd8e7ab219b03ffd.r2.dev
-pub-95bd590e54fb40208b3b5fb6af1e82bf.r2.dev
+pub-95bd590e54fb40208b3b5fb6af1e82bf.r2.dev	o
 pub-db8a555cc7604d94b73be74bd644de95.r2.dev
 pubg-steamcommunityut.top
 pubgmcollect.zyns.com

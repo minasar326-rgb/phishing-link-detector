@@ -665,7 +665,7 @@ princess-este.com
 projetomercadolivreversaoromulo.vercel.app
 pthomasfinancial.com
 pub-0942b95331624c4ebc4a6becff08961c.r2.dev
-pub-0d2dae33ce214ad48b9649f78dc919e5.r2.dev
+pub-0d2dae33ce214ad48b9649f78dc919e5.r2.dev	o
 pub-1ae777e12091474189fd7c4cc7e6d532.r2.dev
 pub-1bf8529874564f3a8ff941cc4cc75c65.r2.dev
 pub-21e191326e594d51b5c592744e3d43ac.r2.dev

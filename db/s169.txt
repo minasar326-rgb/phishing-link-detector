@@ -681,7 +681,7 @@ project10b-e8c0d.web.app
 protect-account-manage.com
 psd2-kunde95133.info
 pt-dana-indonesiaa.kk-id.com
-pub-044471fe245c4202ac04e5309f456609.r2.dev
+pub-044471fe245c4202ac04e5309f456609.r2.dev	o
 pub-2145711143a54995892c8336f3235ccd.r2.dev
 pub-2d366620eede4dd18967cadbb1e2f55b.r2.dev
 pub-2fefe932a6974485b987c9ba851b5c40.r2.dev
@@ -757,7 +757,6 @@ tap03647gg.top
 tap3597w44.cc
 telllstrabiggpoond001.weebly.com
 tica-wx.com
-tr.ee	o
 tracklwi.top
 tracktoy.top
 tradesushi.org

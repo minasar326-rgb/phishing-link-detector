@@ -134,7 +134,6 @@ apple6151366.brizy.site
 appleidmv.com
 apples-service-care21p1.vercel.app
 aquapaws.nz
-aramex.track-qu.com	o
 arch-investment.com
 arjunaardagh.com
 arriveit.top
@@ -589,6 +588,7 @@ myconnect-online.pages.dev
 mycssadminsteamworkspace.myclickfunnels.com
 mylegrlivligzn.webflow.io
 mymeta-securearea.plesk07.zap-webspace.com
+myscore.secure-scores.co	o
 mysorezoo.info
 myspotifymusic.freewebhostmost.com
 mysupply-portal-asia-apple.mystore-support-apple.com
@@ -760,7 +760,6 @@ verify-now-esl-org.cfd
 web-sil-login-moonpay-com.webflow.io
 whatsapp-wossa.com
 workshopvoteaward.com
-www.giuew.com	o
 yash-adetwar.github.io
 ymzew.xyz
 ysera-hold.pages.dev

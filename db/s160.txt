@@ -2,7 +2,6 @@
 031abcca-0d7d-4467-a6de-97a79f56b2c6.id.repl.co
 03view00yah00mai189att0ach9ment0ius0.github.io
 060d.com
-078j7a-i3bt9t-0h0-yr4t-77ez0.pages.dev	o
 0991k365.com
 0h7pfxwc.duckdns.org
 1003659.com
@@ -663,11 +662,11 @@ psd2-spk6522.info
 pub-0b1b4754e32d4359b9a318e8133d30bc.r2.dev
 pub-1c47315fc1a34359aade0df380e15486.r2.dev
 pub-1d5808f5e751456ca58c4c2c947f4e01.r2.dev
-pub-3b056e0945df47008a54a46a7806802a.r2.dev
+pub-3b056e0945df47008a54a46a7806802a.r2.dev	o
 pub-4bf302a1b3af4892a9d2466a4a693dbd.r2.dev
 pub-6c2c01deaf564849a921c8081ee9f2e4.r2.dev
 pub-8172f95750d24d9596bbfecad296d979.r2.dev
-pub-934f2b0a15d0444a8df2794452d3fc8a.r2.dev
+pub-934f2b0a15d0444a8df2794452d3fc8a.r2.dev	o
 pub-a1eaae39c7ce4dbdb2ced4804e678bf4.r2.dev
 pub-b7447980f3f74a11ad2c4982a8c5bd4d.r2.dev
 pub-cc7a413acc8d49aeb16f01c80d1b638c.r2.dev

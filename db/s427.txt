@@ -101,7 +101,6 @@ aghjkawhkwaha.com.tr
 aguardeummomento.gq
 aht.phondpoidy.ru
 aibtransactionservice.com
-airbnb-housing.vercel.app	o
 airbnb.sync08.com
 airy-supreme-wannanosaurus.glitch.me
 ajqpzoaqfdoboomfoss-v-oonfuklhwippbvgpth-jnkqlpewcihylbvrfqk.glitch.me
@@ -506,7 +505,6 @@ joingrupwhatsap.tolzz.com
 jolly-bell-91e0db.netlify.app
 jp-mercart-modrear.gq
 jp.nuopiao.cn
-jtf-0ch-nn9j6u-d0bl2-0keb.pages.dev	o
 jxygwrkycdjcmlts-dot-millinium.ey.r.appspot.com
 jynrv.blogspot.sn
 k8qd6k7cu0.7905.agacanoglu.com
@@ -688,7 +686,7 @@ proxysite.abc9527.workers.dev
 pub-11e033befe924cc6b952fc0c3551c5b3.r2.dev
 pub-12861f6272e047cfb901babed2894e50.r2.dev
 pub-14b9b5a49c0d45f1a655e921efe1033d.r2.dev
-pub-1614f03ccc264957a7cc0e4d8e29b5b0.r2.dev
+pub-1614f03ccc264957a7cc0e4d8e29b5b0.r2.dev	o
 pub-48ccc29dcd3949249bb085b4a893ea3e.r2.dev
 pub-6f5f5befe14e4f778ca278fd7e0a2abf.r2.dev
 pub-7c6134513bc4449b98e0a67219c3cae1.r2.dev

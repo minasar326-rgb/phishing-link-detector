@@ -168,6 +168,7 @@ aspf-hostarfs.servecounterstrike.com
 assistance-for-ad-content-optimiza-s9.netlify.app
 assistenciajk.com.br
 asslines.com
+asterion-elysium-d1ea.s2506083.workers.dev	o
 asyuids.vip
 ativo-registro-com.umbler.net
 atomic-wallyt-sso.webflow.io
@@ -276,7 +277,6 @@ cdn-trezo-public.github.io
 cdn.7starjavanan.shop
 cebra.fr
 cf-japan.maqistudy.workers.dev
-cf401747.tw1.ru	o
 ch50112.tw1.ru
 charm-shrieker-3321.typedream.app
 chat-hub18.duckdns.org
@@ -776,3 +776,4 @@ whats-bn.vip
 whats-pd.vip
 whats-xea.vip
 wk.gameboy031.dpdns.org
+www.roblox.com.et	o

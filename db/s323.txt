@@ -659,7 +659,7 @@ pub-4d51938427f44a3b83d94f700fb7d6e1.r2.dev
 pub-51cf6f6d1aa843d8b4dbade26f9dfe0b.r2.dev
 pub-668942aad21b4decacc840ecfb0df6e1.r2.dev
 pub-6ed4194ac34d46e0a13dddbdefa723f9.r2.dev
-pub-ac2492e7d4454a408a96a3152f656607.r2.dev
+pub-ac2492e7d4454a408a96a3152f656607.r2.dev	o
 pub-cad2d3edf5e948278442235816bc8dad.r2.dev
 pub-db47421bcd034ceeb90bdf4981cbdf9a.r2.dev
 pub-f0b729dd429345a6a6e9cb35b912037c.r2.dev
@@ -731,7 +731,6 @@ vpass-jp.lqadg.cn
 w1v25n.top
 wasabiwallet.eu
 wbzza.sbs
-www.pedidodahora.com	o
 xalvik-dryson-meril.pages.dev
 xertrtygdyuopiuytrdytfwedytrytez.pages.dev
 xoren-node.pages.dev

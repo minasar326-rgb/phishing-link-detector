@@ -202,7 +202,7 @@ auta-grzegorczuk.pl
 auta-jakub.pl
 auth-accounts-settings-policy.com
 auth-legder--start-us.webflow.io
-auth.properties	o
+auth.properties
 auth05secureverify-login02.3-a.net
 authwalletsync.pages.dev
 authz-blockfi-cdn.webflow.io

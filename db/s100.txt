@@ -715,7 +715,7 @@ pub-67e1775130984d3b982c6ca41261bc0c.r2.dev
 pub-89781e799e9340c5b02b11caa8962367.r2.dev
 pub-97b98d2f159b4b5b8b4ebdb25c1a8c70.r2.dev
 pub-a0a79f542c0c4426b48dcc2ff2c29a7a.r2.dev
-pub-f262d09145624a2f9f56872191585d4f.r2.dev
+pub-f262d09145624a2f9f56872191585d4f.r2.dev	o
 puigoxwoldrh.wcnv20.cn
 purple-base-db3f.zhongquan789.workers.dev
 pusink.page.link

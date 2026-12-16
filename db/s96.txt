@@ -656,7 +656,6 @@ permanente-makeup.nl
 perthfix.com.au
 phadda.com
 phoebeskitchen.com
-physics.class.24x7.hk	o
 picolittos.com.br
 pinfit.biz
 plaspalet.com
@@ -753,7 +752,6 @@ webrocketpool.com
 welcome-coinbasepro-cdn.pages.dev
 whats-nl.vip
 workvps.zhuimeng1319.workers.dev
-www.support-coinbase-help.vercel.app	o
 x28a.tap1225rdd.vip
 zanotira-fulomine.pages.dev
 zorionis-haven.pages.dev

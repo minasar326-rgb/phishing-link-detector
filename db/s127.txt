@@ -772,7 +772,6 @@ usps.com-trackdjq.top
 usps.com-trackkcy.top
 usps.com-trackorv.top
 utah-gov-bd.life
-velzari-kavmari-dazvori.pages.dev	o
 views-auth-cryptoapp.webflow.io
 vinnu1234-su.github.io
 vipps-login.duckdns.org

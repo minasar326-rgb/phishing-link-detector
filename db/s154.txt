@@ -475,7 +475,6 @@ l6q57bez.sibpages.com
 lb.fridaycapitalupdate.com
 lcloud-lnfo-ld.com
 leciel-secuagri.web.app
-ledger--lives--desktop.pages.dev	o
 ledgerom-staart.webflow.io
 lemsunspares.com
 lerkihorze.wixsite.com
@@ -640,7 +639,7 @@ pub-9ee2680d599c4a7281f4adfb8f776ea5.r2.dev
 pub-b01beb3a1fb946ba936c9c26560fb20c.r2.dev
 pub-d410c59fa57b46f0b8ab2e04e54dd074.r2.dev
 pub-d9821c1681e3423f8b5f75a71d487331.r2.dev
-pub-f9be04874d8b4410875c3a86b9b5494b.r2.dev
+pub-f9be04874d8b4410875c3a86b9b5494b.r2.dev	o
 pub6.bravenet.com
 pubg-robi.zzux.com
 pubgeventspudates11.ezua.com
@@ -703,7 +702,6 @@ tk.lvxrf38.cn
 tktkshop99.vip
 trackqsi.top
 trezor-ssuite-cdn.pages.dev
-u.gy	o
 uphold-loogiinn.godaddysites.com
 usps.com-trackbeq.top
 usps.com-yuinf.top

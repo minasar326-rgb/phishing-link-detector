@@ -311,7 +311,6 @@ customer-protection-departament.com
 dao-seedify.fund
 dashboard-opensea-airdrop-list.toontopia.com
 davefiles.duckdns.org
-dazvuko-velkari-mavzori.pages.dev	o
 de2ec8c9-910e-4964-83b1-4d212d0f811a-netflix-clone.pages.dev
 de4996ea.h09mzp.shop
 delivery.usps-ijwuergc.top
@@ -673,7 +672,7 @@ pub-1015a218fc204e79b4f9287883af9314.r2.dev
 pub-25d0aa22f62c4680b6f1152e0bda3cba.r2.dev
 pub-2e51cd9b573043c0b394afbb7774f42d.r2.dev
 pub-42e1a07fca234194b668c634bfab9e28.r2.dev
-pub-4a6b450944be40d4b0e568da4b49bd8b.r2.dev
+pub-4a6b450944be40d4b0e568da4b49bd8b.r2.dev	o
 pub-4d8255b549fc497c82a2279bfcc17b65.r2.dev
 pub-7643b878a7fb4908876cc6066a05c10e.r2.dev
 pub-879987a0336c4ec2b7e583d6f10654b0.r2.dev

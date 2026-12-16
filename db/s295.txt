@@ -299,7 +299,6 @@ customer-support-assistpro.pages.dev
 d1xx2v8vyqtw3p.cloudfront.net
 dapp-seedify.online
 dappnoderestore.pages.dev
-dazvani-mavkari-zermuko.pages.dev	o
 db-app-privacy.com
 deluccafences.com
 detovar.com
@@ -559,7 +558,6 @@ multisync-chains.xyz
 mvibtqxgurrssohjbqebvnzckp-dot-gl099898987fhkl.uk.r.appspot.com
 mvveoihguuddslydbcfxphapdw-dot-gleowayel400503.uc.r.appspot.com
 my.dchung.top
-mydpd.izafk.top	o
 myetherwallet.com-transaction-list-access.pro
 mystifying-wiles.198-144-190-132.plesk.page
 myworkingthing.h4bd9098ayhcsascvv.workers.dev

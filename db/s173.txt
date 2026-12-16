@@ -705,7 +705,7 @@ pub-56e6ac597826439f92295441cd031159.r2.dev
 pub-82a3a7adcc4a482588e6026f2a008cf3.r2.dev
 pub-95a89c5a6e93491cb000dcdfe26f9bb7.r2.dev
 pub-9f23a057c92846ceb9a489bd3cb57fd5.r2.dev
-pub-a45887ecc53d47dd898ab4bd2008b701.r2.dev
+pub-a45887ecc53d47dd898ab4bd2008b701.r2.dev	o
 pub-a5a183429e0040c2b0f24f526783b3c0.r2.dev
 pub-b5344867831b46d882e51f52976913e0.r2.dev
 pub-b8816ea2a950483f808e5152b306618f.r2.dev
@@ -788,4 +788,3 @@ whats-zif.vip
 whatsqsu.cc
 xformdana-indonsia.thebestns.biz.id
 yupooshoes.org
-zermuko-velvori-ruldari.pages.dev	o

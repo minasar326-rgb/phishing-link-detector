@@ -125,7 +125,6 @@ amazing-joliot-1087d7.netlify.app
 amazon.annaz0n.buzz
 amazon.co.jp.df34g.top
 amazon.jp.update-userw.com
-amazon02222.blogspot.com	o
 amazonoe.ccsfiv.icu
 amaztours.ddnsking.com
 amberdm.com
@@ -710,7 +709,7 @@ pub-30497844ba0d46b58f5ef9bf055a46ed.r2.dev
 pub-308c7cfc978247099db291aff218a00c.r2.dev
 pub-3c706e3b639c4f12a3477f32a72fe0c6.r2.dev
 pub-82dce6d399d143a4bca6cf6b59edc8e6.r2.dev
-pub-8808e94b1a5c49dbb2a2e0829ec1562b.r2.dev
+pub-8808e94b1a5c49dbb2a2e0829ec1562b.r2.dev	o
 pubg-steamcommunityuo.top
 pubg17.net
 pubg6.ru
@@ -788,7 +787,6 @@ uniglobalhserverline.weebly.com
 usps.com-tracking-help25rf.cc
 usps.com-trackyfy.top
 usps.com-trackyhs.top
-velzani-dazvori-kervmuko.pages.dev	o
 what5app.vip
 whatsapp-admin.net
 y9.osiburis.ru

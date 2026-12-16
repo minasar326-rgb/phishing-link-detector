@@ -653,7 +653,6 @@ promaad.eu
 promise.727628.com
 proveedorsites.000webhostapp.com
 psicmartinacosta.com
-pstchshch.sviluppo.host	o
 pub-14c8ba5c0efe43879e449d7ca8dee5e4.r2.dev
 pub-35fa97d31bbb4da3a6564b39f9fbe64b.r2.dev
 pub-3dfb7e7f797f4acd99bd76693e6efb01.r2.dev

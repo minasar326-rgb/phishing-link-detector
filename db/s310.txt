@@ -480,7 +480,6 @@ ibmusa010.s3.us-south.cloud-object-storage.appdomain.cloud
 icloudservice.info
 icloudverifidevice.us.bigboss-mx.com
 id-conferma-app-intesa.com
-id101.business-partner-page.com	o
 iiqiefloqmzeyhjv-dot-millinium.ey.r.appspot.com
 iivfoe.njiwkq.net
 ijmrdptqcawvildi-dot-millinium.ey.r.appspot.com

@@ -332,6 +332,7 @@ dmvca.dmvfinkic.vip
 doa-packageproclaim.xyz
 dolyfas.cn
 domain.jobfinder.com.pk
+download.smbcapp.store	o
 dpboss.services
 dqcff.blogspot.fi
 drgc.pages.dev
@@ -664,8 +665,8 @@ paypal.refund-ordre.com
 pceaxcfabggwxdzdqlqnuvbmddohnlonukwu-dot-cryptic-now-290917.ey.r.appspot.com
 pefrusseinniproi.vercel.app
 pelitas.net
-pemenangshopee397.blogspot.com	o
 pemersatuvral.duckdns.org
+permutation-reflection-b7c3.s3326.workers.dev	o
 pers0nal-v3rification-sc0tiaban.tekcities.com
 perthernoor.com
 pfpytyasgbqgtfxetfakvnpxkwgzjneaffjvmgjn.cabli.cn
@@ -708,7 +709,7 @@ pub-807ec6267d884896a65b8c71cd8c42fb.r2.dev
 pub-a58bcfc58507426ca38ee3be5a258dab.r2.dev
 pub-a7a49e442173434c963d22737712d19c.r2.dev
 pub-cbe7cca6815f4b969c9e8241b48abf05.r2.dev
-pub-fda7cc197b78492cbe08fc7b59c1d51a.r2.dev
+pub-fda7cc197b78492cbe08fc7b59c1d51a.r2.dev	o
 pubg001.dns04.com
 pubgmbug46.duckdns.org
 pubgsupers.com

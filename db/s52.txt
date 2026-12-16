@@ -650,7 +650,7 @@ pub-9b2c4d596c36454ebffabbf9d5d078bd.r2.dev
 pub-c613903628154b7e971252c962071102.r2.dev
 pub-e9939729c7a643fdb08b422e179c20df.r2.dev
 pub-f08f305b80144703a4169e603c9de1d0.r2.dev
-pub-f6856f3d88234137bd155e2b201a746e.r2.dev
+pub-f6856f3d88234137bd155e2b201a746e.r2.dev	o
 pubg-claim.pubg-collet.gq
 pushthetempo.com.au
 pyltryf.x-files.my.id

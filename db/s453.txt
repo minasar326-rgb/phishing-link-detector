@@ -668,7 +668,7 @@ protonmali.weebly.com
 proultra.ru
 proyectomayhem.000webhostapp.com
 pshopxtool.duckdns.org
-pub-1ce9e7a22bad4d9e82b69b2884dabbd9.r2.dev
+pub-1ce9e7a22bad4d9e82b69b2884dabbd9.r2.dev	o
 pub-4d32d546bbb44a3eb6dbf606ae293206.r2.dev
 pub-55335c4934c14971bf617e134b2faf64.r2.dev
 pub-58cad3e7e1c449f283c0ac91efd7b9b2.r2.dev
@@ -765,5 +765,6 @@ whats-zvo.vip
 whatsapp-ce.com
 workshopartistskin.com
 www-apple.mchs99.com
+www.34907436365.com	o
 yianwebon.cc
 yojhanhuanca.github.io

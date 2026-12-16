@@ -196,7 +196,6 @@ att-105991.weeblysite.com
 att-107067.weeblysite.com
 att-107863.square.site
 att-1088ytkj.weeblysite.com
-att-bills.com	o
 att-currently-02-27-25.weeblysite.com
 att-mail-104930.weeblysite.com
 attcom-109756.square.site
@@ -738,6 +737,8 @@ ventk.com
 web-exodus-cdn.teachable.com
 whastuppi.cc
 whats-zhb.vip
+www.netflix-lab.vercel.app	o
+www.quintavernoxium.com	o
 wy-yxn.top
 xn--15tp58axzgrvi.com
 yas-led.ceraminvest.com

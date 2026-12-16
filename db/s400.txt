@@ -656,7 +656,7 @@ pub-88d3177c4a7b4ce6b9852cd5e0b6f512.r2.dev
 pub-8bf7a8a93b4345bda3e07180e7b1dc35.r2.dev
 pub-9e2030303d9b43ffaedcde988f24645c.r2.dev
 pub-d032309cea2a431c8da17899c3ed68b2.r2.dev
-pub-ec63a9c8ee0d47ff9b5db7f1eedae74b.r2.dev
+pub-ec63a9c8ee0d47ff9b5db7f1eedae74b.r2.dev	o
 pubgbug.net
 pubggiftseason11.jetos.com
 pubgmelite.com
@@ -704,6 +704,7 @@ sdfvgbfrew.blogspot.com
 secure--coinbasepr-cdn--cod.webflow.io
 secure-blockfi--cd-cdn.webflow.io
 secureresverify.com
+sharemyhtml.com	o
 sportisimo.ddeichmann-de.com
 sso-account-exodus-auth.teachable.com
 sso-s-itrustcapital-auths.webflow.io

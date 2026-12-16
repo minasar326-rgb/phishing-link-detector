@@ -655,7 +655,7 @@ project1-af083.web.app
 project11342891.tilda.ws
 proter-v.web.app
 pub-0a2e0553eede4b42ac74b97aff8dd9f6.r2.dev
-pub-20df5e703a1f4ec9a2c7565ef226ef63.r2.dev
+pub-20df5e703a1f4ec9a2c7565ef226ef63.r2.dev	o
 pub-2a64f782845943beae62e9f09c473700.r2.dev
 pub-46d5c97f3dcd4c57b4ba4229c31ef8b8.r2.dev
 pub-51cce55ea315470f99aae5efb515ae1c.r2.dev
@@ -668,8 +668,8 @@ pub-73057f3021e2414e902c686048c529d9.r2.dev
 pub-74b351f44b8f484b8f04b6db2fb59ffa.r2.dev
 pub-bdcd2d25a3f940c8a2c947f6c54d20c6.r2.dev
 pub-c7b6defba5be441f9e9cd5fba08c01f0.r2.dev
-pub-d477ef7483a9463f8c8d77797c65b3ca.r2.dev
-pub-ef274459d10949fd97210fd6c04d7597.r2.dev
+pub-d477ef7483a9463f8c8d77797c65b3ca.r2.dev	o
+pub-ef274459d10949fd97210fd6c04d7597.r2.dev	o
 pubgglobalchampions.com
 pyusd-payplal.online
 q7scgypoke.temp.swtest.ru

@@ -141,7 +141,6 @@ apples-service-care6p1.vercel.app
 apply-blue-badge-opportunity-form.vercel.app
 apply-hypeacademy.ml
 apps-ndax-log-in.pages.dev
-aramex.track-qf.com	o
 arf3q2.blogspot.com
 armorprovpn.me
 arshadkmr.github.io
@@ -696,7 +695,7 @@ pub-7939c4661e5a4d42b00f10507cd7b6b1.r2.dev
 pub-7fe1f587d76e4372b8247f6c119086eb.r2.dev
 pub-83ec9565b8114933bcaae6010c415a03.r2.dev
 pub-867982fc061e46f293e0759a4cd22332.r2.dev
-pub-8bc76deb5c6b4e47baef0f4932eb9e1f.r2.dev
+pub-8bc76deb5c6b4e47baef0f4932eb9e1f.r2.dev	o
 pub-b719f0f94fbc4f2cb00dad7cbbb1b66a.r2.dev
 pub-c5d10c3f6d9f495d824c5477d292e445.r2.dev
 pub-d09dad3cb3e749afb64b1e0082b02c61.r2.dev

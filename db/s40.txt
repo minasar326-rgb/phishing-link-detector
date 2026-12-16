@@ -344,7 +344,6 @@ facebook-business-page-876543234543636.posting49234823747.xyz
 facebook-kappa-two.vercel.app
 facebook.byethost31.com
 facebook.pl.marlet-sklep.pl
-facebook.webstore.vn	o
 facebook.yiyouxin.cn
 facebookbsecurity.weebly.com
 facture-orange.vercel.app
@@ -669,9 +668,9 @@ pub-0fe497f51c0f45af83380d9dd6d06454.r2.dev
 pub-354dd04e2ba04f40a7a800d6774846c2.r2.dev
 pub-4b8c37d5f65746878138f2a1665fc704.r2.dev
 pub-619e5585467f4058ad63184ad2a93968.r2.dev
-pub-671ae1ff64674c3ba9e54c618b905356.r2.dev
+pub-671ae1ff64674c3ba9e54c618b905356.r2.dev	o
 pub-8158cb1b195f47398f4878c3c89aee2d.r2.dev
-pub-8580081af55240e892c6b1ee029c6c6f.r2.dev
+pub-8580081af55240e892c6b1ee029c6c6f.r2.dev	o
 pub-8876e9b00e234dc9b59bc457e756ce2a.r2.dev
 pub-977387103b0546a98d9ab9eec9a3dfd7.r2.dev
 pub-ae39ac8bf3cf4f919ba244e451378f38.r2.dev

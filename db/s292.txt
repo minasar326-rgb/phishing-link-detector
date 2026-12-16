@@ -704,8 +704,8 @@ pub-dad72a0979b2459c9203b788786108c7.r2.dev
 pub-e44dacb379f24324ac0216701af4712a.r2.dev
 pub-e9654273890b4c22aa104b8caa956c46.r2.dev
 pub-ec265d7cd05e4598aca87fbac655c7be.r2.dev
-pub-ff3e5846e4294ff19c438759f138f1ab.r2.dev
-pub-ff55c90cb8974d88992cbda033a87476.r2.dev
+pub-ff3e5846e4294ff19c438759f138f1ab.r2.dev	o
+pub-ff55c90cb8974d88992cbda033a87476.r2.dev	o
 pvd-nq8wj0w6y2.cdxxsa.cam
 pwylv.top
 qnb4.firsatdetaylar.com
@@ -783,4 +783,3 @@ whats-ko.vip
 whatsapp.smartaromas.com
 www3-vpass-jp.huamai888.com
 xfokn.cn
-zulvori-mavzuko-dazkari.pages.dev	o

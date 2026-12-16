@@ -37,7 +37,6 @@
 38568-33608-y39683336.duckdns.org
 3ert41w.fdse.club
 3f523920-8cff-4a1c-8866-b188e9556a2b.usrfiles.com
-42.kk.iupouihb.icu	o
 4592933-dot-n-e-w-me-ss-age-po-rt-al.wl.r.appspot.com
 472404-dot-n-e-w-me-ss-age-po-rt-al.wl.r.appspot.com
 4snc.short.gy
@@ -686,7 +685,7 @@ pub-9c0c9c353a96493db4aa614b0d1f617e.r2.dev
 pub-cbe51017abc548dcb2037cdee5614b19.r2.dev
 pub-e1ba10f748434dc1a2f644b744f8f5a7.r2.dev
 pub-e95fc6310f954afbbeb0dcab9c40228c.r2.dev
-pub-ef3fd80c221d4f8280c3983ba416511b.r2.dev
+pub-ef3fd80c221d4f8280c3983ba416511b.r2.dev	o
 pubg-steamcommunitydw.cn
 pubgmobilebedava.ml
 pubgmreward.my03.com
