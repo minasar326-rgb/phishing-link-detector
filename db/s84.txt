@@ -306,7 +306,7 @@ dev-45414464687797964464.pantheonsite.io
 dev-jonrleavitttelewormus.pantheonsite.io
 devnulldemon1.us-southeast-1.linodeobjects.com
 dewasa2021grup.buruan-joingrup00.cf
-dfgdh1.pages.dev
+dfgdh1.pages.dev	o
 dfysayang.com
 dickroids.com
 dietamerica.top
@@ -662,7 +662,7 @@ pub-44fa09bf6ea54418b5020980b5401644.r2.dev
 pub-5740ea4d86a84519a13bc99bb76b8e68.r2.dev
 pub-6b152c09ff2e498abefd2a2e72d8730c.r2.dev
 pub-7d1268bd7eb1429bb2279b4bb73d384e.r2.dev
-pub-8d878565c246407fa44eff2a35b60ef7.r2.dev	o
+pub-8d878565c246407fa44eff2a35b60ef7.r2.dev
 pub-aa25e14960ae4f09a8a7afc94fa4133e.r2.dev
 pub-acd8c6faaf1e4621b2340337be43fc01.r2.dev
 pub-bda0c66467384daeb36a5ade8cd6385b.r2.dev

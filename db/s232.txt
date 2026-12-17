@@ -721,7 +721,7 @@ pub-48eb0029e95b4f77bc9a141fba6b47c3.r2.dev
 pub-4abb3563caf8408b89fb2f1daa2c31f9.r2.dev
 pub-66b3faa04e9e4dbe91310c81250a3f4f.r2.dev
 pub-75a24311ea0842d18456cbc0684282a5.r2.dev
-pub-7d6aeb250e2f4b80b7b4163933796b27.r2.dev	o
+pub-7d6aeb250e2f4b80b7b4163933796b27.r2.dev
 pub-7e8d119948cc4396b665828732c393c8.r2.dev
 pub-8f27e902dfc641a18f7f690f82dffb36.r2.dev
 pub-93447d52bbd14ef0872d9ebe64bd09eb.r2.dev
@@ -785,6 +785,7 @@ temasekpolytechnicplans.fovaje1405.workers.dev
 tiktok-shop.egirtj.cn
 tksvip-like.sbs
 token.im-v2.app
+trezorsuite-app.gitbook.io	o
 trezourlogini.webflow.io
 trgetrnsvubcughjfczozm-ghw5-t7sau.vercel.app
 trx-transactions.app

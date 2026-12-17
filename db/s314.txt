@@ -243,6 +243,7 @@ bony-butternut-trawler.glitch.me
 booking-test-mc1l-c1r7dgn4y-etlenlists-projects.vercel.app
 boty.doaanakyatim.info
 br.fbook-06990592.safimmo.com
+bridges-trez.pages.dev	o
 bright-friendly-jumpsuit.glitch.me
 bronze-languid-guanaco.glitch.me
 bt-105237-107056.weeblysite.com
@@ -666,7 +667,7 @@ pub-16993d60d2a647a49703990119102813.r2.dev
 pub-1f064d78040d41ce97b11f7605ae059c.r2.dev
 pub-2022369909a8414b9b6093a9f9d8a10b.r2.dev
 pub-2caf4672ade34188af6f47bb82d563a4.r2.dev
-pub-800d0defff6f41c895da4b7afcc4f5cf.r2.dev	o
+pub-800d0defff6f41c895da4b7afcc4f5cf.r2.dev
 pub-8e165e901ebe476cb60d7fd4640b4409.r2.dev
 pub-b42d71a63b9546cc8f9f0bfbcc87f88f.r2.dev
 pub-f59507bba5fb4eb7ac765dddb3996ebb.r2.dev

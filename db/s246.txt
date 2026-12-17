@@ -332,7 +332,6 @@ euro.programtts.top
 eventgetcollects11.dns04.com
 ewteryrty.ga
 exclusiveglacier.duckdns.org
-exodus-io-wlt.wasmer.app	o
 ezdrivema.com-woyaof.top
 ezdrivsfc.top
 f1dyelit1.cc
@@ -641,7 +640,7 @@ prfl.opb.shadamstoncollege.co.za
 productobogotaenlinea.com
 protect365device-boi.com
 protegeacceso.hstn.me
-pub-082b4f0e49914620991d91d041239f8f.r2.dev	o
+pub-082b4f0e49914620991d91d041239f8f.r2.dev
 pub-20e1f49d90b94497b88262832116a6f3.r2.dev
 pub-277cc58758c14442b926e8f5989b2ed3.r2.dev
 pub-2c75792c69d1439daeb281a81f3f4c50.r2.dev

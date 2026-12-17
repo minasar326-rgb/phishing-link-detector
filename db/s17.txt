@@ -418,6 +418,7 @@ grup-wa-vidio-viral.duckdns.org
 grup18-join.duckdns.org
 guzmangestion.com
 gwoz4go7hbhs.munty.co
+haivo.zdeals.vn	o
 has76q3yufe.hopto.org
 hellenic-gr.info
 hello-world-calm-cloud-e35b.trocng40721.workers.dev
@@ -489,6 +490,7 @@ kleenscan.000webhostapp.com
 klik-viralfxlhgke.eugx.biz.id
 koiicinnlogu.godaddysites.com
 kopeblog.net
+korzavi-melzuko-ravkelo.pages.dev	o
 kqnnuplnwbqvbjgm-dot-millinium.ey.r.appspot.com
 kqukoiinlogonus.webflow.io
 kr2025.cc
@@ -663,7 +665,7 @@ proposals-gear-clear-impression.trycloudflare.com
 protectcontentzone.vercel.app
 pua.rtj.mybluehost.me
 pualsifogo.ru
-pub-1f6bdfbc0c9f409e80e8f1809e23cb12.r2.dev	o
+pub-1f6bdfbc0c9f409e80e8f1809e23cb12.r2.dev
 pub-2abf6ac369c54910a73e8f3d8bfd03e7.r2.dev
 pub-2f9bad00afcd429aab3810758626c751.r2.dev
 pub-4e62cb321a484fecbb0f6cbf16eac003.r2.dev

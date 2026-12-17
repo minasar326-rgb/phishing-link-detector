@@ -745,7 +745,7 @@ pub-41f4551ed505434b9030870c0dc6912b.r2.dev
 pub-4a42d3c4a7434d8bac2b34e53d9e5c8e.r2.dev
 pub-7e808d7f765743618c3202117de18f17.r2.dev
 pub-9efcc66c84d94a76a921a433a45c2d86.r2.dev
-pub-abbf00e31c0d4122a6ff9385bb6109dc.r2.dev	o
+pub-abbf00e31c0d4122a6ff9385bb6109dc.r2.dev
 pub-f902ab2912ad4617a223ee1efaa4f89c.r2.dev
 pub-fa46bb237778499f8694f37603fa5dd6.r2.dev
 pub-fb083ff96a084263810de1145c98cad6.r2.dev
@@ -815,6 +815,7 @@ trezorsiostart.github.io
 trhgidbd.duckdns.org
 ua-nl-mx.weebly.com
 v2-velodrorne.net
+verfynewupdte.square.site	o
 vermillion-faun-35505a.netlify.app
 vless.duxh159357.workers.dev
 vmagx.cn

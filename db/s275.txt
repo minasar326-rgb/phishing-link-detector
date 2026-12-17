@@ -323,7 +323,6 @@ eurisko.co
 event-cdashp97-com.duckdns.org
 eventnow-games212.tk
 evertryfyguardclaim.pages.dev
-exclusion-rule-2fd3.78031282.workers.dev	o
 exdss-web3-secure.pages.dev
 f0548676.xsph.ru
 f0788292.xsph.ru

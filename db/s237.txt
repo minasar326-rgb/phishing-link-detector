@@ -176,6 +176,7 @@ appsmaker2.ai.global.prod.fastly.net
 appvnapkdownload.com
 apreidpodpos.ombaclink.eu.org
 apx-20026763.holgex.com
+aramex.track-qd.com	o
 arcnbqsyluqayhsflowpcdfagkwsgewlebbf-dot-glxcel49934343434.rj.r.appspot.com
 arimalkarealty.com
 arumi-live-video.update-terkini.my.id
@@ -723,7 +724,7 @@ pub-b0cd93aef6c9467c9308f6a576708684.r2.dev
 pub-c4e5302210e84312b9607366a10338ec.r2.dev
 pub-cc99663696dc4aafb18a60ba78e8e18e.r2.dev
 pub-eceebbde34164c6a94e428fa59e8f396.r2.dev
-pub-fbe6fd4e8cae4599b13b8db10b19ff13.r2.dev	o
+pub-fbe6fd4e8cae4599b13b8db10b19ff13.r2.dev
 pubgmseason16.2waky.com
 q2404l.cn
 qdnnospvfg.duckdns.org

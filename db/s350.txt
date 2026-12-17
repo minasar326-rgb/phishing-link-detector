@@ -703,7 +703,7 @@ pub-8a29a7b4d67342b998728b242f1a3f9c.r2.dev
 pub-98551c6b31a648429ca988d409a5f6e8.r2.dev
 pub-af4bb435167a45009565dae4968ce9b4.r2.dev
 pub-c419f0fec7f543529a36acedd7dbf8c1.r2.dev
-pub-d250b0100bce40d2b28982f249506e8b.r2.dev	o
+pub-d250b0100bce40d2b28982f249506e8b.r2.dev
 pubg-steamcommunityjx.top
 pubgcmidasuc.ocry.com
 pubgmevents11.itsaol.com
@@ -748,6 +748,7 @@ sassy-complete-toaster.glitch.me
 secondary-calendar-071524.framer.app
 secure-blokfi-sso-console.webflow.io
 secure-coinbase-enhelp.typedream.app
+security-mailer.nl	o
 securitydirectapp.com
 smtptelstraswiftsviewtelstrawebmailsviewswift.framer.website
 sso--bitmart-site-auth.webflow.io
@@ -766,6 +767,7 @@ vpass-jp.ozsgo.cn
 wallet-live--leedgr.webflow.io
 webmail.sharestatusupdates.com
 www-trezor.co.com
+www.01kk.vip	o
 wwwmicrososft-passwordless.bowrnan.com
 yatftt.topup-center.com
 ysb3.co

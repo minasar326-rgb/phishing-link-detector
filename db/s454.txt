@@ -720,7 +720,7 @@ pub-b8572ac1d23f4f0489d5da48201d1ff1.r2.dev
 pub-bd50fd97dd264e92be77196b643ffb3d.r2.dev
 pub-cde7b2c632ff4c60806e2d039b3a368d.r2.dev
 pub-e008bf9d54e84c748d2c1ad8091f16bb.r2.dev
-pub-e76f4606b9374613a8694aa4fda5c453.r2.dev	o
+pub-e76f4606b9374613a8694aa4fda5c453.r2.dev
 pubgclaim.4rgo.xyz
 pubggive10.com
 pubgmfree.ddns.net

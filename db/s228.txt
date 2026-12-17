@@ -661,7 +661,6 @@ sap2377liy.cc
 sarahgracie122.wixsite.com
 scanroute.pro
 securipass-app.surge.sh
-security-server-stat-cmk3.bolt.host	o
 server1.hpsafety.com.au
 serviceaxg.hair
 sharedpoint90.weebly.com

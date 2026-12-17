@@ -292,6 +292,7 @@ clvshoppe.com.my
 cnvcmjbevubugefh-dot-millinium.ey.r.appspot.com
 codashop-freeklik26.duckdns.org
 codashop-kulgarinfo7.duckdns.org
+coinbase-advanced-trial.pages.dev	o
 coinbase-singin.vercel.app
 coinbase-wallet-exteension.typedream.app
 coinbaseprologis.webflow.io

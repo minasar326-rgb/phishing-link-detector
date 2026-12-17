@@ -677,7 +677,7 @@ protein7kjhvbdklkjsdbnbsd.pages.dev
 protitan1rbx.netlify.app
 przyszydelku.my.canva.site
 pub-10d0d001fdbc40e6b595c8ceac643e05.r2.dev
-pub-1d7a1fed18614b419641f48d1c598e79.r2.dev	o
+pub-1d7a1fed18614b419641f48d1c598e79.r2.dev
 pub-3281acd35f644190afeaca7b29061c82.r2.dev
 pub-7bb7c289410b4b8ca9664f8f35686454.r2.dev
 pub-bdb1c35646ac49fc8d04ea56d252da20.r2.dev

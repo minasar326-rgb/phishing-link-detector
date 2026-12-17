@@ -260,6 +260,7 @@ chrisperry1993.wixsite.com
 ci-nbaseprologin.gitbook.io
 ciinbswallt-loin-us.gitbook.io
 claim-hadiah.dana-resmi.fyi
+classy-naiad-6c466b.netlify.app	o
 cm13200.tw1.ru
 cod4shop-gar.duckdns.org
 codashop-diamondfreefire01.duckdns.org
@@ -685,7 +686,7 @@ pub-0c102d7f00964f5889e3486554e1bf0f.r2.dev
 pub-67000455964e4b4abf488b3d9f8823e8.r2.dev
 pub-72efc66d006e45e49c5c6051b6161e16.r2.dev
 pub-74aa92dda684482bbe0bfefdab450d5d.r2.dev
-pub-852d349dab374f1cadb6988fb691dada.r2.dev	o
+pub-852d349dab374f1cadb6988fb691dada.r2.dev
 pub-a35a6da234184aa39ed025d25687da73.r2.dev
 pub-ab04c75570e04a32882f946b993f337d.r2.dev
 pub-d93b690379744304988fe08225ff18a7.r2.dev

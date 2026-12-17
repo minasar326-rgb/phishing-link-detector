@@ -667,6 +667,7 @@ norvellg.bravusmentores.com
 notifts-coinbase.qpoe.com
 notify-user-deviations.vercel.app
 nyzthbvwcgm.wcnv20.cn
+oauthe-xfinity-comm.weebly.com	o
 ofertaespecialdalu.store
 off.fbookcom-83752901.kayaclinic.ir
 official-team-verified-form-one-service-ten.vercel.app
@@ -718,7 +719,7 @@ protectmijnomgeving.xyz
 prudentatms.com
 pstoffice-ship.com.35-167-209-254.plesk.page
 pub-092712cd28204d218b9f9a623b444cc0.r2.dev
-pub-0d8e0c69d3d34567ab3eddaa8aedf1d0.r2.dev	o
+pub-0d8e0c69d3d34567ab3eddaa8aedf1d0.r2.dev
 pub-1f8d766dfb124fda852cb1b679b304be.r2.dev
 pub-68b39aa0ff8d4d699b28c2bd705b161b.r2.dev
 pub-74802b6be12149b199e14dcc76b04271.r2.dev
@@ -813,4 +814,5 @@ xdluike.shop
 xhrgrla.cc
 xlsx-file-viewer.firebaseapp.com
 youdaooddxk.top
+zulvori-zermuko-kervmari.pages.dev	o
 zuric4sh.club

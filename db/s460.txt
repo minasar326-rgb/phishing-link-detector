@@ -705,10 +705,10 @@ project1d-adb1a.web.app
 ptsb-24ie.com
 puamprrreuddhfgazmuirrfohmxwcbrgphjb-dot-solar-vertex-285913.rj.r.appspot.com
 pub-09c5b90994134a3fa9b6d1f0a4dcc7fe.r2.dev
-pub-2220ba9377ee4728a5fc1a9980991633.r2.dev	o
+pub-2220ba9377ee4728a5fc1a9980991633.r2.dev
 pub-57d04235f3124b18bdfa5a02acc93a62.r2.dev
 pub-645ab6525751460f835b2fe9cca0e3d4.r2.dev
-pub-6d30332fdb004424acd9e66705f2efea.r2.dev	o
+pub-6d30332fdb004424acd9e66705f2efea.r2.dev
 pub-6eb8d5ce930049939be9b8824030c6b4.r2.dev
 pub-88cf6dcaaf644a2983ecd06ed34d2054.r2.dev
 pub-93ed9b9acbfb40a78f75d4a36a3b96e9.r2.dev
@@ -717,7 +717,7 @@ pub-a7051849f97e40258b2898070eea69ef.r2.dev
 pub-a77079cbc02d401e930bd624d520d888.r2.dev
 pub-bbe3944e3fa749aea7bde35c3b2b2ac7.r2.dev
 pub-c9f70c3f149d4bb98cdcf9b408c86134.r2.dev
-pub-e7be145935f648eaa59329583c5ab8b4.r2.dev	o
+pub-e7be145935f648eaa59329583c5ab8b4.r2.dev
 pub-ed5f3131b64243e2a2d0ffd7e1ef6182.r2.dev
 pub-fee4bc6c4b8c45b9b415230e55d062be.r2.dev
 pub-ff2c89d21ea94dadac399b2d3cd15ad1.r2.dev

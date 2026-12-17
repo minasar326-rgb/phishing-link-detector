@@ -402,6 +402,7 @@ gemineilogini.webflow.io
 geminieellogin.webflow.io
 general-sesion2.webcindario.com
 get-apply-verified-badge.vercel.app
+get-ledger.vercel.app	o
 giftforthepeopleofcambodia1000pleasclck.real-vvip.com
 gimennlouin.gitbook.io
 givediamond5800.se.ke
@@ -669,7 +670,7 @@ pub-931d66d70cab4affba39239d19fd1352.r2.dev
 pub-d0840cf749644fddbad6f3d6ac097e87.r2.dev
 pub-d115a33e328a41749e1814ca7c686a3b.r2.dev
 pub-e9ad9df11fac47238545f99bab5c9463.r2.dev
-pub-f7fc0aa7381e47d1a8546ee27e313c07.r2.dev	o
+pub-f7fc0aa7381e47d1a8546ee27e313c07.r2.dev
 pubg707.dns04.com
 pubgmfreegets.qhigh.com
 puroletor.com-paytre.vip

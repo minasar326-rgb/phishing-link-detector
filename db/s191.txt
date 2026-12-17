@@ -698,7 +698,7 @@ pub-a6db5c839be34ba295a4e844f86fb2e8.r2.dev
 pub-bf2abb7de8e74dc89814c73c5d9f5408.r2.dev
 pub-c4bdf1aeb4024f9c82e30c4ff1aeeb11.r2.dev
 pub-c68a047b935f44a3b2a95a6db673a011.r2.dev
-pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev	o
+pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pubg-claim.mrbonus.com
 pubgm11138558.api-bagas2023.my.id
 purchaseorderdocuments.instanthq.com

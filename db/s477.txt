@@ -772,6 +772,7 @@ settings-id-apple.click
 shawupdatemaill.weebly.com
 shipping-vn.com
 shoppingdemo.com
+software-ledger.com	o
 sparkgenu.vercel.app
 spectrudceupdateatmml.weeblysite.com
 sso-site-itrustcapitall-auth.webflow.io
@@ -799,3 +800,4 @@ wpykkk7f.meta-confirm.us
 xiwqhzv.com
 yuwenle-1.com
 zfrbc.cn
+zorkari-rulmari-kavluko.pages.dev	o
