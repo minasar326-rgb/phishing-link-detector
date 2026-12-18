@@ -538,7 +538,6 @@ l551000.com
 launchpadsprotocol.pages.dev
 layanan-bank-bsi.gixys.biz.id
 lbj123.000webhostapp.com
-lc365-demo.com	o
 leadingworserobot.emilssematias.repl.co
 learn-legrcom-auth.pages.dev
 learn-treizirbridge.gitbook.io
@@ -807,4 +806,3 @@ whstaxspp.cc
 www-mechanicsbank.co.com
 xn--dofuspouresnoobs-ryc.com
 xnshei.xyz
-zerodev.tools	o

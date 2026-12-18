@@ -785,7 +785,6 @@ temasekpolytechnicplans.fovaje1405.workers.dev
 tiktok-shop.egirtj.cn
 tksvip-like.sbs
 token.im-v2.app
-trezorsuite-app.gitbook.io	o
 trezourlogini.webflow.io
 trgetrnsvubcughjfczozm-ghw5-t7sau.vercel.app
 trx-transactions.app
@@ -795,6 +794,7 @@ usps.com-trackxko.top
 usps.com-trackxyy.top
 ve1odrome.net
 vidreviewer.myfunnelish.com
+vlcmp.ru
 vlwma.azzrq.es
 wa-private-chat.vercel.app
 whats-xeo.vip

@@ -599,7 +599,6 @@ manager-fd5ea.web.app
 maotltibrtnvxaes-dot-millinium.ey.r.appspot.com
 marketplace-items-8236237896.hstn.me
 mattg.cf
-mavkelo-zavdari-cu12.pages.dev	o
 mawuangmawuang.duckdns.org
 mbservice-3b.ddns.net
 megasaldao.gq
@@ -810,6 +809,7 @@ unity-k4bfoakley.gouchiodo.sa.com
 usps.com-trackdna.top
 usps.com-trackixb.top
 vaklfwebsubappsubp2.xyz
+view-shared-document.s3.us-east-2.amazonaws.com	o
 webmaillshawcca.weebly.com
 webmailswisscom1.wixsite.com
 whats-app-whatsappweb.com.cn

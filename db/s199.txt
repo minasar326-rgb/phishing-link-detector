@@ -62,7 +62,6 @@ a-updime.info
 a0448717.xsph.ru
 a0580224.xsph.ru
 a0584215.xsph.ru
-a670-4522-coinbase-listing-evm.pages.dev	o
 abbyfantastic.com
 abkayeservices.co.za
 abrilmaisch.com
@@ -269,6 +268,7 @@ citiizens.info
 cl25879.tmweb.ru
 click-nft56.vercel.app
 cloud-fixprotocol.pages.dev
+cloude.ai
 cocky-wescoff-aac502.netlify.app
 codashopnew56.duckdns.org
 coinbaseprologain.mystrikingly.com
@@ -758,5 +758,6 @@ workshopmodsrating.com
 workshopsubscribe.com
 workshopvotesharing.com
 wv12i.icu
+yimxg25tiy.com
 zgnlyx.jvabknpnhgyv.es
 zioncreationcheongsam.shop

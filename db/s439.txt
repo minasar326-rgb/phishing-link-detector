@@ -132,7 +132,6 @@ apricot-lunar-riverbed.glitch.me
 aproveiteagora2.com
 aps--trezre-suites.webflow.io
 aqdk42.com
-aramex.track-qz.com	o
 arbor564escent.ru
 arsemax.com
 artem1994buffonsh.com
@@ -779,6 +778,7 @@ temporallogic.org
 test.tokec.im
 texas-hx.cc
 thirsty-solomon.13-67-133-60.plesk.page
+tinyurl.com	o
 tkshopservice1.top
 trazore-suites.framer.ai
 trezorrsuitedownload.webflow.io

@@ -729,6 +729,7 @@ seren-arch.pages.dev
 servise09.blogspot.tw
 smartforgeg.vercel.app
 smtp.rnbt.id.au
+snipp.dev	o
 snowstormy.vercel.app
 sso--i-trustcapital---com-com.webflow.io
 sso-i-trustcapital-visti-auth.webflow.io
@@ -746,6 +747,7 @@ us-stateemployees.org
 usps.com-trackdrz.top
 usps.com-trackyez.top
 whats-xtn.vip
+windowsmp.ru
 www-oxcs-webmail-oxcs-network-solution-semailappsuiteappio-ox.nantuckethelpers.com
 www3-vpass.legrd.cn
 yahoologinintl.github.io

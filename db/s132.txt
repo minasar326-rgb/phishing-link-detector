@@ -7,7 +7,6 @@
 155.138.144.207
 1632164153056.pagedemo.co
 165.232.174.80
-17ff1-1wd-rc6b-hrx3u-13122026-aa.pages.dev	o
 185-241-4-18.cloud-xip.com
 199.193.125.49
 1b678047.dkjhsd-keidj.com.cn
@@ -625,6 +624,7 @@ nouvelle-reforme-info.surge.sh
 nudespacksfiltradosweb35.filesusr.com
 nyjnfa.top
 oauth-microsoftline.com
+oevb7g0xd-19sjpxhl9-qogey8ycz-u7ld2j4rr.pages.dev	o
 omeglecaptures.ihostfull.com
 onedrive.admin-1e1.workers.dev
 onedrive.admin4008.workers.dev

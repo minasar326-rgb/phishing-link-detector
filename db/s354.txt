@@ -744,6 +744,7 @@ soft-heart-2ed8.ma878696d.workers.dev
 sso-i-trustcapital-com-auth.webflow.io
 sspl.com.auaumx2.sspl.com.au
 stageon-m3bvpdock.chailafu.ru
+support097.businesspartnerpage.com	o
 swiss-chef.web.app
 swissporatilservices.com
 sync-backup-data.vercel.app
@@ -763,6 +764,5 @@ whats-zcy.vip
 whats-zms.vip
 whats-zqo.vip
 wndoaylvjcvginisi54mraavgpeoafbcxvhot.dratassianaalves.com.br
-xernavi-kxt-zenquro-r2x8dw53.pages.dev	o
 ywmtldffidelity.shop
 zatepleni-stavby.cz

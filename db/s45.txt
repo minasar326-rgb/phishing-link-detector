@@ -402,7 +402,6 @@ gemineilogini.webflow.io
 geminieellogin.webflow.io
 general-sesion2.webcindario.com
 get-apply-verified-badge.vercel.app
-get-ledger.vercel.app	o
 giftforthepeopleofcambodia1000pleasclck.real-vvip.com
 gimennlouin.gitbook.io
 givediamond5800.se.ke
@@ -711,6 +710,7 @@ saisoncard.account-cookies-887451.works
 sanosrepaibmolocnab.zeabur.app
 sap2284ekf.cc
 saralee-an.com
+shared-note.duckdns.org	o
 sonudesigner12.github.io
 sso--robinhood-com--aauthh.webflow.io
 sso-en-itrustcapital-cdn-autth.webflow.io

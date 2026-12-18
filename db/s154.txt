@@ -65,7 +65,6 @@ accommodationbrokenhill.com
 account-meta-notify-3601d.web.app
 account-verification-paypal.ternser.com
 account.learnworlds.com
-accounts-f7fbbac8.jkhjkjk.workers.dev	o
 accounts-verify-google.tk
 accs-payl.gq
 acesso-caixa-gov.ml

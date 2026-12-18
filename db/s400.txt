@@ -482,7 +482,6 @@ kaget.m-dana.my.id
 kalavid.net
 kddi-fsrufgh.com
 kdyas119.wixsite.com
-kervdoro-zulzani-mavmelo.pages.dev	o
 kilcodocostumes.com
 kkr.pages.dev
 klaimffiwhwish.duckdns.org
@@ -519,6 +518,7 @@ lmcbodywork.co.uk
 locabicoins.net
 lodybobyr.ru
 logini-gemini.mystrikingly.com
+lorzavi-kxt-zenquro-r9t2hk41.pages.dev	o
 lrlff.cn
 luckiestmint5.vercel.app
 lzpmnqxzlchfaqtc-dot-millinium.ey.r.appspot.com
@@ -706,6 +706,7 @@ secure--coinbasepr-cdn--cod.webflow.io
 secure-blockfi--cd-cdn.webflow.io
 secureresverify.com
 sharemyhtml.com	o
+soclicktelstramywebmail.framer.wiki	o
 sportisimo.ddeichmann-de.com
 sso-account-exodus-auth.teachable.com
 sso-s-itrustcapital-auths.webflow.io

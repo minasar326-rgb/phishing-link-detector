@@ -300,6 +300,7 @@ doc-s-suited--trezore-cdn.webflow.io
 docomo-gsf.tokyo
 down.rmsitexzweb.cc
 downbeetroots.net
+download-version.1-8-3.com
 dpd-redelivery2021.com
 dpi0.s3.ap-northeast-2.amazonaws.com
 drenchappsecure.appsecbox.com
@@ -733,5 +734,6 @@ web--apps-cdn-crypto-sso.webflow.io
 web-robnhud-login.pages.dev
 whastapp-x.com
 wind1-70f.pages.dev
+www.reegualvabr.online	o
 www3-vpass-jp.wzjnzdm.com
 zandona.com.au

@@ -784,5 +784,4 @@ websitedanaid.website-bantuan.top
 whats-ul.vip
 wordpress.lectec.com.au
 zimbraverificationb.vercel.app
-zorkumo-kervmari-cu12.pages.dev	o
 zorn-metabeta-dop.pages.dev
