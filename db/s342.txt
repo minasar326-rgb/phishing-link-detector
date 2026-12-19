@@ -623,7 +623,6 @@ nakvidsmasuk.duckdns.org
 ncap.xvssfk.cyou
 negrifitness.pl
 netflix-clone-yt-five.vercel.app
-netflix-clone-zeta-swart.vercel.app	o
 netflix-home-page-three.vercel.app
 netflix-india.pages.dev
 netflix.one2game4.com

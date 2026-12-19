@@ -315,6 +315,7 @@ darcheni.com
 data-center-copyright-compliance.pages.dev
 data-center-reporting-evaluation.pages.dev
 data-center-standard-service.pages.dev
+davkumo-zelravi-cu19.pages.dev	o
 dbs-digibank.herokuapp.com
 defi-encrypt.pages.dev
 demo008.herokuapp.com

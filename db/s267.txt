@@ -105,6 +105,7 @@ aludagoglichidze.ge
 amazing-brown-b1a97c.netlify.app
 amazno.13k6v.cn
 amazon-clone-cyan-ten.vercel.app
+amazon-clone-nnzm.vercel.app	o
 amazon-company.club
 amazondetailverify.ddns.net
 amazonnajp.icu
@@ -132,7 +133,6 @@ app.rakuten-partners.net
 appeal-status-100642879461.firebaseapp.com
 applelog.servecounterstrike.com
 applnch-364855650.sangekasra.ir
-aramex.track-qv.com	o
 arkanmedia.com.sa
 arnazon-co-jp.arnazzonm.com
 asdfgdsfgzxcfdg.pages.dev
@@ -679,6 +679,7 @@ puntodesalud.com.do
 purchaseevent.xyz
 purple-rice-3448.k5tenuom.workers.dev
 pxhpsbolpalgopom-dot-millinium.ey.r.appspot.com
+pxj.xvx.mybluehost.me	o
 pynhubsmnb.peggy-smith.workers.dev
 q20felcd.web.app
 qew.laess.xyz

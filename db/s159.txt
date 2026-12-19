@@ -757,7 +757,6 @@ tap2271elh.cc
 tap38269fy.cc
 terzor-suit-it.webflow.io
 themusicbelow.com
-thesandagroup.com	o
 tokenpockdt.click
 tracking-manage-git-main-id98163425.vercel.app
 trezor-suite-faq-eng.pages.dev

@@ -682,6 +682,7 @@ pobgmobile20.duckdns.org
 politicalmarketing.agency
 portal--nav--ndax--sso--cdn.webflow.io
 portal--sso--ndaxio--uath.webflow.io
+portal-serasa.vercel.app	o
 portal.itupdates.support
 poschedules.avigence.cam
 post-37293328.pytsoluciones.com

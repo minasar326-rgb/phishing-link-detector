@@ -154,7 +154,6 @@ app.nodelayerresolve.dev
 app.uniiswap.org-claim.recipient.quest
 appiah88.blogspot.qa
 apple-finds.us
-apple.com-fmi.app	o
 apple.systemt.link
 appleid-security-measure.vicentemiguelramirez.com
 appletwq.top

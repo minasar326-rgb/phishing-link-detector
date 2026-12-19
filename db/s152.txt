@@ -722,6 +722,7 @@ portwwloga.buzz
 postmaster.sspl.com.au
 postoffice-deliverytracking.com
 postsfb-odry5m7k.novitium.ca
+priya70d.github.io	o
 project-sgp-c66b.finanzbuchhaltung.workers.dev
 project6b-3b69b.web.app
 psor.tk
@@ -806,7 +807,6 @@ trezoriosrtrt.webflow.io
 trezorr---wallet--logiin.pages.dev
 trust-energy-v3.vercel.app
 ttktarefasfeitas.shop
-velzuko-kavmari-ruldoro.pages.dev	o
 venkiteshns.github.io
 venox-trylek-syvol.pages.dev
 view-console.vercel.app

@@ -322,7 +322,6 @@ dev-5789653021477855.pantheonsite.io
 dev-login-usuario-account.pantheonsite.io
 device-259356.com
 dfgfdgdfgdfgdfgsdz.blogspot.com.by
-dhl-woad.vercel.app	o
 diamond-gratis-3320.real4.biz.id
 discord-clone-five-hazel.vercel.app
 discordggcosmicc.com

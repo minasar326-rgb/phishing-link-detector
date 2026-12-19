@@ -570,7 +570,6 @@ lmhqdaublxizikaa-dot-millinium.ey.r.appspot.com
 login-hizmet.iptvexpertise.com
 login-issue-confirm.info
 login-payee-remove.com
-login-trezurio.square.site	o
 login.usspxq.top
 loginintlpaypal.com
 loose-contract-walker-professionals.trycloudflare.com
@@ -767,6 +766,7 @@ sbcmenber.weebly.com
 sd78f8hsdhgfsd.blogspot.com.cy
 secure-login-trezur.typedream.app
 secure-metamasks-auth-com-cdns.square.site
+serasaonline.vercel.app	o
 site-ledger-liv.pages.dev
 site-o4wqscwmp.godaddysites.com
 smtpmytelstrawebmailswiftwebmailtelstraviewswifts.framer.website

@@ -237,6 +237,7 @@ bt-102033.weeblysite.com
 bt-103583-102573.weeblysite.com
 bt-104897.weeblysite.com
 bt-107296.square.site
+bt-108478inline.square.site	o
 business-verified-manager.com
 businesshelp.pages.dev
 bwqidgfnvufrawjyjiacspfrhgdgafxpnddb-dot-cryptic-now-290917.ey.r.appspot.com
@@ -791,7 +792,7 @@ wallet-trezr-login.pages.dev
 wap.thebigbarrel.com
 web3trustwallet.com.in
 whats-zbe.vip
-whatsapp724.blogspot.com	o
+whatsapp724.blogspot.com
 wkdllegal.com
 wp.autodiscover.3lo.com.au
 www-website-dana.rresmii.top
