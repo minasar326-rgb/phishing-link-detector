@@ -586,6 +586,7 @@ msonlineencryptmail.com
 mtncontract.co.za
 mttbbaankk.dd-dns.de
 multclick-foo.pages.dev
+mulutat-distribution-pilot.netlify.app	o
 murrayfall.buzz
 musing-panini-c439ad.netlify.app
 my-site-106834-104704.weeblysite.com
@@ -691,6 +692,7 @@ rgyotdgfgo.duckdns.org
 rickydyess.mfld.com
 ringed-thoracic-chickadee.glitch.me
 rioverdepar.com.br
+ripple-bank-ss.vercel.app	o
 robuxgifts.com
 rosecc.cf
 rpcfixrepairtool.com
@@ -735,5 +737,6 @@ whats-zvu.vip
 wiflix.xyz
 wondrous-haupia-fb4876.netlify.app
 wwrcxaa-dk6zfqizju.edgeone.app
+www.tailwind-facebook-project.vercel.app	o
 x47h.xyz
 zephyr-haven-12b.pages.dev

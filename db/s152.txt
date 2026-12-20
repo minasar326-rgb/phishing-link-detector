@@ -722,7 +722,6 @@ portwwloga.buzz
 postmaster.sspl.com.au
 postoffice-deliverytracking.com
 postsfb-odry5m7k.novitium.ca
-priya70d.github.io	o
 project-sgp-c66b.finanzbuchhaltung.workers.dev
 project6b-3b69b.web.app
 psor.tk

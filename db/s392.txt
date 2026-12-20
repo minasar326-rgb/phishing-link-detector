@@ -724,7 +724,6 @@ sxdcfre32.blogspot.com
 t-mobile.ineby.icu
 t-mobile.rgvjf.icu
 telstra-105278.weeblysite.com
-thaichoice.org	o
 three-yummy-voyage.glitch.me
 tkrn.cc
 tkshopyhb.top
@@ -733,7 +732,9 @@ trezor-io-staarrtt.webflow.io
 tvdg.io
 tw-faceit.com
 uptechyw.vercel.app
+uranus-725.synology.me	o
 usps.com-tracking-usxxie.cc
+vazmuko-tornari-dazvemi.pages.dev	o
 vishnunaik-n-t.github.io
 w29.4cc.mytemp.website
 web-trezlogin.webflow.io
@@ -742,4 +743,5 @@ wellplayed.ug
 whatsappweb.org.in
 www3-vpass.mshlife.com
 xji.acn.temporary.site
+zultari-garrani-kavkari.pages.dev	o
 zylon-hub.pages.dev

@@ -480,6 +480,7 @@ jtigv.blogspot.fi
 juno-103233.weeblysite.com
 juno-mail-102535.weeblysite.com
 jupiterhousing.com
+jwc.appariba.com	o
 jwconsulting.cc
 jytjuykuykyuuy.000webhostapp.com
 karkenlogn.godaddysites.com
@@ -733,7 +734,6 @@ sso-ndax-portal.pages.dev
 sspl.com.aucom.auaumx2.sspl.com.aucom.auaumx2.sspl.com.auaumx2.sspl.com.auaumx2.sspl.com.au
 started-trezze.pages.dev
 steamcomrnunnity.com
-stopinc-telstraincswebmail.weebly.com	o
 suppetort-docs-trezor.webflow.io
 support-coinbasext-faq.typedream.app
 surgical-lyart.vercel.app

@@ -74,7 +74,6 @@ adobe-alc.glitch.me
 adobedesk.bdbelux.be
 adreonix.com
 adrynroitlhyqmhw-dot-millinium.ey.r.appspot.com
-ads45.business-partner-center.com	o
 advokatiantic.rs
 aeroestetic.com
 afro-egypt.net
@@ -418,6 +417,7 @@ hazel-meteor-yamamomo.glitch.me
 hdiwfncxrhzpxuxx-dot-millinium.ey.r.appspot.com
 headquartersmarketinggroup.com
 heirless-chills.000webhostapp.com
+hellpdesk.net	o
 help--metmsk-crm-extson.webflow.io
 help-ledger-heelps.webflow.io
 help-ledgerus-com.webflow.io
@@ -752,6 +752,7 @@ uaszxcsurn.icu
 usps.com-trackhvz.top
 v84-dtkexcvbmsudhfuifweuiyt5ksjdb.vercel.app
 vagabond.co.za
+velkari-dazvuko-rulmelo.pages.dev	o
 wanteg.icu
 web-login-trezor-io-startt.typedream.app
 web-upholdlogin.pages.dev

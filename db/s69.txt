@@ -693,7 +693,6 @@ sap1306bgk.cc
 sap25138yp.cc
 sap2996sdo.cc
 serviciotrackwp.sviluppo.host
-shao-prop.github.io	o
 sharefile8.pages.dev
 simpleswap-exchange.com
 spymoon.net

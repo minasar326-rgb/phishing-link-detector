@@ -690,7 +690,6 @@ start-trzor-org.square.site
 starttrezrsuitenow.webflow.io
 strongholdq.vercel.app
 sujarajan1725.github.io
-support105.businesspartnerpage.com	o
 support1265.ubpages.com
 swift-telstra-webmail.framer.website
 t-mobile.drunf.icu

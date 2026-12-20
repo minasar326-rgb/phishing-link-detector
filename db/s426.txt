@@ -543,6 +543,7 @@ lmstagrannhelper.000webhostapp.com
 lnstagrammediaservices.gq
 login.tietoervy.com
 logon--esso-trzor.webflow.io
+lorkumo-xelluko-renvori.pages.dev	o
 louloa.com
 lsmtbaqvnqazawfr-dot-millinium.ey.r.appspot.com
 m-appautoatendimento.com
@@ -735,6 +736,7 @@ rewarditemspin.mrbonus.com
 rhinoshieldcomplaint.com
 ricambifuoribordo.com
 risxinc.com
+riteshjha-dev.github.io	o
 riyige9912.temp.swtest.ru
 rmv-84731173.detalhesmusical.com.br
 robinhoodclogin.gitbook.io
@@ -786,3 +788,4 @@ whats-zec.vip
 wron-meta-pax-biz.pages.dev
 yellowusheart.net
 youcanaffordtodie.com
+zophirenthium.pro	o

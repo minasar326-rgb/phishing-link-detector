@@ -751,7 +751,6 @@ trezor-bridge-cdn-en.pages.dev
 trezor-io-strt-connect.pages.dev
 trezorsewallet.webflow.io
 trezzorrwalltee.gitbook.io
-tuaumentodehoy.potencialdirecto.com	o
 uphinjrlogjt.godaddysites.com
 usps.com-trackkxw.top
 usps.com-trackryu.top

@@ -494,7 +494,6 @@ kjkesd.godaddysites.com
 kmgkcohacm.duckdns.org
 knocuinloginu.webflow.io
 konferencja-polskaludowa.pl
-korzelo-davmari-cu19.pages.dev	o
 kpfur.weebly.com
 krakensinghi.godaddysites.com
 ksj.pages.dev
@@ -768,6 +767,7 @@ viggie.ai
 vtomanofficialshop.id
 webexodus.created.app
 webfresh.wheelnwater.com
+website-803ab3.netlify.app	o
 wel-bitmt-en-logn.pages.dev
 whats-xew.vip
 whats-xwi.vip

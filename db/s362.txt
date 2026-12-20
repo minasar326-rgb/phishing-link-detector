@@ -449,7 +449,6 @@ froast12n.godaddysites.com
 ftgre2.pages.dev
 ftud.new3d.ir
 full-videoviral.group-vvip.web.id
-funny-nasturtium-32a353.netlify.app	o
 fusionfootandankleclinic.com
 fyli6qwxiywouugab1xrfz0ql-h21sau-thnw19.vercel.app
 gabunggrubviral-chika.duckdns.org
@@ -808,7 +807,6 @@ session-shieldmonitoringsso.anzures.com.ar
 shuaidianf.xin
 snmwbg.cn
 social.wendyp.top
-sp28ct-nuqel-biz-vorim-zatek.pages.dev	o
 sso---i-trustcapital--console.webflow.io
 stabyo-whats.xyz
 starting-cli.vercel.app
@@ -832,6 +830,7 @@ victorreisgarcez.myddns.me
 wailing-hamburger-abundant.on-fleek.app
 wap-whatsapp.com.cn
 web-sil-moonpay-login.webflow.io
+worker-billowing-sun-d525.312833832.workers.dev	o
 xfmdnsr.com
 yahoo-account-security-idcd8db7.netlify.app
 youdaoffvo.top

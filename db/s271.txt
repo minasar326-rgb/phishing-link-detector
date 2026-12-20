@@ -66,7 +66,6 @@ a1mericafcu.myftp.biz
 abatementdev.wpengine.com
 abouthomes.icu
 absoluglobal.com
-accesoclick.potencialdirecto.com	o
 account-check.co.jp.ugzeks.top
 account-fb-qualify-387ee.web.app
 account-update.amazon.co.jp.43e9aa84fbe2f2da5b8354a41b0e03fcf505b.cc
@@ -586,7 +585,7 @@ mygmepart421ndo.mygamesonline.org
 nav-trzr-login-web.pages.dev
 naver.byethost7.com
 netcoints-login-io.webflow.io
-netflix-dev.vercel.app
+netflix-dev.vercel.app	o
 netflix-refund-id-0144545.firebaseapp.com
 new.soundestlink.com
 newbokep-virall.duckdns.org

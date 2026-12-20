@@ -715,7 +715,6 @@ sap2405e40.cc
 sap25906fd.cc
 servicebsj.quest
 sso--web--sil-loginmoonpay.webflow.io
-start-ldger-live.square.site	o
 store.communityactionart.com
 strt-trexuur-io.webflow.io
 suitesmanjuba.com.br

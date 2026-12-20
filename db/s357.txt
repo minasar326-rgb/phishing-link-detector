@@ -766,7 +766,6 @@ sbcmenber.weebly.com
 sd78f8hsdhgfsd.blogspot.com.cy
 secure-login-trezur.typedream.app
 secure-metamasks-auth-com-cdns.square.site
-serasaonline.vercel.app	o
 site-ledger-liv.pages.dev
 site-o4wqscwmp.godaddysites.com
 smtpmytelstrawebmailswiftwebmailtelstraviewswifts.framer.website
@@ -797,6 +796,7 @@ vlfa.connecticuttfc.com
 whats-uz.vip
 whats-zub.vip
 ww-leder-cm-staerrt.webflow.io
+www.lawprojnow.vercel.app	o
 www3-vpass.ynqbe.cn
 xxvas.danaapayylatterrrxxds.my.id
 zoufarm.greenmarkethub.click

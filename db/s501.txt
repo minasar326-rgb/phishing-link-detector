@@ -605,6 +605,7 @@ mysterynft-nn8.vercel.app
 n26.ztu88.com
 navico-eg.com
 nbmty.000webhostapp.com
+netflix-clone-lyart-mu.vercel.app	o
 netflix.campaign.au-lp.com
 netza87.godaddysites.com
 netzero-webmail-106878.weeblysite.com
@@ -744,7 +745,6 @@ taycorap.com
 tiket-penerbangan.com
 tionsead-pressonie-rsd6.vercel.app
 tk-store-12.top
-too-telstrawebsmailsplusinc.weebly.com	o
 trexoerwallet.webflow.io
 trezor-logeen-grow.pages.dev
 trezorio-start-usa.pages.dev

@@ -95,7 +95,6 @@ ama-login1.shop
 amabtbt.com
 amao-dc021.web.app
 amazon-gmail.com
-amazon-order-827b23.netlify.app	o
 amazon-site-clone.vercel.app
 amazon.56cjntw.cn
 amazon.co.jp.jpamazn.top
@@ -431,6 +430,7 @@ grupsangeviral.ddns.net
 grupwhatsapberbagividioviralterbaru2022.duckdns.org
 halifax.mypayee-auth.link
 haytrestablishment.com
+hdfdrrg.weebly.com	o
 head-eg.com
 healthcomplaintsaccountpages.github.io
 heartmalls.tk

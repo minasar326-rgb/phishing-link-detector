@@ -404,6 +404,7 @@ eventnewgett.jkub.com
 eventspubgnew.ocry.com
 everlasting-veil-canopy.glitch.me
 f0574270.xsph.ru
+facebook-check.vercel.app	o
 facebook-clone-react.pages.dev
 facebook-verifyissue-meta126.tk
 facebookpost-3620466021.afristream.tv
@@ -802,4 +803,6 @@ wap.omvpykb.cn
 web-form-co.my.id
 whats-zau.vip
 whats-zwo.vip
+whatsapp-adeline-amara-angelica.vercel.app	o
+www.airbnb-aws.vercel.app	o
 xerra-hub.pages.dev
