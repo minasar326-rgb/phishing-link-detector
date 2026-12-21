@@ -159,7 +159,6 @@ appgestaosac-com-br.umbler.net
 apple-crt-portal-online.com
 apple-iuser.com
 apple-myaccess.com
-apple-security.app	o
 apple.appleidkc.com
 apple.com-is.co
 appleidaccountsid.ddns.net
@@ -419,7 +418,6 @@ fbqludgwhuipilsi-dot-millinium.ey.r.appspot.com
 fcrplhdzeh.duckdns.org
 ffntq.blogspot.li
 fhplanning.com
-find-icloud-app.click	o
 findagroomer.com
 findfinanceanswer.buzz
 findthem278.casa

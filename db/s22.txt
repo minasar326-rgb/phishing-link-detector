@@ -612,7 +612,6 @@ orca-app-p7kle.ondigitalocean.app
 ornazeon.from0330.vip
 osldu.ldnri.cn
 out.royal-eng.ps
-pagina-facebook.vercel.app	o
 painel.valor.digital
 parturient-fathoms.000webhostapp.com
 password-support.co
@@ -695,7 +694,6 @@ sbblz8g9y.top
 secure--blokfi--sso---cdn.webflow.io
 shubhamkumar75420.github.io
 smtpmailtelstrawebmailspaces.weebly.com
-sofiaacastillo.github.io	o
 sso--qucoinn--aauth.webflow.io
 sso-auth-itrustcapital-auth-sso.webflow.io
 sso-itrustcapital-com--autth.webflow.io

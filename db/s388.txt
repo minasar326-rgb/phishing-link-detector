@@ -111,6 +111,7 @@ allegro.pl01.me
 allegrolokalnie.pl-oferta520739.sbs
 allthingsgrandeur.com
 amavihotel.com
+amazon-shopping-website.vercel.app	o
 amazon-tau-ecru.vercel.app
 amazonlogin.webflow.io
 amazonnr.top
@@ -588,7 +589,6 @@ marketplace-item354687.com
 martin-bio-873483.pages.dev
 math.lspu48.ru
 maximiano67.github.io
-mehul-dev01.github.io	o
 merlure.be
 meta-bocked-help-center-case171-businesssuitecommunityhelp.000webhostapp.com
 meta-for-business-customer-messaging.pages.dev

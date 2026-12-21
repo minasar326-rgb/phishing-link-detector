@@ -265,7 +265,6 @@ clientupdate-metamask.185-117-91-222.plesk.page
 clinic.gettheideas.com
 clubrenaultsport.com
 codyadmin.s3.amazonaws.com
-codzhorizon.github.io	o
 coinbasuprlugin.gitbook.io
 colegiofundadoresdequilpue.cl
 com-tracking-vvbv.cc
@@ -717,5 +716,4 @@ vaklf-basvurular.alyaf.com
 welcome-sso-ledger.teachable.com
 whats-no.vip
 yingvera12348.github.io
-zermuko-kavlori-mavdelo.pages.dev	o
 zfragancias.com

@@ -191,6 +191,7 @@ bafybeifbgix7occaqzn6tpirnkmluysi6e37rren5fpwz4jpj7pyj2hgwe.ipfs.dweb.link
 bananamovie.at
 bastitigeneasypakke-bd321f.ingress-erytho.ewp.live
 bauen-mit-schmitt.de
+bavzari-zenduko-cu20.pages.dev	o
 bedtitan.firebaseapp.com
 bell-email-100958.weeblysite.com
 bella-instruments.com
@@ -525,7 +526,6 @@ mail.whats-app.bkpind0.duckdns.org
 manta-claim-93x.pages.dev
 marthapinheirocardiologia.com.br
 matemasks.men
-mbk-uk.github.io	o
 mc69tb.glitch.me
 mdjcq.blogspot.sn
 mekblue.com
@@ -695,5 +695,4 @@ vxp-ui.github.io
 web-net-coins.pages.dev
 webmail-en-bellnet-ca-ux-index.netlify.app
 whats-sz.vip
-www.pagina-instagram.vercel.app	o
 xbancobhd2025xxxxxxxxx.xo.je

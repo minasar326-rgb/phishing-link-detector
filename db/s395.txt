@@ -235,6 +235,7 @@ bedardseniorcare.com
 began-trezor-io-start-us.pages.dev
 bellsouthhh.mmm.page
 beneficielsolutions.ga
+benzari-voldumi-cu19.pages.dev	o
 bet73099.com
 bex7898.weebly.com
 bgp35.icu
@@ -746,5 +747,6 @@ web3-ledger-live-login.vercel.app
 webdisk.3-137-194-246.cprapid.com
 webmailnaverlogin.vercel.app
 whats-zne.vip
+www.02-facebook-login-page.vercel.app	o
 yourtinyurl.live
 z23p.xyz

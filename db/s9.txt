@@ -650,7 +650,6 @@ plc-98790175.hgps.ie
 poienari.com
 ponnobilicourier.com
 pontos-itau.github.io
-poshmark.3682941.shop	o
 post.officials.cc
 postaltiloti.ddns.net
 potiyu.ga
@@ -750,5 +749,6 @@ usps.com-trackznq.top
 utouj.cn
 verification.trustwalllet.cyncyndraws.com
 www-apple.lzruida.com
+www.sso-uphold-login.blogspot.com	o
 www3-vpass.fpbrg.cn
 z8pm4j47.cc

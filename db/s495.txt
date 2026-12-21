@@ -321,7 +321,6 @@ deliveryalitashbc.com
 demotani.eu5.org
 derogarsuscripaqui00.weebly.com
 dev-748595410266320120214.pantheonsite.io
-dev-c2.lnc-live.com	o
 dev-enlace-activar-dinamica4.pantheonsite.io
 dev.suesskunst.at
 dewasaaaonly.jkub.com
@@ -609,7 +608,6 @@ netflix-clone-p67.vercel.app
 netflix-customersreward.com
 netflix.login.members-valid-support.com
 netflixn12.temp.swtest.ru
-nevdani-kermero-rulmuko.pages.dev	o
 new-event-ff-67.duckdns.org
 nnewgetittmmoba.ml
 northgate.network

@@ -459,7 +459,7 @@ informed.deliverytl.top
 ingrese-outtlook-activar.liveblog365.com
 instagram-log-in.vercel.app
 instagrarnsecurity.000webhostapp.com
-instalafacebook.blogspot.com
+instalafacebook.blogspot.com	o
 instruktorica.ba
 internal-kravinth-meta-oversight-vault.pages.dev
 internaluntriedconferences.adasdfff.repl.co
@@ -776,5 +776,4 @@ whats-xtl.vip
 wiadomoscionet.pythonanywhere.com
 wmjvb.cn
 www-solve-your-violation.vercel.app
-www.ehay-item.businesscontact.org.pe	o
 y.pilot45.com

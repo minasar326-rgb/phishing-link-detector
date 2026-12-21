@@ -416,7 +416,6 @@ halifax.managepayee.org
 halifax.mobilepayee-help.com
 halloyap.gq
 hat1.ddns.net
-hdevgit.github.io	o
 hdrikanmounts.com
 help-center368.crabdance.com
 helpsmetaverifybadgeform.com

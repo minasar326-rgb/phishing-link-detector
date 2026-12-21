@@ -685,7 +685,6 @@ roonmarketing.com
 royalmailsvcs.co.uk
 rubyrubyrubyruby.com
 rvm-90728952.phonepanda.net
-s.team-yt.com	o
 sagepathriskscore.com
 sameersharma-git.github.io
 samson.kodiwizards.com
@@ -704,6 +703,7 @@ srilw.vercel.app
 sso-ent-netcoins-com---cdn-n-auth.webflow.io
 start-trezorio-cdn.webflow.io
 sucursal-virtual-app.firebaseapp.com
+suivienlignech.info	o
 tap3259dm0.cc
 texas-ha.cc
 tikapixz.top

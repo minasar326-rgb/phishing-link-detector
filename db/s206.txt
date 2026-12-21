@@ -694,6 +694,7 @@ sap2602dnm.cc
 sap3416452.cc
 scheduleprice.com
 scintillating-malasada-217277.netlify.app
+scnem2.com	o
 secure-coinbase-pro-logi.weebly.com
 secure-etrezor-en.typedream.app
 secure-sso-t-itrustcapital-com-auth.webflow.io
@@ -727,6 +728,7 @@ w-exodasweb3wallet.pages.dev
 w-web-trezor-help.webflow.io
 whats-xd.vip
 worker-tight-base-b718-hamedan.hemeb94916.workers.dev
+www.ripple-bank-ss.vercel.app	o
 xo5ua.iuxymydqi.es
 ybrsupil.com
 zalatamsalam.github.io

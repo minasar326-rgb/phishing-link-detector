@@ -728,7 +728,6 @@ site-ljx8fx7h1.godaddysites.com
 so--netcoins--com--cd--auth.webflow.io
 societe.general-cooperative.com
 solen-sol.pages.dev
-sp26ct-minta-biz-kurlo-navik.pages.dev	o
 sportfiskeladen.com
 ssl.healthcarepatientportal.com
 sso-i-app-itrustcapital-com--auth.webflow.io
@@ -761,4 +760,3 @@ whats-zbf.vip
 www-paymontech.top
 yadanice.com
 z8l6-casefb707158.vercel.app
-zuldari-talmelo-vemmero.pages.dev	o

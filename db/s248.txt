@@ -521,7 +521,6 @@ ld-mail.help
 learn-desktop-ledger.webflow.io
 leasetrio.com
 leddzrlivellet.gitbook.io
-ledger-advisory.framer.website	o
 leprechaunbrasil.com.br
 limitedfast-giftbx28.vercel.app
 list-id003934.atwebpages.com

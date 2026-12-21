@@ -83,6 +83,7 @@ ads-restricted-noreply-3a0de.firebaseapp.com
 ads-restricted-notify-3b215.web.app
 ads.page-communitys-pravite.com
 ads.use-policy-help.cfd
+ads63.business-partner-center.com	o
 advertisingsupporstcenter-fb.com
 af4b5.petsinn.pt
 afindommesdiary.com
@@ -385,7 +386,6 @@ getyourgift-spin.sange.sa.com
 getyours-robuxexslusif-here.blogspot.ie
 gfvd.ddns.net
 ggjjjmzdkemfxowrfnfjrnodrjgjugiyoijh-dot-cryptic-now-290917.ey.r.appspot.com
-giang5272829-ops.github.io	o
 gifted-colden-5e4da8.netlify.app
 gloriousmemorial.com
 glow-cleaning.co.uk
@@ -746,7 +746,6 @@ usps.com-trackupe.top
 vy94g.xurqln.es
 wcreconnectthub.xyz
 westpacrecovery.com
-whats-app-verification.vercel.app	o
 wincraftnepal.com
 wrcribbs.com
 xn--trzor-5ra.io-start.info

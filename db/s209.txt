@@ -582,7 +582,6 @@ nawazpanda.com
 ndax---auth--help-logiin.webflow.io
 netf1ix7-inf07.com
 neulleurazena-4505.vercel.app
-nevlori-ravzari-yelkori.pages.dev	o
 new-blockifi-loginn.webflow.io
 new-trezstartio-cdn.webflow.io
 new.cnrv.ro
@@ -676,6 +675,7 @@ qwvxeza.duckdns.org
 qydcb.blogspot.tw
 rahinjshreyash.github.io
 rakuten.co.jp.riakuten.icu
+rakuview.trade	o
 ramaajoshi.in
 rasi-kp.github.io
 rbnwolxgsp.duckdns.org

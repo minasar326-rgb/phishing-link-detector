@@ -655,6 +655,7 @@ pancake-claim-p7ht.vercel.app
 parbal.com.mx
 parking.fine50.top
 passodetorres.infinitybase.app
+payme-tools.vercel.app	o
 paypaisecuritylogin.com
 paypal-resolution.org
 paypallesupportintl.mixh.jp
@@ -773,4 +774,5 @@ view-en-robinhoodlogin.pages.dev
 wells.thegambitshow.com
 whats-jq.vip
 wordpress-1532214-5908742.cloudwaysapps.com
+www.register-facebook.blogspot.com	o
 xn.fyfou.my.id
