@@ -15,18 +15,62 @@ def get(u):
     return urllib.request.urlopen(req, timeout=120).read().decode("utf-8", "ignore")
 dom = {}
 valid = re.compile(r'^[a-z0-9.-]+$')
+
+# Phishing.Database (MIT) now ships sharded files under a directory; the old
+# single-file path 404s. Read the manifest, then fetch every shard.
+PD_BASE = "https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/master/phishing-domains-ACTIVE/"
+PD_MANIFEST = PD_BASE + "phishing-domains-ACTIVE.manifest.txt"
+OPENPHISH = "https://raw.githubusercontent.com/openphish/public_feed/refs/heads/main/feed.txt"
+
+
+def pd_shards():
+    try:
+        names = [n.strip() for n in get(PD_MANIFEST).splitlines() if n.strip().endswith(".txt")]
+        names = sorted(set(names))
+        if names:
+            return names
+    except Exception as e:
+        print("manifest failed, trying numbered shards", e)
+    return [f"phishing-domains-ACTIVE{i}.txt" for i in range(1, 10)]
+
+
+def load_phishing_database():
+    total = 0
+    for name in pd_shards():
+        try:
+            body = get(PD_BASE + name)
+        except Exception as e:
+            if total == 0:
+                raise
+            print("shard failed, stopping", name, e)
+            break
+        n = 0
+        for l in body.splitlines():
+            l = l.strip().lower()
+            if l and valid.match(l) and "." in l and len(l) < 120:
+                dom[l] = "p"
+                n += 1
+        total += n
+        print("shard", name, n)
+    return total
+
+
 try:
-    for l in get("https://raw.githubusercontent.com/Phishing-Database/Phishing.Database/refs/heads/master/phishing-domains-ACTIVE.txt").splitlines():
-        l = l.strip().lower()
-        if l and valid.match(l) and "." in l and len(l) < 120: dom[l] = "p"
+    if load_phishing_database() == 0:
+        print("phishing.database returned no usable rows")
+        sys.exit(1)
 except Exception as e:
-    print("phishing.database failed", e); sys.exit(1)
+    print("phishing.database failed", e)
+    sys.exit(1)
+
 try:
-    for l in get("https://openphish.com/feed.txt").splitlines():
+    for l in get(OPENPHISH).splitlines():
         h = (urlsplit(l.strip()).hostname or "").lower()
-        if h and valid.match(h) and "." in h: dom[h] = "o"
+        if h and valid.match(h) and "." in h:
+            dom[h] = "o"
 except Exception as e:
     print("openphish failed (continuing)", e)
+
 if len(dom) < 1000: sys.exit("too few entries, aborting")
 buckets = [[] for _ in range(SHARDS)]
 for d, src in dom.items(): buckets[fnv(d) % SHARDS].append(d + ("\t" + src if src != "p" else ""))
