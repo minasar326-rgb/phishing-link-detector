@@ -75,7 +75,6 @@ account-5026501.bakoweb.com
 account-fb-trangress-9d035.web.app
 accountatttt.weebly.com
 accountrestriction-998458.goecs.in
-accounts-e58773c1.ghapsiingapore.workers.dev	o
 acesseagora-onlinegratis.net
 acesso-safra.sfo2.cdn.digitaloceanspaces.com
 achrlf.pk
@@ -448,6 +447,7 @@ item-com.gq
 itrustcapital-cdn-auths.webflow.io
 itsupportdesk-evonik.com
 janehijab.com
+janmohmmad.github.io	o
 jat.elynmlk.presse.ci
 jcktsvnjypprwfax-dot-millinium.ey.r.appspot.com
 jeminilloginus.webflow.io

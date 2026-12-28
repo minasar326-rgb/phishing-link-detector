@@ -83,7 +83,6 @@ ads-restricted-noreply-3a0de.firebaseapp.com
 ads-restricted-notify-3b215.web.app
 ads.page-communitys-pravite.com
 ads.use-policy-help.cfd
-ads63.business-partner-center.com	o
 advertisingsupporstcenter-fb.com
 af4b5.petsinn.pt
 afindommesdiary.com
@@ -366,6 +365,7 @@ foreewad.com.ng
 forma.spa.143-198-170-115.cprapid.com
 fqladpnrbinxoyet-dot-millinium.ey.r.appspot.com
 fractalsolutions.tv
+france1.site	o
 free-join-group.duckdns.org
 free.bgmiskin.xyz
 frelivecam.pages.dev
@@ -705,6 +705,7 @@ s.team-yh.com
 s0rt1ngc3nt3r-s3rv1c3s.000webhostapp.com
 s12.freeskinpubgm.online
 s3.yhhgzkrx.bogotaenmariachi.com
+s6yhc-5sh-dnoj-0ghfe-16-11-2026-aa.pages.dev	o
 s7lsoz0r587y24p.e8273.pro
 saisoncard.nhwjwk.com
 saleemkhan2003.github.io

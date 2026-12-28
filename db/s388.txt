@@ -111,7 +111,6 @@ allegro.pl01.me
 allegrolokalnie.pl-oferta520739.sbs
 allthingsgrandeur.com
 amavihotel.com
-amazon-shopping-website.vercel.app	o
 amazon-tau-ecru.vercel.app
 amazonlogin.webflow.io
 amazonnr.top

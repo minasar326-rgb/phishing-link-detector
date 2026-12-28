@@ -341,6 +341,7 @@ facebook-base-verification-support.facebook-supports.com
 facebook-blog-com.blogspot.cl
 facebook.com----936377168.wareed.net
 facebookblokr-com-net.se.ke
+faceebook.blogspot.com	o
 fb-798569784231477-com.preview-domain.com
 fb-business-appeal-564f2.web.app
 fbshopbk.top
@@ -733,7 +734,6 @@ targobank.de.web14245.cweb06.gamingcontrol.de
 thenameisanoop.github.io
 tiktokvalley.com
 tiktokvxt-1330426662.pichk.myqcloud.com
-to.lk	o
 trezo-io-start-welcome.pages.dev
 trezor-enus-auth.pages.dev
 trezorwaltye.webflow.io

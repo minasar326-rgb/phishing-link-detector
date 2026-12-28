@@ -329,7 +329,7 @@ e00a.mylink1.workers.dev
 e100x.xyz
 easycontainer.co.th
 easylinsqsupport.net
-eavizer.com
+eavizer.com	o
 ebaybestbox.com
 ebpjasvlogy.tauzetaomega.org
 electrician3.com
@@ -725,7 +725,6 @@ usps.com-trackymh.top
 utah-gov-az.life
 v-vpass-jp.gzjbf.com
 vpass-jp.hengxiangstore.com
-web.lrdger.en-e.cc	o
 wergwerf.duckdns.org
 wetransfer-s69g.onrender.com
 whats-xqk.vip

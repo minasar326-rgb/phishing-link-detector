@@ -275,6 +275,7 @@ colorblindpal.com
 com-trackadenx.top
 com-trackhee.top
 complete-safety-precaution.com
+connectw.com.au	o
 contohdoanggan.duckdns.org
 conversenike00.000webhostapp.com
 couensbasignn.gitbook.io
@@ -449,6 +450,7 @@ imtoken-xe.com
 insjiekou.top
 insnavigator.com
 instagram-login-page.duckdns.org
+instagram-users.blogspot.com	o
 instalgramnurul.000webhostapp.com
 instgram-blue.vercel.app
 interface-git-feat-swap-widget-feature-flag-uniswap.vercel.app

@@ -289,7 +289,6 @@ cv28383.tw1.ru
 da6025ae784e4e95641ef0ed0161fb09-dot-gle9392420309493993.rj.r.appspot.com
 danmang1.blogspot.com.tr
 dd.lqmeter.workers.dev
-ddb.ee
 decision-menu.vercel.app
 dentforce.org
 deqawurto.link
@@ -369,6 +368,7 @@ fishzin.com
 flaviosoliver.github.io
 fluzp8r.5q5e5o.cn
 forbounayatonkle.com
+forever-guild-ledger.pages.dev	o
 formulairecaf.eu
 frankedstoredstoragedata.s3.us-west-2.amazonaws.com
 free-5479837.webadorsite.com

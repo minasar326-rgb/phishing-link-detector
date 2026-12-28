@@ -217,7 +217,6 @@ bill.comunicazioni-sicure.it
 billingdetails.dns.navy
 bimleshlochab.in
 bitbuisness.github.io
-bitter-lab-10ae.5599-432.workers.dev	o
 blockfi-secure--app--cdn-sso.webflow.io
 blocksapprectification.pages.dev
 bokepsimontok-org-terbaru2022.duckdns.org
@@ -740,6 +739,7 @@ whats-zxk.vip
 whitesmoke-eagle-222430.hostingersite.com
 workshopcontenthub.com
 wujk.top
+www.instantswap.com	o
 yearn.fi-home.org
 ytstartsytdf.weebly.com
 zzgylc.com

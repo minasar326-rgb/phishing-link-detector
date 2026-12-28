@@ -186,7 +186,6 @@ bafybeid5hinijpy6idn4ff327kkopwlpssgtqqc7njtoqqgo5vtiylabqm.ipfs.dweb.link
 bafybeievz5dmj4as4mk5k737mvuq6dmzzpjdd7l4n6repb52f3jych23de.ipfs.nftstorage.link
 bafybeig7jull5jtzekfa3tdwxda3tpuwccff7mzene5t2xtzi7xe53erre.ipfs.dweb.link
 balisic888.wixsite.com
-balkumo-zernavi-cu19.pages.dev	o
 bankia-login-secure.com
 bankofamerica.com.vitours.com.vn
 banrurallione.web.app
@@ -714,6 +713,7 @@ shauryashah-git.github.io
 shifakhan1929.github.io
 shopora.icu
 socialbook-frontend.vercel.app
+sparkly-tulumba-08dc84.netlify.app	o
 sso-about---treazor.webflow.io
 startedtrioostrt.webflow.io
 supercond.agenciatecnet.com.br
@@ -743,6 +743,7 @@ webde-106891.weeblysite.com
 whats-zb.vip
 wird6hq2e4knc.mocha.app
 www-pages-live.ubpages.com
+www-redirection-utilisateur.com	o
 yogeshpoonia360.github.io
 z8q5-bmmanager096629.vercel.app
 zora-hold-3ue.pages.dev

@@ -114,6 +114,7 @@ allstate-103547.square.site
 alpha.gr-sl.co
 amaonz.ehrttyde9.top
 amazon-clone-gray-psi.vercel.app
+amazon-clone-seven-rouge.vercel.app	o
 amazon-mail.repair
 amazon.com.tmjsh.com.cn
 americafirstculrc3q.ddns.net
@@ -723,6 +724,7 @@ silly-orange-cerqvgddbo-vvncmt51b0.edgeone.dev
 simdesk.ubisimvr.cyou
 smtpmailtelstrawebmailtelstra.weebly.com
 sncnp.xnsnrfp.es
+softly-gracie-614.rehost.page	o
 sohbet.bz
 spksup.de
 sso----ndaax-cdn----authh.webflow.io

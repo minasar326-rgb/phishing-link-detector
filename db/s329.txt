@@ -242,7 +242,6 @@ biji-onta.my.id
 bit-of-sraddha.github.io
 bizooma.com
 black-water-094fce010.4.azurestaticapps.net
-blinq.me
 bluuhuooi.000webhostapp.com
 bmggroupmm.com
 bmhl.com.au
@@ -726,6 +725,7 @@ rongpan.net
 royalbank.com.cgi-bin-rbaccess-rbcge3m01f21f-f75ibrequest.xyz
 runescapeliljesuss.20m.com
 s.teampo.cfd
+s.teaqey.homes	o
 s1028377.ha017.t.mydomain.zone
 s61c.xyz
 s8.stephlakromani.com
@@ -782,4 +782,3 @@ whatsasa.cc
 wlnd-2b9c3.web.app
 ws-ahapp.com
 yvgztweb.yyzby.com
-zoominvte.pages.dev	o

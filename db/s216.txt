@@ -644,6 +644,7 @@ portal--app-ndax-io---cdn--n-auth.webflow.io
 pr0-merlca-fi-cr.vercel.app
 prime-amazonverify.duckdns.org
 primo.co.th
+proofcore.io
 protectaccount-helpcontact.pages.dev
 protectcatrusts.com
 proud-lake-5496.asgnateerdlaetrb8523.workers.dev
@@ -703,6 +704,7 @@ sap1548dyn.cc
 schwabus.ai-u.bond
 secure--blockfie-hmt--cdn.webflow.io
 sedigitalads.com
+shopee2222.blogspot.com	o
 skating--en-trezor.webflow.io
 sso--m--bybit--login--index.webflow.io
 sso-uphold-io-auth.pages.dev

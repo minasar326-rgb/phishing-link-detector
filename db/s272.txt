@@ -224,7 +224,6 @@ banishedfarmscbd.com
 bankofamerica-com.update-info-account-email.com
 banlwkn.myraidbox.de
 barbarascritori.com.br
-barmuko-zeldari-cu20.pages.dev	o
 baysidecommunity.net
 bbdjdkimmd34.000webhostapp.com
 bdsrg.blogspot.no
@@ -722,6 +721,7 @@ sphere-beamless-clustered.com
 srate34.b-cdn.net
 standardauthh.codeberg.page
 support-trezorr-login.pages.dev
+swapzone.org
 tap3706mut.cc
 tax.utah-gov-ew.life
 tornadoproxy.eth.limo

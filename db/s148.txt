@@ -220,7 +220,6 @@ baryani.ml
 batumarta2.desa.id
 beats-fest.com
 bekup-acees.000webhostapp.com
-beldumo-zavkari-cu20.pages.dev	o
 berbagivid.duckdns.org
 berry-cut-bamboo.glitch.me
 bestbig.pages.dev
@@ -748,6 +747,5 @@ wfcpb.com
 whats-db.vip
 whatsweb.com.cn
 wsooxxf.cn
-xap.wan.mybluehost.me	o
 yuji9jffajrt.ohczpsicyehc.es
 zolunexi-fremotak.pages.dev
