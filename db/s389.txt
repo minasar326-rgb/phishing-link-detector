@@ -232,7 +232,6 @@ bitcoinnews24h.net
 bizerba-dot-azure-projectfiles.uk.r.appspot.com
 blank-duplicated-4v6x.bolt.host
 blox10000-2025.blogspot.pt
-bloxlink.ly	o
 bmn.dmv.mybluehost.me
 boanavynfc.temp.swtest.ru
 bodycare-hack.com
@@ -638,6 +637,7 @@ one-open.cf
 online-aibcustomerservice.com
 online-update.redirectme.net
 online-updates-validation-vx.weebly.com
+online-verify-msg-esl.sbs	o
 onlinemtlogin.25u.com
 onlinesecure04.ddns.net
 openbtworld.weeblysite.com

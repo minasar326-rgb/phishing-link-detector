@@ -202,7 +202,7 @@ auta-grzegorczuk.pl
 auta-jakub.pl
 auth-accounts-settings-policy.com
 auth-legder--start-us.webflow.io
-auth.properties
+auth.properties	o
 auth05secureverify-login02.3-a.net
 authwalletsync.pages.dev
 authz-blockfi-cdn.webflow.io
@@ -382,6 +382,7 @@ faceboek.github.io
 facebook-blog-com.blogspot.ae
 facebook-checkpoint-policy-violation-social-network78.ml
 facebook.item43673.com
+facebookbfacebook.blogspot.com	o
 faceebooktags-fr4bz7b5ld9e1ag.camara.ge
 faceit-events.com
 faceit.verification2fa.com

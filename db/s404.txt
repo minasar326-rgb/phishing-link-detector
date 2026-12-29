@@ -147,6 +147,7 @@ appnetser.com
 approvedbankoflreland.com
 apps-secure-blockfi-cd-cdn.webflow.io
 apps.uniteacad.com
+aramex.deliverystatus-qt.com	o
 arayanmemon.github.io
 arczsres.000webhostapp.com
 areaclienti-id-web.com

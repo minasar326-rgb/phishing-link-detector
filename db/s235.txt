@@ -368,7 +368,6 @@ fishzin.com
 flaviosoliver.github.io
 fluzp8r.5q5e5o.cn
 forbounayatonkle.com
-forever-guild-ledger.pages.dev	o
 formulairecaf.eu
 frankedstoredstoragedata.s3.us-west-2.amazonaws.com
 free-5479837.webadorsite.com
@@ -704,6 +703,7 @@ sandstoneadvisorcap.com
 sap1280w79.cc
 sasis.com.au
 satiranews.com
+security-server-stat-h5n0.bolt.host	o
 serviceoutlook-hotmail.weebly.com
 sgr4fa.pages.dev
 si-case.com

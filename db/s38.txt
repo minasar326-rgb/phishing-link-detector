@@ -117,6 +117,7 @@ amazonjapan.qiudy.cn
 amazonlk.amaxzl.fit
 amazzonrr.top
 amelie-cv.life
+americathebountifulshow.amplify.app	o
 amodle.ml
 analog-engineer-617f53da.s3.us-east-2.amazonaws.com
 angryez.com
@@ -292,6 +293,7 @@ confirmaboa.info
 connect1on.com
 could---lgdrecmst.webflow.io
 create-site-fast.000webhostapp.com
+credential-compass-fa51.s3339.workers.dev	o
 cryptopumpbillionaires.website
 cs.ausics.net
 cuconlogin.webflow.io

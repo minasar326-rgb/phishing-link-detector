@@ -114,7 +114,6 @@ allstate-103547.square.site
 alpha.gr-sl.co
 amaonz.ehrttyde9.top
 amazon-clone-gray-psi.vercel.app
-amazon-clone-seven-rouge.vercel.app	o
 amazon-mail.repair
 amazon.com.tmjsh.com.cn
 americafirstculrc3q.ddns.net

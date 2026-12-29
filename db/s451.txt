@@ -288,7 +288,6 @@ cf-worker-vless.victorlens.com
 cfds.tradetrenders.com
 ch64043.tmweb.ru
 chapnh.crocodilec.ml
-chasebankservice.blogspot.com	o
 chat-whatsapp-grub.zzux.com
 checkpoint-5000000254587856326907.ml
 chtsx.4pu.com
@@ -784,7 +783,6 @@ trezor-start-en-g.pages.dev
 trrezorsallet.gitbook.io
 tzorhxrtlo.duckdns.org
 upholdnxlogin.gitbook.io
-userdappresolvers.pages.dev	o
 usmeta-maskloogn.godaddysites.com
 usps.com-trackknb.top
 usps.com-tracknlq.top

@@ -477,6 +477,7 @@ kamperbialystok.pl
 kasimaybasvurulari.top
 katebondin.com
 kdu54.hyperphp.com
+kervzani-mavdoro-rulmuko.pages.dev	o
 kgsinsuranceagencys.buzz
 khnzd.app.link
 khushicentre.in
@@ -765,5 +766,6 @@ velodrome.velo-main.net
 viacredi-coop.com
 web-zh-whatsappweb.com.cn
 wlets--ledger--live.webflow.io
+www.greenval-portal.vercel.app	o
 xxx-onedrive-shared-communication.vercel.app
 zer0000.weebly.com

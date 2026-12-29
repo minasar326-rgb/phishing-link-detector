@@ -470,7 +470,6 @@ incservice2is.ddnslive.com
 info-transactions-pending.com
 info-update-sucree.blogspot.de
 inpoospt.ky7zwz.lol
-instagram-tip.blogspot.com	o
 instantlistprofitpro.com
 instargamr.xyz
 instgram.azurewebsites.net
@@ -773,4 +772,5 @@ whcstapp.com
 whywontitacceptmyname.github.io
 wordpress.musiclol.me
 wrol-meta.pages.dev
+www.oresgamescorner.com	o
 yft.wpq.mybluehost.me
