@@ -637,7 +637,6 @@ one-open.cf
 online-aibcustomerservice.com
 online-update.redirectme.net
 online-updates-validation-vx.weebly.com
-online-verify-msg-esl.sbs	o
 onlinemtlogin.25u.com
 onlinesecure04.ddns.net
 openbtworld.weeblysite.com

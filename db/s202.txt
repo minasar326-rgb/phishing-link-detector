@@ -577,6 +577,7 @@ meta-support-river.pages.dev
 meta-trilo.pages.dev
 meta.verify-quality.top
 metamask-vulnerability-fix.pages.dev
+metamask.webopens.com	o
 metamaskchroxdremextenson.webflow.io
 metamesklogup.gitbook.io
 micfoa.org

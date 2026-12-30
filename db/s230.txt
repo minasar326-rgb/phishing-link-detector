@@ -678,7 +678,6 @@ pay-interbank.webcindario.com
 paydashtracker.private-monitoring.tk
 paypal-update-uss.azurewebsites.net
 paypal.adlks.com
-paypal.wasmer.app	o
 paypala-secure03r.gotdns.ch
 paypalsecurportal.serveirc.com
 paypl-s.com

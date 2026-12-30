@@ -346,7 +346,6 @@ dvla.check-refund.com
 dvla.register-vehicle.co.uk
 dvletadiatgiris.net
 dwbrg.blogspot.sn
-dymnastique-servreucx.abrdns.com	o
 dytisrjtuwtebtazkvvxgmztuccrdvooenhd-dot-cryptic-now-290917.ey.r.appspot.com
 dzikiiw.promq.top
 e-westpaconsult-pdf.ga
@@ -472,6 +471,7 @@ instameme.co
 integrat.replit.app
 internet-security-alert-g-app-s8xgm.ondigitalocean.app
 ip-holdings.com
+itauuy.vercel.app	o
 itemxcollects19.com
 j42e.tap4112zt7.cc
 jaw3eqz4.duckdns.org
@@ -740,6 +740,7 @@ web-trezlogin.webflow.io
 web.global1training.com
 wellplayed.ug
 whatsappweb.org.in
+www.crsorgm.buzz	o
 www3-vpass.mshlife.com
 xji.acn.temporary.site
 zylon-hub.pages.dev

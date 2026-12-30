@@ -508,7 +508,6 @@ kalamlabs.com
 kamfer-71.ga
 kavc.org
 keiiebb.godp4y.com
-khmerchambers.com	o
 killicktreemanagement.com.au
 kissaprauzikei.vercel.app
 klik.fromtolink.com
@@ -561,6 +560,7 @@ matiamskwalit.godaddysites.com
 mbank.dynamic-dns.net
 mbernallaura.github.io
 melon15096491.brizy.site
+mercadolibre-fullgarantia.web.app	o
 mercadopbrasilonline.siteoficial.ws
 meta-skelmorate-outline.pages.dev
 meta-support-tide.pages.dev
@@ -719,7 +719,6 @@ saraweb.co
 sber20ca.beget.tech
 secure.mygov.authexecutione0s9.top
 seeds2000.xsrv.jp
-settlement.systemova.vu	o
 shaikhmohdtaufique.github.io
 sharepointdata.vercel.app
 shop.fbfb.site

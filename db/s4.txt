@@ -103,7 +103,6 @@ ak-genclik.net
 akkshit-newhorizons.blogspot.com
 akumar111.github.io
 alekhan.in
-alert-claim-verify-esl-org.sbs	o
 alexismiranda.cl
 alignarchitects.co.ke
 allegrolokalnie.pl-251.cfd
@@ -659,7 +658,6 @@ paypallfraudtransaction.org
 paypalmailservice.nifaso.me
 pbkljmfzzd.co.vu
 pdf-psci.tk
-pedagiodigital.obases.com.br	o
 pedasrasa.com
 pemersatu-bangsa-wikwik18.duckdns.org
 pensive-antonelli.20-125-21-242.plesk.page
@@ -801,3 +799,4 @@ xploremailuserr-refresh.pages.dev
 yahia-hassan76.github.io
 youdaoggvw.top
 zcbml.cn
+zenduko-bavmori-cu20.pages.dev	o

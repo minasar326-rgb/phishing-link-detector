@@ -538,7 +538,6 @@ lnformazione-sicurezza.com
 localizador-apple.com
 login-screen-106795.weebly.com
 login.internettdbs.com
-login.tlmco.org	o
 login.workshopvoteaward.com
 loginstagram.herokuapp.com
 lordkrishnaschool.co.in
@@ -566,6 +565,7 @@ makimolinaasteamwor6b447.myclickfunnels.com
 malachite-nimble-fine.glitch.me
 manuscript.ge
 materialistic-hill-jackrabbit.glitch.me
+mavzani-kavdoro-zermuko.pages.dev	o
 mbfwqjnjywwdbrxg-dot-millinium.ey.r.appspot.com
 memaskittsklog.gitbook.io
 merchology.app
@@ -760,5 +760,6 @@ wap.auraskinhelp.com
 wap.fxzch.cn
 web-mellowfinance.com
 whats-zyf.vip
+www.bybit-beta.vercel.app	o
 yazarmedia.com.tr
 zorentila.vercel.app

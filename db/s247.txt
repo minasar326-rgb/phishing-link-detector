@@ -108,6 +108,7 @@ aieosie.site
 aiojs.weeblysite.com
 airbnbroo1.temp.swtest.ru
 aktusstore.com
+alerta-ishop-mx.com	o
 alertconversionfuel.vercel.app
 allegro.pl-4014.shop
 allegrolokalnie-pl.568894.space
@@ -810,6 +811,7 @@ vilelaadvogados.com.br
 whats-fa.vip
 whats-xtq.vip
 whats-ztc.vip
+whatsappsayadisinii.blogspot.com	o
 wrlfcwrhhi.duckdns.org
 xzfordnaidc.psatxrsmi.my.id
 zeus.028426.com

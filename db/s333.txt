@@ -312,7 +312,6 @@ comm.web-app2fa.com
 community-and-prlvacy-secure.my.id
 confirma-datos-bbva.com
 confirmfbaccount.com
-connexion-orange-fr.weebly.com	o
 console-ndax----sso.webflow.io
 contact-to-meta-remove-violation.surge.sh
 convergepay.co.com
@@ -516,7 +515,6 @@ infobantuan-kerajaan-malaysia232.resmii.cloud
 informed.deliveryegu.top
 infoturismzavoi.ro
 ingnitions.isis0609.repl.co
-ingresa.firmdigital.site	o
 inquiry-requests.vercel.app
 inquisitive-dusk-7bdac6.netlify.app
 instagram-gift.glitch.me
@@ -794,6 +792,7 @@ talktalkdhjad.weebly.com
 tap33357zx.cc
 tap38240r4.cc
 tap42037x7.cc
+toniabuck.opalstacked.com	o
 tracklwe.top
 tracktou.top
 treazuir--bridgeje.webflow.io

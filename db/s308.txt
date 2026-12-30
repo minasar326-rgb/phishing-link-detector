@@ -591,7 +591,6 @@ olx.oglaszamy-warszawa.pl
 omxhpsmkmu.duckdns.org
 online-nab-login.azurewebsites.net
 online-tkmall.cyou
-online-verify-txt-esl.sbs	o
 onlinebank-transaction-reject.com
 opensea2mint-nft23.vercel.app
 optusnet-com.blogspot.ru

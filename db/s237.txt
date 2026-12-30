@@ -390,7 +390,7 @@ eth-bitriver.net
 etransfer.interac.ca-pay.top
 exler-karosserie.at
 expressclinics.in
-f.digitalmaillane.com	o
+f.digitalmaillane.com
 f0377960.xsph.ru
 f0631569.xsph.ru
 facebook-doc.ml
@@ -591,6 +591,7 @@ map-location.ru.com
 marts-hrisfrds.com
 massactormukesh.000webhostapp.com
 masuk-grup-whatsapp-tante2022.duckdns.org
+mavluko-kavzelo-zermari.pages.dev	o
 medio.alwaysdata.net
 medparamarsh.com
 meta-appeal-80925.herokuapp.com

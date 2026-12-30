@@ -486,6 +486,7 @@ iso-therm.anewpoolnow.com
 issuefb-wk4shdbp00k.iayspph.org
 itrustcatptal-login.webflow.io
 jacquelinewhoffman.ml
+jadhadarive.com	o
 jaerwthg.duckdns.org
 jcapt.duckdns.org
 jingyuanz.com
@@ -713,6 +714,7 @@ preeminent-praline-cb160b.netlify.app
 pril21kuz.appprog.site
 primegateoffice.org
 profoto.cl
+projectfam5.vercel.app	o
 promaxxfitness.com.usrfiles.com
 propitious-dioxides.000webhostapp.com
 pttrn-dpd.cfd
@@ -798,3 +800,4 @@ vpass-jp.rswhy.cn
 web-access-upholded-lgn.pages.dev
 web3fixnodesync.surge.sh
 whats-zeh.vip
+www.amazon-clone-seven-rouge.vercel.app	o

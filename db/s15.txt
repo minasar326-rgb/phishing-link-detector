@@ -313,6 +313,7 @@ dmbuild.bg
 dmtjv.blogspot.sn
 dnrgn.blogspot.sn
 doc-trezor-brdge-io.pages.dev
+dorkari-zermari-ruldani.pages.dev	o
 dpd-group-instantannee-ch.weebly.com
 dpd.przesylki.cloud
 dreset.site
@@ -531,7 +532,6 @@ mapssurvey.co.za
 marittahallani.com
 masuk-grup-tantee22.duckdns.org
 mattmsskk-waalate.gitbook.io
-mavdoro-rulmuko-kavzelo.pages.dev	o
 mbavuqno.whaastsapp.com
 mclaren-var.ga
 mebsaamask-logggin.gitbook.io

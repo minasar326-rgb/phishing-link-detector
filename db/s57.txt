@@ -112,6 +112,7 @@ amaznloi.co.jp.aaqi.net
 amazon-clone-asz.pages.dev
 amazon-id-safety-center-signin-openid-page-max-infomation.jgbyly.bar
 amazon-nz.online
+amazon-us-1k.netlify.app	o
 amazon.shwans.com.cn
 amazon.uwdhhaaasd.email
 amazonfdwieaufasf.xyz
@@ -613,7 +614,6 @@ pagescopyrightprotectionsupdate.gq
 pan-cakeswap.github.io
 park-pcnqyg.top
 paxful-net.live
-paypal-flax-three.vercel.app	o
 paypal.aidan1234567898.repl.co
 paypal.security-and-safety-action-115204.com
 pb3655.net

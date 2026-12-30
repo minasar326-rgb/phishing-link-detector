@@ -512,6 +512,7 @@ jpg01.sbs
 jpot-a.top
 juno-104983.square.site
 kayityonlendirme.click
+kervzelo-velzari-mavdani.pages.dev	o
 kianagee.jeniariatyheriolosiapelo.link
 kishvandnews.ir
 kitewinder.fr
@@ -714,7 +715,7 @@ remove.fbcom-282364771.feltna.si
 remove.fbcom-686602747.feltna.si
 renewenergy.com.co
 req-pool.com
-request-labelt-135342.pages.dev	o
+request-labelt-135342.pages.dev
 resilience-warp.vercel.app
 revocar-plan-mensual-cardif.vercel.app
 rgviixkxvqczmdpr-dot-millinium.ey.r.appspot.com
@@ -767,3 +768,4 @@ welcome-trzor.typedream.app
 whats-xk.vip
 xhzh-casefb126802.vercel.app
 xn--papyha-zua.fr
+zulkari-dazmuko-kavzelo.pages.dev	o

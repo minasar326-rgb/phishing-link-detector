@@ -268,7 +268,6 @@ com-secure-y76675.com
 comet-carnelian-traffic.glitch.me
 comforthouse-kh.com
 connexion-swisscom.weebly.com
-consultinggroup.appstryketransition.live	o
 coppinbbfsaellog.godaddysites.com
 correro.coffeecup.com
 cortexerp.com.br
@@ -710,7 +709,7 @@ sso-atomic-wallet.teachable.com
 stes.watanaber.com
 store.workshopmodviews.com
 suiiten--io--trezor.webflow.io
-sup-robertgaulin359.pages.dev	o
+sup-robertgaulin359.pages.dev
 tanjilawd.github.io
 ticket-exit.vercel.app
 tiktokra.shop
