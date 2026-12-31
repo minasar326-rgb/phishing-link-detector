@@ -346,6 +346,7 @@ exoticegy.com
 extension.tpwallet.io
 f0687090.xsph.ru
 f93950f6920cc6f09f70a6fb064d121d.s3.amazonaws.com
+facebook-benjamin.blogspot.com	o
 facebook-business-case-d6716.web.app
 facebook-issues06.tk
 facebook.com-identity-ryypayag.stemredsea.org
@@ -746,5 +747,4 @@ whatsapp-id.cc
 wordpress-q9vvt.wasmer.app
 www-87365.com
 www-gos-uslugi.ru
-zermuko-kavdani-rulmelo.pages.dev	o
 zimbra-gcg1.vercel.app

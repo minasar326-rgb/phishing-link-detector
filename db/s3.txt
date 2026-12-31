@@ -542,7 +542,6 @@ liquidbell.com
 list-itm-7319.atwebpages.com
 live-3103422.000webhostapp.com
 livesimple-session25.vercel.app
-log-ldgre.pages.dev	o
 loggerinfobotmai.vastserve.com
 login-security-assessment.com
 loginfr13.yolasite.com

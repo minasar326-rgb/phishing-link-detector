@@ -313,7 +313,6 @@ dmbuild.bg
 dmtjv.blogspot.sn
 dnrgn.blogspot.sn
 doc-trezor-brdge-io.pages.dev
-dorkari-zermari-ruldani.pages.dev	o
 dpd-group-instantannee-ch.weebly.com
 dpd.przesylki.cloud
 dreset.site

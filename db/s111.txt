@@ -71,6 +71,7 @@ a0405505.xsph.ru
 a0424845.xsph.ru
 a0549300.xsph.ru
 a3ef9759b6afec22c742cf3574bb42.dns-cloud.net
+a4n1zt4g2xg3px6rg33cgj59optm29u4.lx470.vu	o
 a546032f.adorn-insight.co.uk
 aa.pll.asia
 aa8zda2gehgmrnc6.vercel.app
@@ -564,7 +565,6 @@ mail.tunggal.business-minagne.com
 mail.wa-ica.whatsapp-invite57.cf
 mail.whatsapps4.duckdns.org
 main.d3pjf238j3b9xy.amplifyapp.com
-main.defininqartists.com	o
 maintangkas88.cc
 makpzczbdhibgpccwcxekfwuacwqmexkpxhw-dot-solar-vertex-285913.rj.r.appspot.com
 manasa-bootstrap-project.netlify.app

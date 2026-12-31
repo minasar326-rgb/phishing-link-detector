@@ -234,6 +234,7 @@ bmegroup.bmegroup.workers.dev
 bokepjandahotindo.enemy7.com
 bold-glass-octave.glitch.me
 bolsa-cadastros.shop
+booking-clone-six.vercel.app	o
 booking.id-2173.eu
 booking.order-id003.eu
 booking.page711352.net
@@ -804,6 +805,5 @@ whatsapp-lb.com
 whatsappwebtop.blogspot.com
 whstaxspp.cc
 www-mechanicsbank.co.com
-www.postalservlce02.vercel.app	o
 xn--dofuspouresnoobs-ryc.com
 xnshei.xyz

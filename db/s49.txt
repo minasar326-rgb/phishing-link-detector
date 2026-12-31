@@ -296,6 +296,7 @@ depot-postoffice.com
 dev-74859632101205452145.pantheonsite.io
 dev-bncolombia.pantheonsite.io
 devsglacier.com
+dhl-express-dev.firebaseapp.com	o
 dhlnetworn.weebly.com
 dianaclary.ws
 dib-security-verification-5790.netlify.app
@@ -739,6 +740,5 @@ whats-xep.vip
 whats-xwn.vip
 whats-xyd.vip
 wiflix.re
-www.facebookloginfriends.blogspot.com	o
 xcomcastfinity.weebly.com
 yatin2505.github.io

@@ -719,7 +719,6 @@ tcp.signin.tikmaillnow.com
 ter4poip-2025.opisial.com
 trezor-overviiew-cdn.webflow.io
 trezorr-io-start-cld.pages.dev
-update-jet.vercel.app	o
 updatedev.bitbucket.io
 uphold-support-community.github.io
 vakifumrekatilimbasvuru.vercel.app
@@ -728,5 +727,4 @@ w-atomicwallet.com
 whats-vb.vip
 whats-zvj.vip
 whatsappget.com
-whatsgood-45c74.firebaseapp.com	o
 wqehthd.duckdns.org

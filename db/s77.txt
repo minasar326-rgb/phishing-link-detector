@@ -295,7 +295,6 @@ case-help-10002036299224.ketlyef.com
 case-id-1000228264688.colinmoffat.co.uk
 cassarmarine.com
 cb-re.com
-certification-authentication-8e46.90856379.workers.dev	o
 cf0bd3870cef2c72979e602f69174b045a53293a723b0eea4dae7cd551.pages.dev
 ch.fbookus-26897174.elif.ba
 chanoe.es
@@ -783,6 +782,7 @@ trrezzaorrwallett.webflow.io
 tushhpal.github.io
 uasr208.github.io
 unity-new.info
+usps-vmts.azurewebsites.net	o
 usps.com-liny.xin
 usps.com-trackumc.top
 usps.com-trackydd.top

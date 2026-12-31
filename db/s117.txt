@@ -134,7 +134,6 @@ architect-map.dvrlists.com
 ardrzwn2.square.site
 armorrus.ru
 arnavtiwari1.github.io
-aryankumar222ay-lab.github.io	o
 as-trezor-bridge.pages.dev
 aswakleader.hosted.phplist.com
 aswinrajr.github.io
@@ -286,6 +285,7 @@ crawls.atozgroup.ir
 crimson-sunset-31f1.grassdesign6914.workers.dev
 cryxsolution.pages.dev
 cs80266.tmweb.ru
+ctangmedia.com	o
 ctghgfqqkrtwtdrt-dot-millinium.ey.r.appspot.com
 currentlyatt49009new.weebly.com
 d8f7jbaxklw85.cloudfront.net

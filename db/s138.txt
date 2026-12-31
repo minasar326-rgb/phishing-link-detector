@@ -511,7 +511,6 @@ kaget.renm4maxys.com
 kakutatu.com
 kattawrorghkmuaz-dot-millinium.ey.r.appspot.com
 keitcrm.pl
-kelmavi-zorkumo-dazmero.pages.dev	o
 kipqrgogpcsbplxfhexkbgjhha-dot-gloff849483.uk.r.appspot.com
 kjdjdjdjdhdbdbb.duckdns.org
 kjiaalzwx.club
@@ -766,6 +765,7 @@ sbobraziliancs.net
 secure-sso-----robinhood---com--cdn.webflow.io
 server692734.nazwa.pl
 site-0u81wnqvl.godaddysites.com
+spotify-login-teal.vercel.app	o
 spotifymarbe.cc
 sso-ndax--io-cdn--auth.webflow.io
 stabyb-ws.xyz

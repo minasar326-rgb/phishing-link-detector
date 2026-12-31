@@ -50,7 +50,6 @@
 83e5f304c25409b1879d4be7f8cc9d9b.serveo.net
 8xp-i.cloud
 9de491c3-fe13-4e84-9e55-29f998292908-00-6vkrwdpnydz3.riker.replit.dev
-9txl1-ie0-2m2zg-kyh-s4nvk0.pages.dev	o
 a0632814.xsph.ru
 a5sd5a5sd.mitiendanube.com
 abdominous-cloudine.000webhostapp.com
@@ -359,6 +358,7 @@ exclink.weebly.com
 exodus.bongobir.com
 fac-mydocpdf.vercel.app
 facebook-clone1-ten.vercel.app
+facebook-login-be.blogspot.com	o
 facebook-psm.blogspot.sk
 facebook.conn.pw
 facebookcom-21760412.xaburfm.com
@@ -784,7 +784,6 @@ wh1478269.ispot.cc
 whats-zom.vip
 whatsappsk.com
 wordpress-1555654-6027424.cloudwaysapps.com
-www.instagram-open.blogspot.com	o
 wxo.wawpi.icu
 xse.bnk.mybluehost.me
 youyouboutique.com

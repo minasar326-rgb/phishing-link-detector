@@ -477,6 +477,7 @@ inmobiliaria-laredo.com
 inorphotolounge.com
 insta-clone-seven.vercel.app
 instagram-react-edu.vercel.app
+instagram-register.blogspot.com	o
 intesa.cluster1.easy-hebergement.net
 io-trezr-login-us.typedream.app
 io-trzor-ddoc.webflow.io
@@ -595,7 +596,6 @@ mtfjw.blogspot.fi
 muaightk.com
 mukbangg6.com
 my3-unlock.com
-mydpd.sjfmh.help	o
 mygovaus.org
 myhelpmanager.com
 mymediaone.com

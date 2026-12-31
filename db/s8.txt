@@ -609,6 +609,7 @@ mtb-bankscare01.3utilities.com
 mtbsecureauthorization00976.duckdns.org
 mtbv1.com
 mtmgc.blogspot.md
+mtn-selfservice-mini-kiosk.vercel.app	o
 multiutilizing.pages.dev
 my-h-start-l-edger--auth.webflow.io
 my-ledgerlive.co.com

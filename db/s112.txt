@@ -103,6 +103,7 @@ amazcn.com.ggevar.shop
 amazom.chttmh.rest
 amazom.szxcno.xyz
 amazon-clone-amber-mu.vercel.app
+amazon-section-opal.vercel.app	o
 amazon.2dsm3.cc
 amazon.dubaide.cn
 amazon.hayjws.com
@@ -352,6 +353,7 @@ exodriuswebwallet.gitbook.io
 ezdrivema.com-da.top
 ezdrivema.com-ioiakeo.top
 f44tuma8rtwj0m7oft.weiyikuai.top
+facebook--br.blogspot.com	o
 facebook-checkpoint-policy-violation-social-network36.ml
 facebook-com-verify-account-63601.fbuaz.best
 facebook-dusky-seven.vercel.app
@@ -789,5 +791,6 @@ whats-zss.vip
 whattusiapp.com
 ww-ledgrerstarted.webflow.io
 www-two-step-businesss-center-2025.onrender.com
+www.019386coinbase.com	o
 y.sunatco.com
 zingy-fox-1ceca2.netlify.app

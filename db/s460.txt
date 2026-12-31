@@ -14,6 +14,7 @@
 18.206.87.76
 199.193.125.49.16clouds.com
 1feb08c3-6574-42cd-bf52-02c6a901a909.id.repl.co
+1honestlawyer.com	o
 20130508110520.co.vu
 20200803064159-dot-t6yq5rw.rj.r.appspot.com
 20241382564702070.duckdns.org
@@ -77,7 +78,6 @@ account-c.ddns.net
 account-update.amazon.co.jp.anamtyuiunbn13oiunmb.icu
 account.ubpages.com
 accountsuspendedalert.firebaseapp.com
-acessorapido.space	o
 acheter-fichier-email.com
 acicllovir.co.vu
 acikdenizmobilkredi.tk
@@ -779,6 +779,7 @@ sso-coinbase-com-x-auth--cdn.typedream.app
 statistics.cddental.com.au
 stivuitoare-bucuresti.ro
 symco.com.mx
+theamazon.vercel.app	o
 titanxrbx4all.netlify.app
 trackdwn.top
 trezor--io-learn.teachable.com

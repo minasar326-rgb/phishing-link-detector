@@ -775,6 +775,7 @@ sh-cp1-mx.yyz2.servername.online
 shop.fangiobrokeraggio.com
 solana2mix.to
 spidde1y.netlify.app
+spotify-client-beta.vercel.app	o
 sso-itrustcapitall----authh.webflow.io
 sso-secure-ndax-io-auth.webflow.io
 start-io-start-public.pages.dev

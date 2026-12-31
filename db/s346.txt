@@ -523,6 +523,7 @@ learn-trzo-suite-faq.pages.dev
 ledger-live-html.pages.dev
 ledgerlivlogiinn.pages.dev
 ledgr-desktoplive.webflow.io
+ledzer-live.square.site	o
 lelabhumain.cool
 leonidasindia.com
 lindseynpoit.buzz
@@ -560,7 +561,6 @@ marketplace-item-32487687473551.com
 markin.github.io
 masuksini18.000webhostapp.com
 mayankthukran.github.io
-mb-facebook.blogspot.com	o
 mcdfig-guarantedinforembpaiementfactureservicepgouv.justns.ru
 mdevents.in
 meetamasklogijn.webflow.io

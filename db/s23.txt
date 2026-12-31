@@ -398,6 +398,7 @@ facebook.clanweb.eu
 facebookcheck.helps-reviewer-fanpage-number-1712598556.id.vn
 facebookpost-2981256826.afristream.tv
 facebooksecurity.blogspot.lt
+facebookverifyyouraccount.blogspot.com	o
 faqs-treezr-logn.weebly.com
 fatin-israq.github.io
 fb-community-standards-344255.web.app
@@ -543,7 +544,6 @@ lisaute.pro
 livedesk-halifax.com
 lloydbank-dataservices.com
 lmg-pictures-lg.duckdns.org
-log-in-facebook.blogspot.com	o
 logigweb.duckdns.org
 login----trzr.pages.dev
 login-ledggr-live.webflow.io
