@@ -564,7 +564,7 @@ meta-pack.pages.dev
 meta-page-appeal-1396-37618.firebaseapp.com
 meta-support-billfile.pages.dev
 metamask-io.farrukhbhattilaw.com
-metamask-web.vercel.app	o
+metamask-web.vercel.app
 metamaskchromextensions.webflow.io
 metamasksupport.vercel.app
 metamaskwalletextensionu.webflow.io

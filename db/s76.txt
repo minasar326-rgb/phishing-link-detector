@@ -474,6 +474,7 @@ info-update-sucree.blogspot.ro
 informationdata09642.shop
 ingotlilycushion.com
 insentient-workload.000webhostapp.com
+instaaclone.vercel.app	o
 instagram-clone-tau-seven.vercel.app
 instagram-facebookasistance.ml
 instagram-frontend-azure.vercel.app

@@ -600,6 +600,7 @@ nav-upheld.pages.dev
 navyfederalcu.rajatech.org
 nda-x-logiapp.webflow.io
 need4bd.xyz
+netflix-2.vercel.app	o
 netflix-clone-95.vercel.app
 netflix-clone-mocha.vercel.app
 netflix-lovat-sigma.vercel.app

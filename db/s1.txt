@@ -599,7 +599,6 @@ mpseguro.duckdns.org
 mpt.mtr.mybluehost.me
 mst-monex.hnlzxq.com
 mtgassist.com
-mtn-selfservice-mini-handheld.vercel.app	o
 my-bt-d20e96.webflow.io
 mydpd.swissac.cfd
 mysecurmtbank02.sytes.net

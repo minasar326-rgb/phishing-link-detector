@@ -237,6 +237,7 @@ blockdag-network-rectification.pages.dev
 blokfilog-inn.godaddysites.com
 bmp.abgc.org.au
 bonds-oldschools-runescapes.com
+booking-dotcom.netlify.app	o
 booking.id-63234.com
 bossforgecomplainthub.vercel.app
 bpqcczizvzfeksqadmossevzas-dot-gleowayel400503.uc.r.appspot.com
@@ -692,7 +693,6 @@ qtmaqwpcfiruhsyi-dot-millinium.ey.r.appspot.com
 quick-fountain-teeny.on-fleek.app
 quiet-wave-8e3a.papode45509253.workers.dev
 qwykynoauitzpwle-dot-millinium.ey.r.appspot.com
-r-facebook.blogspot.com	o
 rafia-jabeen.github.io
 rakuten.co.jp.a0991d3c6bd14af994610478701f22cf39296297.info
 ratings.procurated.com
@@ -760,5 +760,6 @@ wap.auraskinhelp.com
 wap.fxzch.cn
 web-mellowfinance.com
 whats-zyf.vip
+www.spotify-clone-psi-seven-85.vercel.app	o
 yazarmedia.com.tr
 zorentila.vercel.app

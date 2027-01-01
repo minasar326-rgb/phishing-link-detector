@@ -247,7 +247,6 @@ blanchedalmond-shrew-337573.builder-preview.com
 blockf-secure-apps.webflow.io
 blog.rockytopholsters.com
 bn18.line-private.my.id
-bnb-binance.org.cn	o
 bofa0account0validation.duckdns.org
 bon-hot.com
 bonehfj.freesite.vip
@@ -360,7 +359,6 @@ faacebookcom-w0jby3hzzictu.camara.ge
 facebook-business-help-center-fanpage-checkpoint11.ml
 facebook-checkpoint-policy-violation-social-network169.ml
 facebook-feed7r6h.rollout.site
-facebook-hack-accounts.blogspot.com	o
 facebook-login-ten-tawny.vercel.app
 facebook-orcin-kappa.vercel.app
 facebook-s52.com
@@ -721,6 +719,7 @@ revise.hayashinm.it.com
 rgnth.blogspot.com
 rift-inexpensive-ricotta.glitch.me
 risumatic.com
+rivegaming.blogspot.com	o
 rm-parcel-manage.com
 rmthf.blogspot.li
 robiinhudlogil-1.gitbook.io
@@ -743,7 +742,6 @@ sartorioesilva.com.br
 sayboltchile.s3.eu-gb.cloud-object-storage.appdomain.cloud
 sbegf.blogspot.bg
 secure-en-ledger-public.weebly.com
-servepro9347.com	o
 serviceglt.quest
 servicewvi.boats
 shah-m-hammad.github.io

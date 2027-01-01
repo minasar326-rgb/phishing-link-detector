@@ -285,7 +285,6 @@ crawls.atozgroup.ir
 crimson-sunset-31f1.grassdesign6914.workers.dev
 cryxsolution.pages.dev
 cs80266.tmweb.ru
-ctangmedia.com	o
 ctghgfqqkrtwtdrt-dot-millinium.ey.r.appspot.com
 currentlyatt49009new.weebly.com
 d8f7jbaxklw85.cloudfront.net
@@ -754,6 +753,7 @@ webpage--itrustcapital--com-auth.webflow.io
 whats-iv.vip
 whats-zng.vip
 workshopcomingskin.com
+www.clone-homepage-instagram.vercel.app	o
 xnbvr3716ey4qcwejpk.zthc.de
 yintsed007.github.io
 zaxsplhuut.duckdns.org

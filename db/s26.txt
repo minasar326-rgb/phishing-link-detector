@@ -754,4 +754,5 @@ vaibhav841660.github.io
 verify-page-ownership-request-url-id100084025420.vercel.app
 walletweb.vntaxi.vn
 welta--live-ledgre.webflow.io
+www.bncpersonas.vercel.app	o
 x82t.xyz

@@ -479,7 +479,6 @@ ins188.top
 instagram-clone-khaki-six.vercel.app
 instagram.lite-heberg.fr
 instagramhelpforcopyright.com
-instagramsnp.blogspot.com	o
 invitegroupwhatsapp-suarahati.onedumb.com
 invwaxxcom.duckdns.org
 io-strt--treezour.webflow.io
@@ -753,6 +752,7 @@ rsieh.visiblesecurity.co.zw
 ruais-cubuvia-addsite7867.pages.dev
 rvqljoseiyxyehlk-dot-millinium.ey.r.appspot.com
 ryszardmisiek.art.pl
+s.teaqwa.homes	o
 salson-mobai.com
 same-space-spotify-ashy.vercel.app
 santander-netverify.com
@@ -792,7 +792,7 @@ wallet-trezr-login.pages.dev
 wap.thebigbarrel.com
 web3trustwallet.com.in
 whats-zbe.vip
-whatsapp724.blogspot.com
+whatsapp724.blogspot.com	o
 wkdllegal.com
 wp.autodiscover.3lo.com.au
 www-website-dana.rresmii.top

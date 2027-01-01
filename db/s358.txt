@@ -139,7 +139,6 @@ app-itrustcapital-home.webflow.io
 app-kereber32.yg0au8eoji-zng4pjvx74dp.p.temp-site.link
 app-nadexlxogi.webflow.io
 app.mobile-form-login-75600167131795129649.zzpm5rptl1-ez94d17jn4mr.p.runcloud.link
-app.rwanftfi.com
 appeal-form-fb-copyright171251.web.app
 appeal-request-formes.web.app
 appeal-ticket-7092a.firebaseapp.com

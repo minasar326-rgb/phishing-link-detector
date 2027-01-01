@@ -303,6 +303,7 @@ com-tracking-usxxoe.cc
 com-trackjme.top
 commerzbank-phototan-cea.web.app
 compre-agora-que-e-por-tempo-limitado.com
+confirmationportal.com
 content-issue-policy-now.firebaseapp.com
 corporatehabitacao.com.br
 covrsecurepoinvvalletnow.pages.dev
@@ -698,7 +699,7 @@ robal21.smarthost.pl
 robiinhood-logiim.gitbook.io
 robiinhud-logiin.gitbook.io
 robinhood-login-crypto.typedream.app
-roblox.mq	o
+roblox.mq
 romesre.github.io
 ronphillipsgroup.com
 rpcmaindap.pages.dev

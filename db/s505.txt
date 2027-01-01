@@ -223,6 +223,7 @@ bdoapponlinebanking.onlinebankingbdo-5b5.workers.dev
 bdtermoidraulica.it
 beauty-labo.xyz
 beckermorgan.gardinary.com
+bellgab.com
 bellsouth-verify-27f6f0.webflow.io
 benjim.com
 benzophen.com
@@ -750,5 +751,4 @@ wc-verify.duckdns.org
 whats-appwsn.com
 whats-zcl.vip
 work1.openl7711.workers.dev
-www.atma-facebook.blogspot.com	o
 zerion.potrfolio.com

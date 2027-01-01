@@ -373,7 +373,6 @@ f-consullt-lluizza.xyz
 f-o-g.org
 f0465540.xsph.ru
 f8css7.codesandbox.io
-facebook-esp.blogspot.com	o
 facebook-report-100006933481821.vercel.app
 facebook-sale-33422535.an3e.xyz
 facebook.app-confirmation-pages.21546545235324235431.8zxpee9xr0-xmz4qzgw842o.p.runcloud.link
@@ -773,4 +772,5 @@ webmail-s2micnu9dh.edgeone.app
 whats-zrg.vip
 willhenk988.github.io
 wst-fb.vip
+www.tetherswap20.vercel.app	o
 xoikprx.cn

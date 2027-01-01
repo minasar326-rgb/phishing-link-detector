@@ -136,7 +136,6 @@ aout-vk-com.000webhostapp.com
 aparnasaran.github.io
 api.id.me.allbizsystem.com
 app-seguros-727cad1a-1283c679.azurewebsites.net
-app.binance-bn.cn	o
 app.id-tst.com
 app.uniswap.directory
 app.worthytrust.com
@@ -553,7 +552,6 @@ lpnx.iasminority.com
 lrui.pages.dev
 lucky-box25.vercel.app
 lvsfyngkzadddgjd-dot-millinium.ey.r.appspot.com
-ly-facebook.blogspot.com	o
 m-facebook.webhop.me
 m.facebook.com-check-9216800536.kranti-india.org
 m.fb-item510293.page61203998.com

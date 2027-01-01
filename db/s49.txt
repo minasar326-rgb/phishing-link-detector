@@ -296,7 +296,6 @@ depot-postoffice.com
 dev-74859632101205452145.pantheonsite.io
 dev-bncolombia.pantheonsite.io
 devsglacier.com
-dhl-express-dev.firebaseapp.com	o
 dhlnetworn.weebly.com
 dianaclary.ws
 dib-security-verification-5790.netlify.app

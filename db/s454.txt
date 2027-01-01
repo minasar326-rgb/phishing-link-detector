@@ -32,7 +32,6 @@
 3.128.173.172
 3.87.246.83
 3.93.3.247
-32confirm2systems.leadforge.lifestyle	o
 3317000.com
 3535635.com
 360studio.ae
@@ -703,7 +702,6 @@ pouncing-graceful-omelet.glitch.me
 pp.theimportantnotice.org
 prachi214.github.io
 prepshipping.co.uk
-prestamo-santander-cliente.vercel.app	o
 prestashop-115950-0.cloudclusters.net
 princeofshop.versacommerce.de
 prm.new-directional.top
@@ -781,6 +779,7 @@ sbcgloballinkupdateatt-101828-107783.weeblysite.com
 secmyit.com
 secure-metamesk-io.pages.dev
 shivamcode7.github.io
+site-ffoy5i65m.godaddysites.com	o
 skazki-olga-bogacheva.kz
 soyisracastro.github.io
 sparrow.wallet-web.com

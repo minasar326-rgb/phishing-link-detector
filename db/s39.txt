@@ -248,7 +248,6 @@ bnlomsjsytsa.firebaseapp.com
 bnp-sinistre-billeterie-2t8o2xs0e-neat-eu.vercel.app
 bnpparilbas.pl
 booking.offer345731.shop
-bookingcomnext14.netlify.app	o
 bouncyuselessvariable--five-nine.repl.co
 brandinless.com
 breadwinnerscafe.net

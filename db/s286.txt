@@ -377,7 +377,6 @@ face-bookcom-38344675.showme.rs
 facebook-account-warning-96e77.web.app
 facebook-issues135.tk
 facebook-issues23.tk
-facebook-profile-login.blogspot.com	o
 facebook.12h.asia
 facebook.discreteform.info
 facebook.eliber.mangoox.net
@@ -768,7 +767,6 @@ twix-meta.pages.dev
 usps.com-trackxfn.top
 usps.com-trackzuu.top
 ustrzorwalet.gitbook.io
-uvvm.posnutrigo.com	o
 uzj.cuf.temporary.site
 v2-exoduswallet.co.com
 valestrae-vault.pages.dev

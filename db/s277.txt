@@ -157,7 +157,6 @@ app--sso--coinbasepro--cdn-auths.webflow.io
 app-79515a5e-cee1-48e4-be13-bed6b436f22e.cleverapps.io
 app-crypterium.cpmsuk.online
 app-dragonest3.ynu8nwat4s-jqp3ve9yl650.p.temp-site.link
-app-facebook.vercel.app	o
 app-led796hda.hw2rhammo3-e9249onjd4kr.p.temp-site.link
 app-pre7890.0js6ey1zrg-yk26e8v0v679.p.temp-site.link
 app-uniswcp-v3.com
@@ -281,6 +280,7 @@ case-10013924.ketlyef.com
 caterwauling-small-door.glitch.me
 cbyiifkyvjvrzwfd-dot-millinium.ey.r.appspot.com
 cequw75h5.duckdns.org
+certificate.web-index.info	o
 cfconnect.pages.dev
 chaseonlineverfvyumhngare.000webhostapp.com
 checkfacebook.netlify.app
@@ -782,6 +782,7 @@ whatsapp-hk.cc
 whatsapp.us.cc
 whatswgs.cc
 wwhhaattaapm.vip
+www.rblx101kg.blogspot.com	o
 xlink-indonsia.xmagicnewz.my.id
 xn--imtoken-171l1499b.club
 ygzjjoh.cn

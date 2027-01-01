@@ -161,7 +161,7 @@ artoftide.com
 asdf.coronationtraining.co.za
 asianfreeclub865.duckdns.org
 asiyaart.com
-asureindirect.blogspot.com
+asureindirect.blogspot.com	o
 ataulapdx.com.usrfiles.com
 atl43.ru
 att-100273.square.site
@@ -417,7 +417,6 @@ geminijologin.webflow.io
 geminilogiv.godaddysites.com
 geze-gen.com
 gfw.mytip.workers.dev
-ghuriies.weebly.com	o
 giftedchildrent.com
 giftsspubgxarcane.dnsup.net
 given-fullest.ydns.eu

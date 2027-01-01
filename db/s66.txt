@@ -342,11 +342,9 @@ extension-coinbase.pages.dev
 fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com
 faastyypybimcell.tk
 facebook-clone-chi-orcin.vercel.app
-facebook-do.blogspot.com	o
 facebook-ipr.com
 facebook-problems67.ml
 facebook.okanogolf.com
-facebookloginapp.blogspot.com	o
 facebookloginpage.blogspot.com
 facelook-login-identify-live-page.my.id
 farookimpex.000webhostapp.com
@@ -399,6 +397,7 @@ gov-dwpqwh.top
 gov-dwptb.top
 gpxkb.cn
 grape-surf-organ.glitch.me
+gravatar.com
 groups-whatsapps.lflink.com
 grp01.id.rakuten.co.jp.a809a71f7ef00cf18cb380d899f7eef1d46914d3.info
 grub-mabar-chat-youtuber.duckdns.org
@@ -531,7 +530,6 @@ marengofilms.com
 marketplace-item-details-67459207.zya.me
 marketplace-item.info
 markmartin.xyz
-masteretao.rest	o
 mastmsakk-logiim.gitbook.io
 mattressdirectshop.com
 meaningfulpets.com
@@ -758,7 +756,6 @@ web-login-trezor-io-startt.typedream.app
 web-upholdlogin.pages.dev
 whats-xp.vip
 whatsapp-clone-chi-ten.vercel.app
-whatsappo-ten.vercel.app	o
 whatsnrr.cc
 whctuocpp.cc
 wscyqoto.sbs

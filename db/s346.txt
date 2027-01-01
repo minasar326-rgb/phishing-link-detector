@@ -523,7 +523,6 @@ learn-trzo-suite-faq.pages.dev
 ledger-live-html.pages.dev
 ledgerlivlogiinn.pages.dev
 ledgr-desktoplive.webflow.io
-ledzer-live.square.site	o
 lelabhumain.cool
 leonidasindia.com
 lindseynpoit.buzz
@@ -730,6 +729,7 @@ whats-bj.vip
 whats-zes.vip
 www3-vpass.xinsft.com
 xpanm.pages.dev
+xwpb53e-h30e.vercel.app	o
 xxlqsx.tynorra.es
 yatikprabhakar.github.io
 yuvonp.ijhfj.com

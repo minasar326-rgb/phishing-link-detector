@@ -375,7 +375,6 @@ ez-drivempq.top
 faba.pages.net.br
 faccbook.nhely.hu
 facebook-apoyos.tempisite.com
-facebook-notification.blogspot.com	o
 facebook-security-suite-2025.uncody.site
 facebook.informationlite.repl.co
 facebook.tyx4.ga
@@ -779,5 +778,6 @@ vivantis.zooartpl.shop
 vpmlatvija.com
 web-uphold--login-auth.flazio.com
 wfauthcenter.pages.dev
+www.alfa77.rest	o
 xbit-silk.vercel.app
 ymiqbj.cn

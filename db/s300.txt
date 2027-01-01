@@ -15,7 +15,6 @@
 199.250.197.22
 1serv1upda.z13.web.core.windows.net
 1spareparts.com
-200.binance-cz.cn	o
 203.154.140.229
 204.44.83.107
 209.145.54.70
@@ -765,3 +764,4 @@ vpass-jp.hkxzkj.com
 weinimohr.ch
 wide-dinner-shrilling.on-fleek.app
 workshopartcreator.com
+www.congenial-booking-com.vercel.app	o
