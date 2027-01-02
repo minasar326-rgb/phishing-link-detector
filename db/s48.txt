@@ -767,7 +767,6 @@ sap1847txs.cc
 sap2646wkg.cc
 serasa-experian.webnode.page
 shoppuo.com
-skjha1808.github.io	o
 smtpauth.lectec.com.au
 sparrow7559.github.io
 sso-cdn-itrustcapital--auth.webflow.io

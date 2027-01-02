@@ -174,7 +174,6 @@ assistclientcard.info
 astra-edge.pages.dev
 asttechupdate.weebly.com
 asxcdf.whaixinbq.life
-atatmyaccount.blogspot.com	o
 atendente-dia.site
 ativacao-online73681.com
 atl-six.vercel.app
@@ -789,4 +788,5 @@ w5hni7cpkmpj.id.wasmer.app
 webbrightac.vercel.app
 welcome-trezor-login-cdn.pages.dev
 wonderful-local-manage-id98147236.vercel.app
+www.booking-clone-lilac.vercel.app	o
 zerin-node.pages.dev

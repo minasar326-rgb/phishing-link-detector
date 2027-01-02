@@ -150,6 +150,7 @@ aproov-acces.000webhostapp.com
 aqranspfpk.duckdns.org
 ar-io.net
 arab-newz.org
+aramex.deliverystatus-qh.com	o
 areasprivadaparticulares.com
 arnaozn.jxxda.com
 arntours.com
@@ -283,7 +284,6 @@ coinbsaiprologin.gitbook.io
 coindappsnode.vercel.app
 com-trackvvk.top
 comfb-kq5ykt3k6.glossy.uz
-compteagricolweb-001-site1.etempurl.com	o
 confirmar001ht.c1.biz
 confirmation.members-dashboard.workers.dev
 connect-au.wlpjqc6dxv2.top

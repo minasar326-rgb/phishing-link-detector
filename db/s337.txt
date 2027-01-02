@@ -308,7 +308,6 @@ eia.co.za
 elea.standardseoservices.com
 elevatuaprendizaje.com
 email.schule-goldbach.de
-emmanuelbarrault.com	o
 empressmichel.com
 en-exodeswallet.pages.dev
 enak-tante.duckdns.org
@@ -335,7 +334,7 @@ facebook.328954.com
 facebook.mzajk.com
 facebook.profilephp.com
 facebook.restrictionappealing.com
-facebooks.com.vn
+facebooks.com.vn	o
 facebookzaman.blogspot.ru
 facegloook.000webhostapp.com
 facehqs.top

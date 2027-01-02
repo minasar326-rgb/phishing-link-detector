@@ -231,7 +231,6 @@ boelineservi.webcindario.com
 boigobaxuppa-2146.vercel.app
 bold-waterfall-8408.on.fleek.co
 bookbright.nl
-booking-clone-lilac.vercel.app	o
 booking-reserv152952.info
 borsbrietjblrenlgbrlenhjt.pythonanywhere.com
 bountyhunterpc.github.io
@@ -700,7 +699,6 @@ stabye-whats.xyz
 sunonlinemal.cc
 tax.utah-gov-pl.life
 test.tkmallcenter.com
-tetherswap20.vercel.app	o
 thorchaindapps.com
 tiktokshopqs.com
 topaz-cheddar-cotton.glitch.me

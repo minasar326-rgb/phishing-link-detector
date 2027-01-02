@@ -237,7 +237,6 @@ blockdag-network-rectification.pages.dev
 blokfilog-inn.godaddysites.com
 bmp.abgc.org.au
 bonds-oldschools-runescapes.com
-booking-dotcom.netlify.app	o
 booking.id-63234.com
 bossforgecomplainthub.vercel.app
 bpqcczizvzfeksqadmossevzas-dot-gleowayel400503.uc.r.appspot.com
@@ -760,6 +759,5 @@ wap.auraskinhelp.com
 wap.fxzch.cn
 web-mellowfinance.com
 whats-zyf.vip
-www.spotify-clone-psi-seven-85.vercel.app	o
 yazarmedia.com.tr
 zorentila.vercel.app

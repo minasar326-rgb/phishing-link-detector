@@ -431,7 +431,6 @@ hmrc.tax12rebate.com
 hntrb.blogspot.se
 home-108964.weeblysite.com
 homepage-106855.weeblysite.com
-homeworkidk.netlify.app	o
 hosting-l.tu.ac.th
 howtobehappy.org
 hp-postoffice.com
@@ -488,6 +487,7 @@ juno-102923.weeblysite.com
 juno-webmaill.webflow.io
 junoxxwebmail.weebly.com
 juslskteren.wpengine.com
+kartikmishra0405.github.io	o
 kazmira-llc.com
 keo.tw
 knowingly-circle-409746.framer.app

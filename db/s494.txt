@@ -544,7 +544,6 @@ lucid-euclid.137-184-124-25.plesk.page
 lxxsnjdyro.duckdns.org
 m.fb.business.accbiz.me
 m.sxjgsj.cn
-m0ipw-k0n-st1i-ah1hj-07122026-aa.pages.dev	o
 m4v8f2511gamhpzgjkb.zthc.de
 mail-105560.weeblysite.com
 mail-quota-meter-70621.netlify.app
@@ -748,6 +747,7 @@ rufat1902.github.io
 rvw-fb-48426705.ezstreet.lt
 s.bezpiecznauslugapocztyelektronicznej.pl
 s.teamls.world
+s.teaqwf.homes	o
 s3.ca-tor.cloud-object-storage.appdomain.cloud
 s45.afcu-web.com
 sachinyadav2328.github.io

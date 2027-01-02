@@ -411,7 +411,6 @@ fileee.s3.us-south.cloud-object-storage.appdomain.cloud
 fileserveappretrieve.sfo3.digitaloceanspaces.com
 fireflighte.vercel.app
 flhsmv.gcmuh.vip
-flixify-silk.vercel.app	o
 fnkxnbtjwbqvuuex-dot-millinium.ey.r.appspot.com
 fomatrading.com
 foreverfarley.com

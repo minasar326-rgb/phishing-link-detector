@@ -518,7 +518,6 @@ learn-sso-itrustcapital-com--h.webflow.io
 led-ger.gr.com
 ledgerlivv-destpo.webflow.io
 ledggre-live-wallet.pages.dev
-ledgrlivescdn.systeme.io	o
 lelco.co.id
 levinhogiveawayy.com
 lfhmodzsbh.top
@@ -741,7 +740,6 @@ vexa.alwaysdata.net
 web.coinbasedc.com
 whats-zwb.vip
 whsllbqwlkj.cn
-www.booking-clone-murex.vercel.app	o
 x47d.xyz
 xfinity-comfirmation.vercel.app
 xovinar.sa.com

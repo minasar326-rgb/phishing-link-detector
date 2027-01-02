@@ -691,6 +691,7 @@ pplverificationservice.net
 precious-person-875680.framer.app
 privatebetauniswap.glitch.me
 prohealth.me
+project-heimdall.dev	o
 promost.zgora.pl
 prospectingbandit.com
 pub-1b65b2cfa1de4d88a583e494abc8b391.r2.dev
@@ -769,6 +770,7 @@ vvxrvemail.weebly.com
 waveblooma.vercel.app
 whats-ga.vip
 wisbechguide.uk
+www.clipverify.online	o
 xz0512.cn
 yoursignedocs.weebly.com
 zaingondal106.github.io

@@ -309,7 +309,6 @@ check-a-payee.com
 check-account-wetran-sfer-gxdn56-1.netlify.app
 chocolateretreat.com
 chodashop-freediamond.claimfreeiteminfo.cf
-cl-water-splash-box.pages.dev	o
 claim-event-freefire-freeold.duckdns.org
 cminorfolkisland.com
 cn93656.tmweb.ru
@@ -332,7 +331,6 @@ contact-for-case-reply-yte2.web.app
 contact-helper-txgh5.netlify.app
 cpcontacts.thepsychedelics.net
 cpm.vercel.app
-creditobnc.github.io	o
 cryptofixserver.pages.dev
 currently67489393.weebly.com
 currently987326.weebly.com
@@ -632,7 +630,7 @@ method.dyndns.dk
 metmakwllett.com
 metmasexxlogoin.webflow.io
 mettasmasks.com
-mfacebock.com.vn
+mfacebock.com.vn	o
 micros0ft-support-net.github.io
 mieludo.com
 mietamasklgin.webflow.io

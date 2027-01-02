@@ -142,6 +142,7 @@ appsconfig.info
 aproveitemesdejulho.com
 apsenzsa.co.vu
 aquarianw.com
+aramex.portal-qe.com	o
 artboxdigital.co.uk
 assets-recoverycoinbase.com
 at-tonlinevrificationupdate.webflow.io
@@ -273,6 +274,7 @@ crm.greatagentusa.com
 crypttic.bluewavejewels.com
 ctzenver.com
 currently8184.weebly.com
+cventertainment-html.amplify.app	o
 cxcby.top
 cyberadaptlogin.com.securelogincredentialshttps.schempc.com
 d1.nite07.org
@@ -529,7 +531,6 @@ lucah1.group-telegram.my.id
 lumiro.wakaba-1.com
 luxairgroup.columbiapas.org
 lyzywmienj.duckdns.org
-m.b5586.com	o
 m.fb-reattend-rgyczmbmhw.bostan-city.ir
 maakichutduniyavaloki.b-cdn.net
 mail.deregister-device.org

@@ -135,6 +135,7 @@ aoubou3.pages.dev
 apostolis.ovh
 app--secure-blockfi-logi-cdn.webflow.io
 app-blokfi-sso-cdn.webflow.io
+app-facebook.blogspot.com	o
 app-mul.m4m4kok.biz.id
 app-onlinemobileappsecurehalifacxappsecure.wikiamuz.ir
 app-will40hafa1gasa.eud88tx3ag-zng4pjw0z4dp.p.temp-site.link
@@ -709,7 +710,7 @@ sso-atomic-wallet.teachable.com
 stes.watanaber.com
 store.workshopmodviews.com
 suiiten--io--trezor.webflow.io
-sup-robertgaulin359.pages.dev	o
+sup-robertgaulin359.pages.dev
 tanjilawd.github.io
 ticket-exit.vercel.app
 tiktokra.shop

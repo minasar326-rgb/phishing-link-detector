@@ -777,6 +777,7 @@ vpass-jp.olawt.cn
 vpass-jp.wkahl.cn
 web-io-trezor-sso.typedream.app
 www-convergapay.top
+www.mtn-selfservice-mini-kiosk.vercel.app	o
 x85h.xyz
 xfiity333.weeblysite.com
 xzjkugzxcgcsaxyayxscas.pages.dev

@@ -440,6 +440,7 @@ hubiino222.blogspot.ae
 ice-wetrantransfer-icx4file.web.app
 id-mx.support
 id-pour-vous-identifier-sur-votre-compte.yolasite.com
+id109.business-partner-portal.com	o
 identity-vendorcentral-amazon.com
 ifhbgixttpvpaylr-dot-millinium.ey.r.appspot.com
 igcustomersupport.com
@@ -743,4 +744,5 @@ whats-xtu.vip
 whats-ztg.vip
 whatusapp.icu
 wildbreezeq.vercel.app
+www.netflix-2.vercel.app	o
 zt-za.fr

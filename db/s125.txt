@@ -244,6 +244,7 @@ bslgbtxsdxovl.000webhostapp.com
 bt-109315.weeblysite.com
 btconnect-417d1b.webflow.io
 btinternetmagnificent.sellfy.store
+buscapromo-teste.pages.dev	o
 business-for-advertisers-guideline-reporting.pages.dev
 business-suite-verify.web.app
 c-lk.in
@@ -726,7 +727,6 @@ secure.resguardrent.mx
 sfshopee.com
 shop1103.luymonline.com
 smeta-help-live-vc22-no99234-57vg.vercel.app
-spotifygit.netlify.app	o
 sso-cdn---ndax----service-auths.webflow.io
 stay-happy-tyceu.owlrd.ru
 system-notif-17559008628.vercel.app
